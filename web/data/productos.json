@@ -1726,6 +1726,39 @@
           "eci_buscar": "Zapatillas Slip-ins"
         }
       ]
+    },
+    {
+      "id": "mochila-saco",
+      "nombre": "Mochila saco",
+      "para": "Alejandro",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": 6.99,
+      "busqueda": "Mochila saco",
+      "enlaces": [
+        {
+          "tienda": "El Corte Inglés",
+          "url": "https://www.elcorteingles.es/deportes/A52148135-negro-pr-mochila-saco-linear-unisex-adidas/"
+        },
+        {
+          "tienda": "Amazon",
+          "amazon_buscar": "Mochila saco"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "Mochila saco"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "Mochila saco"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "Mochila saco"
+        }
+      ]
     }
   ],
   "categorias": [
