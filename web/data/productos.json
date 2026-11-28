@@ -1829,6 +1829,43 @@
           "eci_buscar": "Teclado RockJam compacto de 61 teclas"
         }
       ]
+    },
+    {
+      "id": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "nombre": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "para": "Rocío",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": 22.17,
+      "busqueda": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "enlaces": [
+        {
+          "tienda": "Freshlycosmetics",
+          "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche"
+        },
+        {
+          "tienda": "Amazon",
+          "amazon_buscar": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "eci_buscar": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+"
+        }
+      ]
     }
   ],
   "categorias": [
