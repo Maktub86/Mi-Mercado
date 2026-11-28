@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-28T09:24:04+00:00",
-  "leidos": 64,
-  "fallos": 15,
+  "fecha": "2026-11-28T16:00:03+00:00",
+  "leidos": 41,
+  "fallos": 7,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -65,11 +65,11 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 14.49
+          "precio": 14.88
         },
         {
           "tienda": "OnBuy (AMI VENTURES INC.)",
-          "precio": 66.84
+          "precio": 66.82
         }
       ]
     },
@@ -154,12 +154,12 @@
           "precio": 34.99
         },
         {
-          "tienda": "Imosver",
-          "precio": 39.89
+          "tienda": "Fnac (Perfumes Sevilla)",
+          "precio": 39.52
         },
         {
-          "tienda": "Fnac",
-          "precio": 42.99
+          "tienda": "Imosver",
+          "precio": 39.89
         }
       ]
     },
@@ -212,249 +212,6 @@
         {
           "tienda": "Ferretería Ibermadrid",
           "precio": 34.15
-        }
-      ]
-    },
-    {
-      "producto": "haba-bichos",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/haba-2013336004-bichos-juego-infantil-de-mesa-de-memoria-y-calculo-mental-sumas-hasta-10.-mas-6-anos.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/haba-2013336004-bichos-juego-infantil-de-mesa-de-memoria-y-calculo-mental-sumas-hasta-10.-mas-6-anos.html",
-      "ofertas": [
-        {
-          "tienda": "Amazon",
-          "precio": 6.99
-        },
-        {
-          "tienda": "Abacus",
-          "precio": 7.19
-        },
-        {
-          "tienda": "Ferretería Ibermadrid",
-          "precio": 7.19
-        },
-        {
-          "tienda": "Juegos de la Mesa Redonda",
-          "precio": 7.69
-        }
-      ]
-    },
-    {
-      "producto": "haba-bichos",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:HABA Bichos",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "Casa del Libro",
-      "url": "https://www.casadellibro.com/libro-la-pandilla-de-la-ardilla-3-como-consolar-a-una-ardilla/9788467578126/2597851",
-      "precio": null,
-      "metodo": "generico",
-      "error": null,
-      "pistas": {
-        "bytes": 628660,
-        "titulo": "La pandilla de la ardilla 3. Cómo consolar a una ardilla | Begoña Oro | Casa del Libro",
-        "captcha": false,
-        "json_ld": 1,
-        "marcas": [
-          "availability"
-        ]
-      }
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/como-consolar-a-una-ardilla.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/como-consolar-a-una-ardilla.html",
-      "ofertas": [
-        {
-          "tienda": "Abacus",
-          "precio": 9.02
-        },
-        {
-          "tienda": "Imosver",
-          "precio": 9.03
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/frozen-2.-gran-libro-de-la-pelicula.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/frozen-2.-gran-libro-de-la-pelicula.html",
-      "ofertas": [
-        {
-          "tienda": "Frozen · Abacus",
-          "precio": 5.65
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/frozen-2.-gran-libro-de-la-pelicula.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/frozen-2.-gran-libro-de-la-pelicula.html",
-      "ofertas": [
-        {
-          "tienda": "Frozen 2 · Abacus",
-          "precio": 5.65
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Encanto Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/elemental.-gran-libro-de-la-pelicula.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/elemental.-gran-libro-de-la-pelicula.html",
-      "ofertas": [
-        {
-          "tienda": "Elemental · Abacus",
-          "precio": 5.65
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/elio.-gran-libro-de-la-pelicula.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/elio.-gran-libro-de-la-pelicula.html",
-      "ofertas": [
-        {
-          "tienda": "Elio · Abacus",
-          "precio": 12.3
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Coco Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/red.-gran-libro-de-la-pelicula.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/red.-gran-libro-de-la-pelicula.html",
-      "ofertas": [
-        {
-          "tienda": "Red · Abacus",
-          "precio": 2.37
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Toy Story 4 Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/zootropolis-2.-gran-libro-de-la-pelicula.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/zootropolis-2.-gran-libro-de-la-pelicula.html",
-      "ofertas": [
-        {
-          "tienda": "Zootrópolis 2 · Abacus",
-          "precio": 12.3
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/los-increibles-2.-gran-libro-de-la-pelicula.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/los-increibles-2.-gran-libro-de-la-pelicula.html",
-      "ofertas": [
-        {
-          "tienda": "Los Increíbles 2 · Abacus",
-          "precio": 11.95
-        }
-      ]
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Buscando a Dory Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Big Hero 6 Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "monster-high-cleo",
-      "tienda": "Toy Planet",
-      "url": "https://www.toyplanet.com/products/monster-high-dawn-of-the-dance-cleo-de-nile-creeproduction",
-      "precio": 44.99,
-      "metodo": "shopify",
-      "error": null
-    },
-    {
-      "producto": "monster-high-cleo",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mattel-monster-high-doll-with-pet-cleo-de-nile-hxh74.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mattel-monster-high-doll-with-pet-cleo-de-nile-hxh74.html",
-      "ofertas": [
-        {
-          "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
-          "precio": 32.95
-        }
-      ]
-    },
-    {
-      "producto": "monster-high-frankie",
-      "tienda": "Toy Planet",
-      "url": "https://www.toyplanet.com/products/monster-high-dawn-of-the-dance-frankie-stein",
-      "precio": 44.99,
-      "metodo": "shopify",
-      "error": null
-    },
-    {
-      "producto": "monster-high-frankie",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mattel-monster-high-doll-with-pet-frankie-stein-watzie-jhk31.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mattel-monster-high-doll-with-pet-frankie-stein-watzie-jhk31.html",
-      "ofertas": [
-        {
-          "tienda": "Amazon",
-          "precio": 19.04
-        },
-        {
-          "tienda": "Juguettos",
-          "precio": 29.99
-        },
-        {
-          "tienda": "Raijuguetes",
-          "precio": 39.33
-        },
-        {
-          "tienda": "PcComponentes (La Frikilería)",
-          "precio": 41.78
         }
       ]
     },
@@ -521,21 +278,6 @@
       "producto": "dreamon-heladeria-juguete",
       "tienda": "Toy Planet",
       "url": "buscar:www.toyplanet.com:Dreamon Heladeria Juguete",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "ikidiki-walkie-talkie",
-      "tienda": "Globerada",
-      "url": "comparador:iKidiki Walkie Talkie",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "ikidiki-walkie-talkie",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:iKidiki Walkie Talkie",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",
@@ -634,21 +376,6 @@
       "error": null
     },
     {
-      "producto": "poperfun-16-pulgadas-pizarra-led-ninos-recargable",
-      "tienda": "Globerada",
-      "url": "comparador:POPERFUN 16 Pulgadas Pizarra LED Niños Recargable",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "poperfun-16-pulgadas-pizarra-led-ninos-recargable",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:POPERFUN 16 Pulgadas Pizarra LED Niños Recargable",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
       "producto": "bolso-nina-con-accesorios",
       "tienda": "Globerada",
       "url": "https://www.globerada.com/precios/bolso-de-mano-para-nina-con-juego-de-maquillaje-juguete-creativo-para-ninas-de-3-a-6-anos-con-bolsa-accesorios-y-kit-de-maquillaje.html",
@@ -665,87 +392,6 @@
       "producto": "bolso-nina-con-accesorios",
       "tienda": "Toy Planet",
       "url": "buscar:www.toyplanet.com:Bolso Niña con Accesorios",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "diswoe-reloj-inteligente",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/diswoe-reloj-inteligente-ninos-smartwatch-nina-3-4-5-6-7-8-9-10-11-12-anos-regalo-nina-con-14-juegos-camara-giratoria-de-90%C2%B0-despertador-y-hd-pantalla-tactil-regalos-para-ninos-y-ninas.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/diswoe-reloj-inteligente-ninos-smartwatch-nina-3-4-5-6-7-8-9-10-11-12-anos-regalo-nina-con-14-juegos-camara-giratoria-de-90%C2%B0-despertador-y-hd-pantalla-tactil-regalos-para-ninos-y-ninas.html",
-      "ofertas": [
-        {
-          "tienda": "Amazon Marketplace (SimonY Shop)",
-          "precio": 17.75
-        }
-      ]
-    },
-    {
-      "producto": "diswoe-reloj-inteligente",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:Diswoe Reloj Inteligente",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "diswoe-reloj-inteligente-2",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/diswoe-reloj-inteligente-ninos-smartwatch-nina-3-4-5-6-7-8-9-10-11-12-anos-regalo-nina-con-14-juegos-camara-giratoria-de-90%C2%B0-despertador-y-hd-pantalla-tactil-regalos-para-ninos-y-ninas.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/diswoe-reloj-inteligente-ninos-smartwatch-nina-3-4-5-6-7-8-9-10-11-12-anos-regalo-nina-con-14-juegos-camara-giratoria-de-90%C2%B0-despertador-y-hd-pantalla-tactil-regalos-para-ninos-y-ninas.html",
-      "ofertas": [
-        {
-          "tienda": "Amazon Marketplace (SimonY Shop)",
-          "precio": 17.75
-        }
-      ]
-    },
-    {
-      "producto": "diswoe-reloj-inteligente-2",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:Diswoe Reloj Inteligente",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "carioca-magicos-caja-20-rotuladores-magic-markers",
-      "tienda": "Globerada",
-      "url": "comparador:CARIOCA Mágicos - Caja 20 Rotuladores Magic Markers",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "carioca-magicos-caja-20-rotuladores-magic-markers",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:CARIOCA Mágicos - Caja 20 Rotuladores Magic Markers",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "portabebes-para-munecas",
-      "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/imc-bebes-llorones-portabebes.html",
-      "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/imc-bebes-llorones-portabebes.html",
-      "ofertas": [
-        {
-          "tienda": "Amazon",
-          "precio": 10.79
-        }
-      ]
-    },
-    {
-      "producto": "portabebes-para-munecas",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:Portabebés para Muñecas",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",

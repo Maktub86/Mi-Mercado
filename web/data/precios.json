@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T09:24:04+00:00",
+  "actualizado": "2026-11-28T16:00:03+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -722,7 +722,7 @@
           },
           {
             "fecha": "2026-11-28",
-            "precio": 14.49,
+            "precio": 14.88,
             "disponible": true
           }
         ],
@@ -784,7 +784,7 @@
           },
           {
             "fecha": "2026-11-28",
-            "precio": 66.84,
+            "precio": 66.82,
             "disponible": true
           }
         ],
@@ -1701,7 +1701,25 @@
         "producto_tienda": "Juego de mesa Educa Magnetics 61 piezas",
         "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
         "url_tienda": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594",
-        "url_tienda_fecha": "2026-11-26"
+        "url_tienda_fecha": "2026-11-26",
+        "ultimo_error": "ya no aparece en el comparador"
+      },
+      "comparador:Educa Magnetics 61#Fnac (Perfumes Sevilla)": {
+        "tienda": "Fnac (Perfumes Sevilla)",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 39.52,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "url": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594?oref=859d67ca-2401-f7f6-7207-f86abcceebb6",
+        "url_tienda": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594?oref=859d67ca-2401-f7f6-7207-f86abcceebb6",
+        "url_tienda_fecha": "2026-11-28",
+        "via": "Globerada",
+        "producto_tienda": "Juego de mesa Educa Magnetics 61 piezas",
+        "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg"
       }
     },
     "barbie-deluxe-style-15": {
