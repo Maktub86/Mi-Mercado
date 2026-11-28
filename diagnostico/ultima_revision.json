@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-28T20:56:17+00:00",
-  "leidos": 52,
-  "fallos": 10,
+  "fecha": "2026-11-28T21:00:34+00:00",
+  "leidos": 51,
+  "fallos": 12,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -242,9 +242,10 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 24.0,
-      "metodo": "generico",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 403",
+      "pistas": {}
     },
     {
       "producto": "peluche-pikachu",
@@ -518,6 +519,21 @@
       "producto": "llavero-asterix",
       "tienda": "Toy Planet",
       "url": "buscar:www.toyplanet.com:Llavero Asterix",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "teclado-rockjam-compacto-de-61-teclas",
+      "tienda": "Globerada",
+      "url": "comparador:Teclado RockJam compacto de 61 teclas",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "teclado-rockjam-compacto-de-61-teclas",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Teclado RockJam compacto de 61 teclas",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",

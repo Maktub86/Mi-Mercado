@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:56:17+00:00",
+  "actualizado": "2026-11-28T21:00:34+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -5674,7 +5674,8 @@
           "media": 3.7,
           "total": 3,
           "maximo": 5
-        }
+        },
+        "ultimo_error": "bloqueado: la tienda respondió 403"
       },
       "comparador:Peluche pikachu#Amazon": {
         "tienda": "Amazon",
@@ -7154,6 +7155,14 @@
         "imagen": "https://m.media-amazon.com/images/I/61snZKriW0L.jpg"
       },
       "buscar:www.toyplanet.com:Llavero Asterix": {
+        "tienda": "Toy Planet",
+        "historial": [],
+        "ultima_comprobacion": "2026-11-28",
+        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
+      }
+    },
+    "teclado-rockjam-compacto-de-61-teclas": {
+      "buscar:www.toyplanet.com:Teclado RockJam compacto de 61 teclas": {
         "tienda": "Toy Planet",
         "historial": [],
         "ultima_comprobacion": "2026-11-28",
