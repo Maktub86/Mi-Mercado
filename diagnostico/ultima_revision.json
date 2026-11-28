@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-28T20:40:01+00:00",
-  "leidos": 45,
-  "fallos": 9,
+  "fecha": "2026-11-28T20:56:17+00:00",
+  "leidos": 52,
+  "fallos": 10,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -455,6 +455,69 @@
       "producto": "zapatillas-slip-ins",
       "tienda": "Toy Planet",
       "url": "buscar:www.toyplanet.com:Zapatillas Slip-ins",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "mochila-saco",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 13.8
+        },
+        {
+          "tienda": "Under Armour",
+          "precio": 13.8
+        },
+        {
+          "tienda": "Direct Running",
+          "precio": 20.14
+        },
+        {
+          "tienda": "Miravia (Esport As)",
+          "precio": 22.0
+        }
+      ]
+    },
+    {
+      "producto": "mochila-saco",
+      "tienda": "Toy Planet",
+      "url": "https://www.toyplanet.com/products/mochila-saco-champions-ultimate-35x46",
+      "precio": 14.99,
+      "metodo": "shopify",
+      "error": null
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Tradeinn",
+      "url": "https://www.tradeinn.com/techinn/es/sd-toys-llavero-rubber-obelix-reversible/141372745/p",
+      "precio": 5.99,
+      "metodo": "generico",
+      "error": null
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-obelix-plastico-12-cm.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-obelix-plastico-12-cm.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 11.82
+        }
+      ]
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Llavero Asterix",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",

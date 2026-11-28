@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-28T20:40:01+00:00",
+  "actualizado": "2026-11-28T20:56:17+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -7027,6 +7027,133 @@
         "imagen": "https://m.media-amazon.com/images/I/417RugtMExL._SL500_.jpg"
       },
       "buscar:www.toyplanet.com:Zapatillas Slip-ins": {
+        "tienda": "Toy Planet",
+        "historial": [],
+        "ultima_comprobacion": "2026-11-28",
+        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
+      }
+    },
+    "mochila-saco": {
+      "comparador:Mochila saco#Amazon": {
+        "tienda": "Amazon",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 13.8,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "url": "https://www.amazon.es/dp/B0DH653KSG/ref=asc_df_B0DH653KSG1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3fd0e6592",
+        "url_tienda": "https://www.amazon.es/dp/B0DH653KSG/ref=asc_df_B0DH653KSG1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3fd0e6592",
+        "url_tienda_fecha": "2026-11-28",
+        "via": "Globerada",
+        "producto_tienda": "Under Armour Hustle Sackpack 00 unisex",
+        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg"
+      },
+      "comparador:Mochila saco#Under Armour": {
+        "tienda": "Under Armour",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 13.8,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "url": "https://www.underarmour.es/es-es/p/ua-hustle/6000519.html?dwvar_6000519_color=410&dwvar_6000519_size=OSFM",
+        "url_tienda": "https://www.underarmour.es/es-es/p/ua-hustle/6000519.html?dwvar_6000519_color=410&dwvar_6000519_size=OSFM",
+        "url_tienda_fecha": "2026-11-28",
+        "via": "Globerada",
+        "producto_tienda": "Mochila Under Armour Hustle Midnight Marino Azul / Midnight Marino Azul / Metalico Plata Talla única",
+        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg"
+      },
+      "comparador:Mochila saco#Direct Running": {
+        "tienda": "Direct Running",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 20.14,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "url": "https://direct-running.es/6000519-410-mochila-under-armour-hustle-midnight-navy-midnight-navy-metallic-silver-tu?variant=10867351",
+        "url_tienda": "https://direct-running.es/6000519-410-mochila-under-armour-hustle-midnight-navy-midnight-navy-metallic-silver-tu?variant=10867351",
+        "url_tienda_fecha": "2026-11-28",
+        "via": "Globerada",
+        "producto_tienda": "Mochila Under Armour Hustle Azul",
+        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg"
+      },
+      "comparador:Mochila saco#Miravia (Esport As)": {
+        "tienda": "Miravia (Esport As)",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 22.0,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "url": "https://www.miravia.es/p/i1374582159545689-s6187339470034265.html?siteRegion=es",
+        "url_tienda": "https://www.miravia.es/p/i1374582159545689-s6187339470034265.html?siteRegion=es",
+        "url_tienda_fecha": "2026-11-28",
+        "via": "Globerada",
+        "producto_tienda": "Complementos Under Armour modelo Ua Hustle Sackpack en color Marino",
+        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg"
+      },
+      "buscar:www.toyplanet.com:Mochila saco": {
+        "tienda": "Toy Planet",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 14.99,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "titulo": "Mochila Saco Champions Ultimate  35x46",
+        "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPSTP017112_1.png?v=1751981047",
+        "url": "https://www.toyplanet.com/products/mochila-saco-champions-ultimate-35x46"
+      }
+    },
+    "llavero-asterix": {
+      "https://www.tradeinn.com/techinn/es/sd-toys-llavero-rubber-obelix-reversible/141372745/p": {
+        "tienda": "Tradeinn",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 5.99,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "valoracion": {
+          "media": 4.6,
+          "total": 4838,
+          "maximo": 5
+        },
+        "titulo": "SD Toys Llavero Rubber Obelix Reversible",
+        "imagen": "https://www.tradeinn.com/f/14137/141372745/sd-toys-llavero-rubber-obelix-reversible.webp"
+      },
+      "comparador:Llavero Asterix#Amazon": {
+        "tienda": "Amazon",
+        "historial": [
+          {
+            "fecha": "2026-11-28",
+            "precio": 11.82,
+            "disponible": true
+          }
+        ],
+        "ultima_comprobacion": "2026-11-28",
+        "url": "https://www.amazon.es/dp/B08HDJ5DMZ/ref=asc_df_B08HDJ5DMZ1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3fe7f2fd7",
+        "url_tienda": "https://www.amazon.es/dp/B08HDJ5DMZ/ref=asc_df_B08HDJ5DMZ1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3fe7f2fd7",
+        "url_tienda_fecha": "2026-11-28",
+        "via": "Globerada",
+        "producto_tienda": "Plastoy Astérix Llavero Chibi Obélix - Plástico - 12 cm",
+        "imagen": "https://m.media-amazon.com/images/I/61snZKriW0L.jpg"
+      },
+      "buscar:www.toyplanet.com:Llavero Asterix": {
         "tienda": "Toy Planet",
         "historial": [],
         "ultima_comprobacion": "2026-11-28",
