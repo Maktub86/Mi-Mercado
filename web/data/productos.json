@@ -1656,6 +1656,43 @@
           "eci_buscar": "Botella aluminio (alcampo, primark) como el de las niñas"
         }
       ]
+    },
+    {
+      "id": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "nombre": "Paraguas (da igual de donde) Xl de Señor Mayor",
+      "para": "Alejandro",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": 6.9,
+      "busqueda": "Paraguas (da igual de donde) Xl de Señor Mayor",
+      "enlaces": [
+        {
+          "tienda": "Carrefour",
+          "url": "https://www.carrefour.es/paraguas-xl-130-cm-apertura-automatica-y-antiviento-8-paneles-gris/8445045067908/p"
+        },
+        {
+          "tienda": "Amazon",
+          "amazon_buscar": "Paraguas (da igual de donde) Xl de Señor Mayor"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "Paraguas (da igual de donde) Xl de Señor Mayor"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "Paraguas (da igual de donde) Xl de Señor Mayor"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "Paraguas (da igual de donde) Xl de Señor Mayor"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "eci_buscar": "Paraguas (da igual de donde) Xl de Señor Mayor"
+        }
+      ]
     }
   ],
   "categorias": [
