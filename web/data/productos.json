@@ -1623,6 +1623,39 @@
           "eci_buscar": "Portabebés para Muñecas"
         }
       ]
+    },
+    {
+      "id": "botella-aluminio-alcampo-primark-como-el-de-las-ninas",
+      "nombre": "Botella aluminio (alcampo, primark) como el de las niñas",
+      "para": "Alejandro",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": 10.0,
+      "busqueda": "Botella aluminio (alcampo, primark) como el de las niñas",
+      "enlaces": [
+        {
+          "tienda": "Amazon",
+          "amazon_buscar": "Botella aluminio (alcampo, primark) como el de las niñas"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "Botella aluminio (alcampo, primark) como el de las niñas"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "Botella aluminio (alcampo, primark) como el de las niñas"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "Botella aluminio (alcampo, primark) como el de las niñas"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "eci_buscar": "Botella aluminio (alcampo, primark) como el de las niñas"
+        }
+      ]
     }
   ],
   "categorias": [
