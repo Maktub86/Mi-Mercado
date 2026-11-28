@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-28T20:33:34+00:00",
-  "leidos": 42,
-  "fallos": 7,
+  "fecha": "2026-11-28T20:40:01+00:00",
+  "leidos": 45,
+  "fallos": 9,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -406,6 +406,55 @@
       "producto": "botella-aluminio-alcampo-primark-como-el-de-las-ninas",
       "tienda": "Toy Planet",
       "url": "buscar:www.toyplanet.com:Botella aluminio (alcampo, primark) como el de las niñas",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Carrefour",
+      "url": "https://www.carrefour.es/paraguas-xl-130-cm-apertura-automatica-y-antiviento-8-paneles-gris/8445045067908/p",
+      "precio": 6.9,
+      "metodo": "generico",
+      "error": null
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Globerada",
+      "url": "comparador:Paraguas (da igual de donde) Xl de Señor Mayor",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Paraguas (da igual de donde) Xl de Señor Mayor",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "zapatillas-slip-ins",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/skechers-slip-ins-go-walk-flex-grand-entry-women-124836-olive-green.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/skechers-slip-ins-go-walk-flex-grand-entry-women-124836-olive-green.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 42.0
+        },
+        {
+          "tienda": "Deporvillage",
+          "precio": 50.95
+        }
+      ]
+    },
+    {
+      "producto": "zapatillas-slip-ins",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Zapatillas Slip-ins",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",
