@@ -1759,6 +1759,43 @@
           "buscar": "Mochila saco"
         }
       ]
+    },
+    {
+      "id": "llavero-asterix",
+      "nombre": "Llavero Asterix",
+      "para": "Alejandro",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": 5.99,
+      "busqueda": "Llavero Asterix",
+      "enlaces": [
+        {
+          "tienda": "Tradeinn",
+          "url": "https://www.tradeinn.com/techinn/es/sd-toys-llavero-rubber-obelix-reversible/141372745/p"
+        },
+        {
+          "tienda": "Amazon",
+          "amazon_buscar": "Llavero Asterix"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "Llavero Asterix"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "Llavero Asterix"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "Llavero Asterix"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "eci_buscar": "Llavero Asterix"
+        }
+      ]
     }
   ],
   "categorias": [
