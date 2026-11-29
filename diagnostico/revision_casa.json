@@ -1,13 +1,13 @@
 {
-  "fecha": "2026-11-27T22:10:44+00:00",
-  "leidos": 27,
-  "fallos": 78,
+  "fecha": "2026-11-29T21:36:31+00:00",
+  "leidos": 53,
+  "fallos": 60,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
       "tienda": "El Corte Inglés (Willow)",
       "url": "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/",
-      "precio": 28.95,
+      "precio": 23.16,
       "metodo": "navegador",
       "error": null
     },
@@ -15,7 +15,7 @@
       "producto": "monster-high-moonspell",
       "tienda": "El Corte Inglés (Layla)",
       "url": "https://www.elcorteingles.es/juguetes/A200825479-muneca-moonspell-magic-layla-crystal-monster-high-mattel/",
-      "precio": 28.95,
+      "precio": 23.16,
       "metodo": "navegador",
       "error": null
     },
@@ -40,8 +40,27 @@
     {
       "producto": "monster-high-moonspell",
       "tienda": "Globerada",
-      "url": "comparador:Monster High Moonspell",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
+      "ofertas": [
+        {
+          "tienda": "Abacus",
+          "precio": 27.99
+        },
+        {
+          "tienda": "Amazon Marketplace (TradeINN)",
+          "precio": 28.93
+        },
+        {
+          "tienda": "Juguettos",
+          "precio": 29.99
+        },
+        {
+          "tienda": "Ferretería Ibermadrid",
+          "precio": 34.15
+        }
+      ]
     },
     {
       "producto": "monster-high-moonspell",
@@ -71,15 +90,35 @@
       "producto": "playmobil-71613-abuelos",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/playmobil-abuelos-y-bebe",
-      "precio": 9.99,
-      "metodo": "shopify",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 429",
+      "pistas": {}
     },
     {
       "producto": "playmobil-71613-abuelos",
       "tienda": "Globerada",
-      "url": "comparador:Playmobil 71613",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/playmobil-my-life-abuelos-y-bebe-71613.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/playmobil-my-life-abuelos-y-bebe-71613.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon Marketplace (dinydon)",
+          "precio": 10.95
+        },
+        {
+          "tienda": "Miravia (The Box of Toys)",
+          "precio": 14.08
+        },
+        {
+          "tienda": "Pixmania",
+          "precio": 15.26
+        },
+        {
+          "tienda": "OnBuy (AMI VENTURES INC.)",
+          "precio": 66.82
+        }
+      ]
     },
     {
       "producto": "playmobil-71613-abuelos",
@@ -130,7 +169,7 @@
       "producto": "barbie-boda-chelsea",
       "tienda": "El Corte Inglés",
       "url": "https://www.elcorteingles.es/juguetes/A43676866-barbie-conjunto-de-boda-con-munecos-novios/",
-      "precio": 59.99,
+      "precio": 47.99,
       "metodo": "navegador",
       "error": null
     },
@@ -140,14 +179,25 @@
       "url": "amazon:Pets Alive elefante",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
       "producto": "mami-elefante-pets-alive",
       "tienda": "Globerada",
-      "url": "comparador:Pets Alive elefante",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/zuru-pets-alive-mama-elefante-y-bebes-sorpresa.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/zuru-pets-alive-mama-elefante-y-bebes-sorpresa.html",
+      "ofertas": [
+        {
+          "tienda": "Juguettos",
+          "precio": 49.99
+        },
+        {
+          "tienda": "Carrefour",
+          "precio": 53.98
+        }
+      ]
     },
     {
       "producto": "mami-elefante-pets-alive",
@@ -159,18 +209,18 @@
       "producto": "mami-elefante-pets-alive",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/pets-alive-mommy-elephant-con-bebes-elefante-sorpresa",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 49.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "mami-elefante-pets-alive",
       "tienda": "El Corte Inglés",
       "url": "https://www.elcorteingles.es/juguetes/A201380731-peluche-electronico-mami-elefante-y-sus-bebes-de-pets-alive/",
-      "precio": 49.99,
-      "metodo": "navegador",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: el navegador tardó demasiado",
+      "pistas": {}
     },
     {
       "producto": "mirrormi-fashion",
@@ -185,9 +235,10 @@
       "producto": "mirrormi-fashion",
       "tienda": "Amazon (Suki)",
       "url": "https://www.amazon.es/dp/B0GKNCH9X9",
-      "precio": 34.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "mirrormi-fashion",
@@ -201,8 +252,19 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "comparador:Mirrormi",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
+      "ofertas": [
+        {
+          "tienda": "Electropolis",
+          "precio": 33.63
+        },
+        {
+          "tienda": "Amazon",
+          "precio": 34.99
+        }
+      ]
     },
     {
       "producto": "mirrormi-fashion",
@@ -216,46 +278,8 @@
       "url": "eci:Mirrormi",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: el navegador tardó demasiado",
       "pistas": {}
-    },
-    {
-      "producto": "clementoni-nail-art",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0B4KQMTVM",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "clementoni-nail-art",
-      "tienda": "Toy Planet",
-      "url": "https://www.toyplanet.com/products/crazy-chic-nail-art-studio-clementoni",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
-    },
-    {
-      "producto": "clementoni-nail-art",
-      "tienda": "Globerada",
-      "url": "comparador:Clementoni Nail Art Studio",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "clementoni-nail-art",
-      "tienda": "Idealo",
-      "url": "idealo:Clementoni Nail Art Studio",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "clementoni-nail-art",
-      "tienda": "El Corte Inglés",
-      "url": "https://www.elcorteingles.es/juguetes/A51770952-juego-de-manualidades-nail-art-gel-uv-studio-canala-toys/",
-      "precio": 34.99,
-      "metodo": "navegador",
-      "error": null
     },
     {
       "producto": "educa-magnetics-61",
@@ -278,8 +302,27 @@
     {
       "producto": "educa-magnetics-61",
       "tienda": "Globerada",
-      "url": "comparador:Educa Magnetics 61",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
+      "ofertas": [
+        {
+          "tienda": "Amazon Marketplace (PACIJO)",
+          "precio": 30.22
+        },
+        {
+          "tienda": "Amazon",
+          "precio": 34.99
+        },
+        {
+          "tienda": "Imosver",
+          "precio": 39.89
+        },
+        {
+          "tienda": "Fnac",
+          "precio": 42.99
+        }
+      ]
     },
     {
       "producto": "educa-magnetics-61",
@@ -293,68 +336,7 @@
       "url": "eci:Educa Magnetics 61",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: el navegador tardó demasiado",
-      "pistas": {}
-    },
-    {
-      "producto": "peekimo",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0G83BCVW8",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "peekimo",
-      "tienda": "Globerada",
-      "url": "comparador:Peekimo",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "peekimo",
-      "tienda": "Idealo",
-      "url": "idealo:Peekimo",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "peekimo",
-      "tienda": "Toy Planet",
-      "url": "https://www.toyplanet.com/products/peekimo-mascota-interactiva-con-mas-de-100-sonidos",
-      "precio": 29.99,
-      "metodo": "shopify",
-      "error": null
-    },
-    {
-      "producto": "peekimo",
-      "tienda": "El Corte Inglés",
-      "url": "https://www.elcorteingles.es/juguetes/A201020093-mascota-electronica-peekimo-rosa-penny-con-pila-y-accesorios-incluidos-spin-master/",
-      "precio": 29.99,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "barbie-deluxe-style-15",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0G43VCRD4",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "barbie-deluxe-style-15",
-      "tienda": "Idealo",
-      "url": "idealo:Barbie Deluxe Style 15 JJN73",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "barbie-deluxe-style-15",
-      "tienda": "El Corte Inglés",
-      "url": "https://www.elcorteingles.es/juguetes/A201417930-barbie-deluxe-style-vestido-look-barbiecore-rosa-intenso-con-accesorios-plateados-y-detalles-de-moda/",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: el navegador tardó demasiado",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -394,53 +376,6 @@
       "error": "no encontrado en el comparador"
     },
     {
-      "producto": "barbie-cascanueces-trineo",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0G42LDBDW",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "barbie-cascanueces-trineo",
-      "tienda": "Toys R Us",
-      "url": "https://www.toysrus.es/Barbie-El-Cascanueces-Caballo-y-Trineo-del-Reino-de-los-Dulces/p/K1105772",
-      "precio": 39.49,
-      "metodo": "generico",
-      "error": null
-    },
-    {
-      "producto": "barbie-cascanueces-trineo",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:Cascanueces caballo trineo",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "barbie-cascanueces-trineo",
-      "tienda": "Globerada",
-      "url": "comparador:Barbie Cascanueces trineo",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "barbie-cascanueces-trineo",
-      "tienda": "Idealo",
-      "url": "idealo:Barbie Cascanueces trineo",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "barbie-cascanueces-trineo",
-      "tienda": "El Corte Inglés",
-      "url": "eci:Cascanueces trineo",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: el navegador tardó demasiado",
-      "pistas": {}
-    },
-    {
       "producto": "barbie-cascanueces-bailarina",
       "tienda": "Toys R Us",
       "url": "https://www.toysrus.es/Barbie-en-el-Cascanueces-Clara-con-tut%C3%BA/p/K1105770",
@@ -459,8 +394,31 @@
     {
       "producto": "barbie-cascanueces-bailarina",
       "tienda": "Globerada",
-      "url": "comparador:Barbie Cascanueces Clara",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/barbie-clara-en-el-cascanueces-muneca-con-efecto-cambio-de-tutu-y-medallon-corazon-jlw53.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/barbie-clara-en-el-cascanueces-muneca-con-efecto-cambio-de-tutu-y-medallon-corazon-jlw53.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 23.16
+        },
+        {
+          "tienda": "Raijuguetes",
+          "precio": 29.5
+        },
+        {
+          "tienda": "Juguettos",
+          "precio": 29.99
+        },
+        {
+          "tienda": "Pixmania",
+          "precio": 34.08
+        },
+        {
+          "tienda": "Ferretería Ibermadrid",
+          "precio": 34.15
+        }
+      ]
     },
     {
       "producto": "barbie-cascanueces-bailarina",
@@ -481,466 +439,7 @@
       "producto": "barbie-cascanueces-bailarina",
       "tienda": "El Corte Inglés",
       "url": "https://www.elcorteingles.es/juguetes/A201417926-barbie-cascanueces-clara-muneca-con-tutu-transformable-degradado-collar-con-corazon-y-regalo-incluido/",
-      "precio": 28.95,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "haba-bichos",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0GQHJW4PR",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "haba-bichos",
-      "tienda": "Globerada",
-      "url": "comparador:HABA Bichos",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "haba-bichos",
-      "tienda": "Idealo",
-      "url": "idealo:HABA Bichos",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "haba-bichos",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:HABA Bichos",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "haba-bichos",
-      "tienda": "El Corte Inglés",
-      "url": "eci:HABA Bichos",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/8467578122",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "Amazon (lectura fácil)",
-      "url": "https://www.amazon.es/dp/849107273X",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "Casa del Libro",
-      "url": "https://www.casadellibro.com/libro-la-pandilla-de-la-ardilla-3-como-consolar-a-una-ardilla/9788467578126/2597851",
-      "precio": null,
-      "metodo": "generico",
-      "error": null,
-      "pistas": {
-        "bytes": 638755,
-        "titulo": "La pandilla de la ardilla 3. Cómo consolar a una ardilla | Begoña Oro | Casa del Libro",
-        "captcha": false,
-        "json_ld": 1,
-        "marcas": [
-          "availability"
-        ]
-      }
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "Globerada",
-      "url": "comparador:consolar ardilla",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "Idealo",
-      "url": "idealo:consolar ardilla",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-consolar-ardilla",
-      "tienda": "El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A26291833-como-consolar-a-una-ardilla-lectura-facil-tapa-blanda/",
-      "precio": 9.02,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Frozen · Amazon",
-      "url": "https://www.amazon.es/dp/8499515096",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Frozen Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Frozen 2 · Amazon",
-      "url": "https://www.amazon.es/dp/8499519164",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Frozen 2 Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Encanto · Amazon",
-      "url": "https://www.amazon.es/dp/849951992X",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Encanto Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Elemental · Amazon",
-      "url": "https://www.amazon.es/dp/8418940840",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Elemental Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Elio · Amazon",
-      "url": "amazon:Elio Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Elio Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Coco · Amazon",
-      "url": "https://www.amazon.es/dp/8416913870",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Coco Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Red · Amazon",
-      "url": "amazon:Red Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Red Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Toy Story 4 · Amazon",
-      "url": "amazon:Toy Story 4 Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Toy Story 4 Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Zootrópolis 2 · Amazon",
-      "url": "amazon:Zootrópolis 2 Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Zootrópolis 2 Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Los Increíbles 2 · Amazon",
-      "url": "amazon:Los Increíbles 2 Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Los Increíbles 2 Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Buscando a Dory · Amazon",
-      "url": "amazon:Buscando a Dory Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Buscando a Dory Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Big Hero 6 · Amazon",
-      "url": "https://www.amazon.es/dp/8499516238",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Globerada",
-      "url": "comparador:Big Hero 6 Gran libro de la película",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Frozen · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A40340199-frozen-gran-libro-de-la-pelicula/",
-      "precio": 11.35,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Frozen 2 · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A31256109-frozen-2-gran-libro-de-la-pelicula/",
-      "precio": 5.65,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Encanto · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A48700201-encanto-gran-libro-de-la-pelicula/",
-      "precio": 11.35,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Elemental · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A47321988-elemental-gran-libro-de-la-pelicula-tapa-dura/",
-      "precio": 5.65,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Elio · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A54925419-elio-gran-libro-de-la-pelicula-tapa-dura/",
-      "precio": 12.3,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Coco · El Corte Inglés",
-      "url": "eci:Coco Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Red · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A41986921-red-gran-libro-de-la-pelicula-tapa-dura/",
-      "precio": null,
-      "metodo": "navegador",
-      "error": "precio dudoso (2.37 €): posible producto equivocado",
-      "pistas": {
-        "bytes": 795107,
-        "titulo": "Red. Gran Libro de la película (Tapa dura) · DISNEY (PLANETA) · El Corte Inglés",
-        "captcha": false,
-        "json_ld": 2,
-        "marcas": [
-          "availability"
-        ]
-      }
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Toy Story 4 · El Corte Inglés",
-      "url": "eci:Toy Story 4 Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Zootrópolis 2 · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A56827752-zootropolis-2-gran-libro-de-la-pelicula/",
-      "precio": 12.3,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Los Increíbles 2 · El Corte Inglés",
-      "url": "https://www.elcorteingles.es/libros/A25924986-los-increibles-2-gran-libro-de-la-pelicula-tapa-dura/",
-      "precio": 11.35,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Buscando a Dory · El Corte Inglés",
-      "url": "eci:Buscando a Dory Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "libro-disney-gran-libro",
-      "tienda": "Big Hero 6 · El Corte Inglés",
-      "url": "eci:Big Hero 6 Gran libro de la película",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "monster-high-cleo",
-      "tienda": "Toy Planet",
-      "url": "https://www.toyplanet.com/products/monster-high-dawn-of-the-dance-cleo-de-nile-creeproduction",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
-    },
-    {
-      "producto": "monster-high-cleo",
-      "tienda": "Globerada",
-      "url": "comparador:Monster High Cleo",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "monster-high-cleo",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0CMGXG262",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "monster-high-cleo",
-      "tienda": "Idealo",
-      "url": "idealo:Monster High Cleo",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "monster-high-cleo",
-      "tienda": "El Corte Inglés",
-      "url": "https://www.elcorteingles.es/juguetes/A200276899-monster-high-muneca-cleo-de-nile-con-accesorios/",
-      "precio": 34.99,
-      "metodo": "navegador",
-      "error": null
-    },
-    {
-      "producto": "monster-high-frankie",
-      "tienda": "Toy Planet",
-      "url": "https://www.toyplanet.com/products/monster-high-dawn-of-the-dance-frankie-stein",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
-    },
-    {
-      "producto": "monster-high-frankie",
-      "tienda": "Globerada",
-      "url": "comparador:Monster High Doll With Pet Frankie",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "monster-high-frankie",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0FDH2BVXH",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "monster-high-frankie",
-      "tienda": "Idealo",
-      "url": "idealo:Monster High Doll With Pet Frankie",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "monster-high-frankie",
-      "tienda": "El Corte Inglés",
-      "url": "https://www.elcorteingles.es/juguetes/A200276911-monster-high-frankie-stein-busto-de-muneca-para-peinar/",
-      "precio": 50.99,
+      "precio": 23.16,
       "metodo": "navegador",
       "error": null
     },
@@ -995,24 +494,31 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 23.46,
+      "precio": 23.68,
       "metodo": "generico",
       "error": null
     },
     {
       "producto": "peluche-pikachu",
       "tienda": "Amazon",
-      "url": "amazon:Peluche pikachu",
+      "url": "https://www.amazon.es/dp/B0C8QF3CFM",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "bloqueado: Amazon pidió un captcha",
       "pistas": {}
     },
     {
       "producto": "peluche-pikachu",
       "tienda": "Globerada",
-      "url": "comparador:Peluche pikachu",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/jazwares-pikachu-1-20cm.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/jazwares-pikachu-1-20cm.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 19.99
+        }
+      ]
     },
     {
       "producto": "peluche-pikachu",
@@ -1037,7 +543,7 @@
       "metodo": "navegador",
       "error": "precio dudoso (129.95 €): posible producto equivocado",
       "pistas": {
-        "bytes": 815342,
+        "bytes": 808863,
         "titulo": "Peluche interactivo Puppetronic Real FX Pikachu Pokémon Famosa · Famosa · El Corte Inglés",
         "captcha": false,
         "json_ld": 2,
@@ -1050,9 +556,10 @@
       "producto": "dreamon-heladeria-juguete",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0DB1TBK7N",
-      "precio": 39.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "dreamon-heladeria-juguete",
@@ -1085,45 +592,6 @@
       "pistas": {}
     },
     {
-      "producto": "ikidiki-walkie-talkie",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0GF1NKYVP",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "ikidiki-walkie-talkie",
-      "tienda": "Globerada",
-      "url": "comparador:iKidiki Walkie Talkie",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "ikidiki-walkie-talkie",
-      "tienda": "Idealo",
-      "url": "idealo:iKidiki Walkie Talkie",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "ikidiki-walkie-talkie",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:iKidiki Walkie Talkie",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "ikidiki-walkie-talkie",
-      "tienda": "El Corte Inglés",
-      "url": "eci:iKidiki Walkie Talkie",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0D5RMQW64",
@@ -1135,8 +603,15 @@
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
-      "url": "comparador:Party & Co. Disney, Juego de Mesa",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/jumbo-party-co.-disney-100-anniversary-juego-de-mesa-juego-familiar-para-todas-las-edades-version-holandesa.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/jumbo-party-co.-disney-100-anniversary-juego-de-mesa-juego-familiar-para-todas-las-edades-version-holandesa.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 29.28
+        }
+      ]
     },
     {
       "producto": "party-co-disney-juego-de-mesa",
@@ -1173,8 +648,15 @@
     {
       "producto": "marvin-s-magic-30-boligrafos-magicos",
       "tienda": "Globerada",
-      "url": "comparador:Marvin's Magic 30 Bolígrafos Mágicos",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/marvins-magic-30-boligrafos-magicos-cambio-de-color-ninos-5-boligrafos-magicos-cambia-color-dibujo-3d-sin-manchas-puntas-borrables-marca-de-magia-reconocida.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/marvins-magic-30-boligrafos-magicos-cambio-de-color-ninos-5-boligrafos-magicos-cambia-color-dibujo-3d-sin-manchas-puntas-borrables-marca-de-magia-reconocida.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon Marketplace (Marvin's Magic)",
+          "precio": 19.51
+        }
+      ]
     },
     {
       "producto": "marvin-s-magic-30-boligrafos-magicos",
@@ -1212,8 +694,39 @@
     {
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
       "tienda": "Globerada",
-      "url": "comparador:LEGO Classic Amigos Nutritivos Creativos 11039",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/lego-classic-amigos-nutritivos-creativos-11039.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/lego-classic-amigos-nutritivos-creativos-11039.html",
+      "ofertas": [
+        {
+          "tienda": "Juguettos",
+          "precio": 11.99
+        },
+        {
+          "tienda": "Miravia (Juguetilandia)",
+          "precio": 13.93
+        },
+        {
+          "tienda": "Sport is good",
+          "precio": 15.0
+        },
+        {
+          "tienda": "Miravia (JUGUETES FANCY)",
+          "precio": 17.4
+        },
+        {
+          "tienda": "Miravia (Playmycenter)",
+          "precio": 20.8
+        },
+        {
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 22.75
+        },
+        {
+          "tienda": "Miravia (Marana Tribu)",
+          "precio": 28.99
+        }
+      ]
     },
     {
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
@@ -1240,45 +753,6 @@
       "pistas": {}
     },
     {
-      "producto": "poperfun-16-pulgadas-pizarra-led-ninos-recargable",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0HDP26NCN",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "poperfun-16-pulgadas-pizarra-led-ninos-recargable",
-      "tienda": "Globerada",
-      "url": "comparador:POPERFUN 16 Pulgadas Pizarra LED Niños Recargable",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "poperfun-16-pulgadas-pizarra-led-ninos-recargable",
-      "tienda": "Idealo",
-      "url": "idealo:POPERFUN 16 Pulgadas Pizarra LED Niños Recargable",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "poperfun-16-pulgadas-pizarra-led-ninos-recargable",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:POPERFUN 16 Pulgadas Pizarra LED Niños Recargable",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "poperfun-16-pulgadas-pizarra-led-ninos-recargable",
-      "tienda": "El Corte Inglés",
-      "url": "eci:POPERFUN 16 Pulgadas Pizarra LED Niños Recargable",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
       "producto": "bolso-nina-con-accesorios",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0H4KJ85YY",
@@ -1290,8 +764,15 @@
     {
       "producto": "bolso-nina-con-accesorios",
       "tienda": "Globerada",
-      "url": "comparador:Bolso Niña con Accesorios",
-      "error": "no encontrado en el comparador"
+      "url": "https://www.globerada.com/precios/bolso-de-mano-para-nina-con-juego-de-maquillaje-juguete-creativo-para-ninas-de-3-a-6-anos-con-bolsa-accesorios-y-kit-de-maquillaje.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/bolso-de-mano-para-nina-con-juego-de-maquillaje-juguete-creativo-para-ninas-de-3-a-6-anos-con-bolsa-accesorios-y-kit-de-maquillaje.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon Marketplace (Amazon)",
+          "precio": 28.12
+        }
+      ]
     },
     {
       "producto": "bolso-nina-con-accesorios",
@@ -1312,6 +793,339 @@
       "producto": "bolso-nina-con-accesorios",
       "tienda": "El Corte Inglés",
       "url": "eci:Bolso Niña con Accesorios",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "botella-aluminio-alcampo-primark-como-el-de-las-ninas",
+      "tienda": "Amazon",
+      "url": "amazon:Botella aluminio (alcampo, primark) como el de las niñas",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 503",
+      "pistas": {}
+    },
+    {
+      "producto": "botella-aluminio-alcampo-primark-como-el-de-las-ninas",
+      "tienda": "Globerada",
+      "url": "comparador:Botella aluminio (alcampo, primark) como el de las niñas",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "botella-aluminio-alcampo-primark-como-el-de-las-ninas",
+      "tienda": "Idealo",
+      "url": "idealo:Botella aluminio (alcampo, primark) como el de las niñas",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "botella-aluminio-alcampo-primark-como-el-de-las-ninas",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Botella aluminio (alcampo, primark) como el de las niñas",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "botella-aluminio-alcampo-primark-como-el-de-las-ninas",
+      "tienda": "El Corte Inglés",
+      "url": "eci:Botella aluminio (alcampo, primark) como el de las niñas",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Carrefour",
+      "url": "https://www.carrefour.es/paraguas-xl-130-cm-apertura-automatica-y-antiviento-8-paneles-gris/8445045067908/p",
+      "precio": 6.9,
+      "metodo": "generico",
+      "error": null
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Amazon",
+      "url": "amazon:Paraguas (da igual de donde) Xl de Señor Mayor",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 503",
+      "pistas": {}
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Globerada",
+      "url": "comparador:Paraguas (da igual de donde) Xl de Señor Mayor",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Idealo",
+      "url": "idealo:Paraguas (da igual de donde) Xl de Señor Mayor",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Paraguas (da igual de donde) Xl de Señor Mayor",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
+      "tienda": "El Corte Inglés",
+      "url": "eci:Paraguas (da igual de donde) Xl de Señor Mayor",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "zapatillas-slip-ins",
+      "tienda": "Amazon",
+      "url": "https://www.amazon.es/dp/B0BSQRFCPF",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
+    },
+    {
+      "producto": "zapatillas-slip-ins",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/skechers-slip-ins-go-walk-flex-grand-entry-women-124836-olive-green.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/skechers-slip-ins-go-walk-flex-grand-entry-women-124836-olive-green.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 42.0
+        },
+        {
+          "tienda": "Deporvillage",
+          "precio": 50.95
+        }
+      ]
+    },
+    {
+      "producto": "zapatillas-slip-ins",
+      "tienda": "Idealo",
+      "url": "idealo:Zapatillas Slip-ins",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "zapatillas-slip-ins",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Zapatillas Slip-ins",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "zapatillas-slip-ins",
+      "tienda": "El Corte Inglés",
+      "url": "eci:Zapatillas Slip-ins",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "mochila-saco",
+      "tienda": "El Corte Inglés",
+      "url": "https://www.elcorteingles.es/deportes/A52148135-negro-pr-mochila-saco-linear-unisex-adidas/",
+      "precio": 6.99,
+      "metodo": "navegador",
+      "error": null
+    },
+    {
+      "producto": "mochila-saco",
+      "tienda": "Amazon",
+      "url": "amazon:Mochila saco",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "mochila-saco",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 13.8
+        },
+        {
+          "tienda": "Under Armour",
+          "precio": 13.8
+        },
+        {
+          "tienda": "Direct Running",
+          "precio": 20.14
+        },
+        {
+          "tienda": "Miravia (Esport As)",
+          "precio": 22.0
+        }
+      ]
+    },
+    {
+      "producto": "mochila-saco",
+      "tienda": "Idealo",
+      "url": "idealo:Mochila saco",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "mochila-saco",
+      "tienda": "Toy Planet",
+      "url": "https://www.toyplanet.com/products/mochila-saco-champions-ultimate-35x46",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 429",
+      "pistas": {}
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Tradeinn",
+      "url": "https://www.tradeinn.com/techinn/es/sd-toys-llavero-rubber-obelix-reversible/141372745/p",
+      "precio": 5.99,
+      "metodo": "generico",
+      "error": null
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Amazon",
+      "url": "https://www.amazon.es/dp/B08HDJ5DMZ",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-obelix-plastico-12-cm.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-obelix-plastico-12-cm.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 11.82
+        }
+      ]
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Idealo",
+      "url": "idealo:Llavero Asterix",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Llavero Asterix",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "llavero-asterix",
+      "tienda": "El Corte Inglés",
+      "url": "eci:Llavero Asterix",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "teclado-rockjam-compacto-de-61-teclas",
+      "tienda": "Amazon",
+      "url": "https://www.amazon.es/dp/B07FDL3NGT",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
+    },
+    {
+      "producto": "teclado-rockjam-compacto-de-61-teclas",
+      "tienda": "Globerada",
+      "url": "comparador:Teclado RockJam compacto de 61 teclas",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "teclado-rockjam-compacto-de-61-teclas",
+      "tienda": "Idealo",
+      "url": "idealo:Teclado RockJam compacto de 61 teclas",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "teclado-rockjam-compacto-de-61-teclas",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Teclado RockJam compacto de 61 teclas",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "teclado-rockjam-compacto-de-61-teclas",
+      "tienda": "El Corte Inglés",
+      "url": "eci:Teclado RockJam compacto de 61 teclas",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Freshlycosmetics",
+      "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
+      "precio": 22.17,
+      "metodo": "generico",
+      "error": null
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Amazon",
+      "url": "amazon:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 503",
+      "pistas": {}
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Globerada",
+      "url": "comparador:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Idealo",
+      "url": "idealo:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "El Corte Inglés",
+      "url": "eci:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",
