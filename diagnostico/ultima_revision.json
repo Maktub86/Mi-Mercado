@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-28T21:00:34+00:00",
-  "leidos": 51,
-  "fallos": 12,
+  "fecha": "2026-11-29T00:17:56+00:00",
+  "leidos": 55,
+  "fallos": 13,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -29,6 +29,10 @@
         {
           "tienda": "Abacus",
           "precio": 27.99
+        },
+        {
+          "tienda": "Amazon Marketplace (TradeINN)",
+          "precio": 28.93
         },
         {
           "tienda": "Juguettos",
@@ -124,13 +128,17 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
       "ofertas": [
         {
+          "tienda": "Electropolis",
+          "precio": 33.63
+        },
+        {
           "tienda": "Amazon",
-          "precio": 27.64
+          "precio": 34.99
         }
       ]
     },
@@ -149,6 +157,10 @@
       "metodo": "comparador",
       "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "ofertas": [
+        {
+          "tienda": "Amazon Marketplace (PACIJO)",
+          "precio": 30.22
+        },
         {
           "tienda": "Amazon",
           "precio": 34.99
@@ -195,7 +207,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 23.43
+          "precio": 23.16
         },
         {
           "tienda": "Raijuguetes",
@@ -334,12 +346,12 @@
       "pagina": "https://www.globerada.com/precios/lego-classic-amigos-nutritivos-creativos-11039.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 8.99
-        },
-        {
           "tienda": "Juguettos",
           "precio": 11.99
+        },
+        {
+          "tienda": "Temu",
+          "precio": 12.95
         },
         {
           "tienda": "Miravia (Juguetilandia)",
@@ -350,12 +362,12 @@
           "precio": 15.0
         },
         {
-          "tienda": "Miravia (JUGUETES FANCY)",
-          "precio": 17.4
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 17.19
         },
         {
-          "tienda": "PcComponentes (ASD ES)",
-          "precio": 19.66
+          "tienda": "Miravia (JUGUETES FANCY)",
+          "precio": 17.4
         },
         {
           "tienda": "Miravia (Playmycenter)",
@@ -534,6 +546,29 @@
       "producto": "teclado-rockjam-compacto-de-61-teclas",
       "tienda": "Toy Planet",
       "url": "buscar:www.toyplanet.com:Teclado RockJam compacto de 61 teclas",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Freshlycosmetics",
+      "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
+      "precio": 22.17,
+      "metodo": "generico",
+      "error": null
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Globerada",
+      "url": "comparador:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
+      "tienda": "Toy Planet",
+      "url": "buscar:www.toyplanet.com:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",
