@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T01:10:49+00:00",
+  "actualizado": "2026-11-30T20:01:08+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -830,7 +830,7 @@
           },
           {
             "fecha": "2026-11-30",
-            "precio": 15.26,
+            "precio": 18.4,
             "disponible": true
           }
         ],
@@ -902,7 +902,7 @@
           },
           {
             "fecha": "2026-11-30",
-            "precio": 66.82,
+            "precio": 71.2,
             "disponible": true
           }
         ],
@@ -1861,6 +1861,11 @@
             "fecha": "2026-11-29",
             "precio": 42.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-11-30",
+            "precio": 42.99,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-11-30",
@@ -1869,8 +1874,7 @@
         "producto_tienda": "Juego de mesa Educa Magnetics 61 piezas",
         "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
         "url_tienda": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594",
-        "url_tienda_fecha": "2026-11-26",
-        "ultimo_error": "ya no aparece en el comparador"
+        "url_tienda_fecha": "2026-11-26"
       },
       "comparador:Educa Magnetics 61#Fnac (Perfumes Sevilla)": {
         "tienda": "Fnac (Perfumes Sevilla)",
@@ -1927,7 +1931,8 @@
         "url_tienda_fecha": "2026-11-30",
         "via": "Globerada",
         "producto_tienda": "Juego de mesa Educa Magnetics 61 piezas",
-        "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg"
+        "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
+        "ultimo_error": "ya no aparece en el comparador"
       }
     },
     "barbie-deluxe-style-15": {
@@ -7522,7 +7527,8 @@
         ],
         "ultima_comprobacion": "2026-11-30",
         "titulo": "Paraguas Xl 130 Cm, Apertura Automática Y Antiviento, 8 Paneles - Gris",
-        "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8445045067908_1.jpg"
+        "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8445045067908_1.jpg",
+        "ultimo_error": "bloqueado: la tienda respondió 403"
       },
       "buscar:www.toyplanet.com:Paraguas (da igual de donde) Xl de Señor Mayor": {
         "tienda": "Toy Planet",
@@ -7670,7 +7676,8 @@
         "url_tienda_fecha": "2026-11-28",
         "via": "Globerada",
         "producto_tienda": "Mochila Under Armour Hustle Midnight Marino Azul / Midnight Marino Azul / Metalico Plata Talla única",
-        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg"
+        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg",
+        "ultimo_error": "ya no aparece en el comparador"
       },
       "comparador:Mochila saco#Direct Running": {
         "tienda": "Direct Running",
@@ -7687,7 +7694,7 @@
           },
           {
             "fecha": "2026-11-30",
-            "precio": 20.14,
+            "precio": 20.84,
             "disponible": true
           }
         ],

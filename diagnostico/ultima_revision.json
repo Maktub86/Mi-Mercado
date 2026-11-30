@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-30T01:10:49+00:00",
-  "leidos": 52,
-  "fallos": 13,
+  "fecha": "2026-11-30T20:01:08+00:00",
+  "leidos": 50,
+  "fallos": 14,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -65,11 +65,11 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 15.26
+          "precio": 18.4
         },
         {
           "tienda": "OnBuy (AMI VENTURES INC.)",
-          "precio": 66.82
+          "precio": 71.2
         }
       ]
     },
@@ -150,10 +150,6 @@
       "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "ofertas": [
         {
-          "tienda": "Fnac (Weip)",
-          "precio": 29.69
-        },
-        {
           "tienda": "Amazon Marketplace (PACIJO)",
           "precio": 30.22
         },
@@ -164,6 +160,10 @@
         {
           "tienda": "Imosver",
           "precio": 39.89
+        },
+        {
+          "tienda": "Fnac",
+          "precio": 42.99
         }
       ]
     },
@@ -416,9 +416,10 @@
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
       "tienda": "Carrefour",
       "url": "https://www.carrefour.es/paraguas-xl-130-cm-apertura-automatica-y-antiviento-8-paneles-gris/8445045067908/p",
-      "precio": 6.9,
-      "metodo": "generico",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 403",
+      "pistas": {}
     },
     {
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
@@ -473,12 +474,8 @@
           "precio": 13.8
         },
         {
-          "tienda": "Under Armour",
-          "precio": 13.8
-        },
-        {
           "tienda": "Direct Running",
-          "precio": 20.14
+          "precio": 20.84
         },
         {
           "tienda": "Miravia (Esport As)",
