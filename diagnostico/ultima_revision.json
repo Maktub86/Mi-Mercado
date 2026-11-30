@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-11-29T16:03:33+00:00",
-  "leidos": 54,
+  "fecha": "2026-11-30T01:10:49+00:00",
+  "leidos": 52,
   "fallos": 13,
   "enlaces": [
     {
@@ -29,10 +29,6 @@
         {
           "tienda": "Abacus",
           "precio": 27.99
-        },
-        {
-          "tienda": "Amazon Marketplace (TradeINN)",
-          "precio": 28.93
         },
         {
           "tienda": "Juguettos",
@@ -128,17 +124,13 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
       "ofertas": [
         {
-          "tienda": "Electropolis",
-          "precio": 33.63
-        },
-        {
           "tienda": "Amazon",
-          "precio": 34.99
+          "precio": 27.64
         }
       ]
     },
@@ -158,6 +150,10 @@
       "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "ofertas": [
         {
+          "tienda": "Fnac (Weip)",
+          "precio": 29.69
+        },
+        {
           "tienda": "Amazon Marketplace (PACIJO)",
           "precio": 30.22
         },
@@ -168,10 +164,6 @@
         {
           "tienda": "Imosver",
           "precio": 39.89
-        },
-        {
-          "tienda": "Fnac",
-          "precio": 42.99
         }
       ]
     },
@@ -392,7 +384,7 @@
       "ofertas": [
         {
           "tienda": "Amazon Marketplace (Amazon)",
-          "precio": 28.12
+          "precio": 33.03
         }
       ]
     },
@@ -551,7 +543,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 25.87,
+      "precio": 22.17,
       "metodo": "generico",
       "error": null
     },
