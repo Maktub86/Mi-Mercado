@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-11-30T20:01:08+00:00",
+  "actualizado": "2026-11-30T20:45:28+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -6158,45 +6158,6 @@
         "ultimo_error": "precio dudoso (129.95 €): posible producto equivocado"
       }
     },
-    "dreamon-heladeria-juguete": {
-      "buscar:www.toyplanet.com:Dreamon Heladeria Juguete": {
-        "tienda": "Toy Planet",
-        "historial": [],
-        "ultima_comprobacion": "2026-11-30",
-        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
-      },
-      "https://www.amazon.es/dp/B0DB1TBK7N": {
-        "tienda": "Amazon",
-        "historial": [
-          {
-            "fecha": "2026-11-23",
-            "precio": 39.99,
-            "disponible": true
-          },
-          {
-            "fecha": "2026-11-27",
-            "precio": 39.99,
-            "disponible": true
-          }
-        ],
-        "ultima_comprobacion": "2026-11-29",
-        "titulo": "Dreamon Heladeria Juguete - Juguetes Montessori Niños 3 4 Años - Comida de Juguete Madera - Accesorios Cocina Juguetes Regalo Niños Niñas 3 4 5años - Comida Juguete Cocinita (Carrito de Helados)",
-        "imagen": "https://m.media-amazon.com/images/I/81C6--XNNOL._AC_SL1500_.jpg",
-        "valoracion": {
-          "media": 4.4,
-          "total": 108,
-          "maximo": 5
-        },
-        "opiniones_url": "https://www.amazon.es/product-reviews/B0DB1TBK7N",
-        "ultimo_error": "bloqueado: Amazon pidió un captcha"
-      },
-      "eci:Dreamon Heladeria Juguete": {
-        "tienda": "El Corte Inglés",
-        "historial": [],
-        "ultima_comprobacion": "2026-11-29",
-        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
-      }
-    },
     "ikidiki-walkie-talkie": {
       "buscar:www.toyplanet.com:iKidiki Walkie Talkie": {
         "tienda": "Toy Planet",
@@ -7527,8 +7488,7 @@
         ],
         "ultima_comprobacion": "2026-11-30",
         "titulo": "Paraguas Xl 130 Cm, Apertura Automática Y Antiviento, 8 Paneles - Gris",
-        "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8445045067908_1.jpg",
-        "ultimo_error": "bloqueado: la tienda respondió 403"
+        "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8445045067908_1.jpg"
       },
       "buscar:www.toyplanet.com:Paraguas (da igual de donde) Xl de Señor Mayor": {
         "tienda": "Toy Planet",

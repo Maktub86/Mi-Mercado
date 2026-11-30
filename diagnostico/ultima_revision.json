@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-30T20:01:08+00:00",
-  "leidos": 50,
-  "fallos": 14,
+  "fecha": "2026-11-30T20:45:28+00:00",
+  "leidos": 51,
+  "fallos": 12,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -273,21 +273,6 @@
       "error": null
     },
     {
-      "producto": "dreamon-heladeria-juguete",
-      "tienda": "Globerada",
-      "url": "comparador:Dreamon Heladeria Juguete",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "dreamon-heladeria-juguete",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:Dreamon Heladeria Juguete",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
       "url": "https://www.globerada.com/precios/jumbo-party-co.-disney-100-anniversary-juego-de-mesa-juego-familiar-para-todas-las-edades-version-holandesa.html",
@@ -416,10 +401,9 @@
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
       "tienda": "Carrefour",
       "url": "https://www.carrefour.es/paraguas-xl-130-cm-apertura-automatica-y-antiviento-8-paneles-gris/8445045067908/p",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 403",
-      "pistas": {}
+      "precio": 6.9,
+      "metodo": "generico",
+      "error": null
     },
     {
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
