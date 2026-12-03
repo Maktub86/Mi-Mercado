@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-11-29T21:36:31+00:00",
-  "leidos": 53,
-  "fallos": 60,
+  "fecha": "2026-12-03T21:27:16+00:00",
+  "leidos": 59,
+  "fallos": 44,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -32,10 +32,9 @@
       "producto": "monster-high-moonspell",
       "tienda": "Toy Planet (Rae)",
       "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-rae-lumina",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 28.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "monster-high-moonspell",
@@ -45,20 +44,12 @@
       "pagina": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
       "ofertas": [
         {
-          "tienda": "Abacus",
-          "precio": 27.99
-        },
-        {
-          "tienda": "Amazon Marketplace (TradeINN)",
-          "precio": 28.93
-        },
-        {
-          "tienda": "Juguettos",
-          "precio": 29.99
-        },
-        {
           "tienda": "Ferretería Ibermadrid",
           "precio": 34.15
+        },
+        {
+          "tienda": "Abacus",
+          "precio": 34.99
         }
       ]
     },
@@ -66,10 +57,9 @@
       "producto": "monster-high-moonspell",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0G43TFK86",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 34.99,
+      "metodo": "amazon-ofertas",
+      "error": null
     },
     {
       "producto": "monster-high-moonspell",
@@ -81,19 +71,17 @@
       "producto": "playmobil-71613-abuelos",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0D353J66T",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 10.95,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "playmobil-71613-abuelos",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/playmobil-abuelos-y-bebe",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 9.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "playmobil-71613-abuelos",
@@ -112,11 +100,11 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 15.26
+          "precio": 15.03
         },
         {
           "tienda": "OnBuy (AMI VENTURES INC.)",
-          "precio": 66.82
+          "precio": 71.81
         }
       ]
     },
@@ -140,9 +128,22 @@
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B01FKUVX64",
       "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "metodo": "amazon-ofertas",
+      "error": null,
+      "pistas": {
+        "bytes": 1565823,
+        "titulo": "Amazon.es: Barbie Conjunto de Boda con muñecos Novios, Stacie, Chelsea y Accesorios (Mattel DRJ88): Juguetes y juegos",
+        "captcha": false,
+        "json_ld": 0,
+        "cerca_de_a_price": "position:relative}._Y2VyY_afProductImageOverlay_3GIWS{background-color:#0f1111;background-color:var(--aok-sfs-color-page-inverse-normal-bg,#0f1111);height:100%;left:0;opacity:.03;position:absolute;top:0;width:100%;z-index:1} ._Y2VyY_afPricingPricePerUnit_3RKnk,._Y2VyY_afPricingPricePerUnit_3RKnk[dat",
+        "marcas": [
+          "corePrice",
+          "apex_",
+          "availability",
+          "buybox",
+          "Ver todas las opciones de compra"
+        ]
+      }
     },
     {
       "producto": "barbie-boda-chelsea",
@@ -190,10 +191,6 @@
       "pagina": "https://www.globerada.com/precios/zuru-pets-alive-mama-elefante-y-bebes-sorpresa.html",
       "ofertas": [
         {
-          "tienda": "Juguettos",
-          "precio": 49.99
-        },
-        {
           "tienda": "Carrefour",
           "precio": 53.98
         }
@@ -209,36 +206,34 @@
       "producto": "mami-elefante-pets-alive",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/pets-alive-mommy-elephant-con-bebes-elefante-sorpresa",
-      "precio": 49.99,
-      "metodo": "shopify",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 429",
+      "pistas": {}
     },
     {
       "producto": "mami-elefante-pets-alive",
       "tienda": "El Corte Inglés",
       "url": "https://www.elcorteingles.es/juguetes/A201380731-peluche-electronico-mami-elefante-y-sus-bebes-de-pets-alive/",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: el navegador tardó demasiado",
-      "pistas": {}
+      "precio": 49.99,
+      "metodo": "navegador",
+      "error": null
     },
     {
       "producto": "mirrormi-fashion",
       "tienda": "Amazon (Shai)",
       "url": "https://www.amazon.es/dp/B0GKND16BN",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 33.95,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "mirrormi-fashion",
       "tienda": "Amazon (Suki)",
       "url": "https://www.amazon.es/dp/B0GKNCH9X9",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 34.99,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "mirrormi-fashion",
@@ -252,16 +247,16 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-suki-goldpetal-muneca-de-moda-15-articulaciones-255253.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "ofertas": [
         {
-          "tienda": "Electropolis",
-          "precio": 33.63
+          "tienda": "Amazon",
+          "precio": 33.99
         },
         {
-          "tienda": "Amazon",
+          "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
           "precio": 34.99
         }
       ]
@@ -278,17 +273,16 @@
       "url": "eci:Mirrormi",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: el navegador tardó demasiado",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
       "producto": "educa-magnetics-61",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0CSPQ6MSQ",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 31.01,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "educa-magnetics-61",
@@ -306,10 +300,6 @@
       "metodo": "comparador",
       "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "ofertas": [
-        {
-          "tienda": "Amazon Marketplace (PACIJO)",
-          "precio": 30.22
-        },
         {
           "tienda": "Amazon",
           "precio": 34.99
@@ -344,18 +334,44 @@
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0BJLD278H",
       "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "metodo": "amazon-ofertas",
+      "error": null,
+      "pistas": {
+        "bytes": 1908095,
+        "titulo": "Amazon.es: MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucs",
+        "captcha": false,
+        "json_ld": 0,
+        "cerca_de_a_price": "position:relative}._Y2VyY_afProductImageOverlay_3GIWS{background-color:#0f1111;background-color:var(--aok-sfs-color-page-inverse-normal-bg,#0f1111);height:100%;left:0;opacity:.03;position:absolute;top:0;width:100%;z-index:1} ._Y2VyY_afPricingPricePerUnit_3RKnk,._Y2VyY_afPricingPricePerUnit_3RKnk[dat",
+        "marcas": [
+          "corePrice",
+          "apex_",
+          "availability",
+          "buybox",
+          "Ver todas las opciones de compra"
+        ]
+      }
     },
     {
       "producto": "barbie-coche-radiocontrol",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0BJLD278H",
       "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "metodo": "amazon-ofertas",
+      "error": null,
+      "pistas": {
+        "bytes": 1642199,
+        "titulo": "Amazon.es: MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucs",
+        "captcha": false,
+        "json_ld": 0,
+        "cerca_de_a_price": "position:relative}._Y2VyY_afProductImageOverlay_3GIWS{background-color:#0f1111;background-color:var(--aok-sfs-color-page-inverse-normal-bg,#0f1111);height:100%;left:0;opacity:.03;position:absolute;top:0;width:100%;z-index:1} ._Y2VyY_afPricingPricePerUnit_3RKnk,._Y2VyY_afPricingPricePerUnit_3RKnk[dat",
+        "marcas": [
+          "corePrice",
+          "apex_",
+          "availability",
+          "buybox",
+          "Ver todas las opciones de compra"
+        ]
+      }
     },
     {
       "producto": "barbie-coche-radiocontrol",
@@ -379,7 +395,7 @@
       "producto": "barbie-cascanueces-bailarina",
       "tienda": "Toys R Us",
       "url": "https://www.toysrus.es/Barbie-en-el-Cascanueces-Clara-con-tut%C3%BA/p/K1105770",
-      "precio": 27.64,
+      "precio": 34.99,
       "metodo": "generico",
       "error": null
     },
@@ -387,9 +403,10 @@
       "producto": "barbie-cascanueces-bailarina",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/barbie-el-cascanueces-clara-muneca-bailarina-con-tutu-transformable-3-anos",
-      "precio": 28.99,
-      "metodo": "shopify",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 429",
+      "pistas": {}
     },
     {
       "producto": "barbie-cascanueces-bailarina",
@@ -407,12 +424,8 @@
           "precio": 29.5
         },
         {
-          "tienda": "Juguettos",
-          "precio": 29.99
-        },
-        {
           "tienda": "Pixmania",
-          "precio": 34.08
+          "precio": 32.13
         },
         {
           "tienda": "Ferretería Ibermadrid",
@@ -426,7 +439,7 @@
       "url": "amazon:Barbie Cascanueces Clara tutú",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -472,7 +485,7 @@
       "url": "amazon:Djeco restaurante Agustín",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -494,7 +507,7 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 23.68,
+      "precio": 28.22,
       "metodo": "generico",
       "error": null
     },
@@ -502,10 +515,9 @@
       "producto": "peluche-pikachu",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0C8QF3CFM",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 18.5,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "peluche-pikachu",
@@ -543,7 +555,7 @@
       "metodo": "navegador",
       "error": "precio dudoso (129.95 €): posible producto equivocado",
       "pistas": {
-        "bytes": 808863,
+        "bytes": 803831,
         "titulo": "Peluche interactivo Puppetronic Real FX Pikachu Pokémon Famosa · Famosa · El Corte Inglés",
         "captcha": false,
         "json_ld": 2,
@@ -553,63 +565,23 @@
       }
     },
     {
-      "producto": "dreamon-heladeria-juguete",
-      "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0DB1TBK7N",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
-    },
-    {
-      "producto": "dreamon-heladeria-juguete",
-      "tienda": "Globerada",
-      "url": "comparador:Dreamon Heladeria Juguete",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "dreamon-heladeria-juguete",
-      "tienda": "Idealo",
-      "url": "idealo:Dreamon Heladeria Juguete",
-      "error": "no encontrado en el comparador"
-    },
-    {
-      "producto": "dreamon-heladeria-juguete",
-      "tienda": "Toy Planet",
-      "url": "buscar:www.toyplanet.com:Dreamon Heladeria Juguete",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
-      "producto": "dreamon-heladeria-juguete",
-      "tienda": "El Corte Inglés",
-      "url": "eci:Dreamon Heladeria Juguete",
-      "precio": null,
-      "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
-      "pistas": {}
-    },
-    {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0D5RMQW64",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 25.99,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/jumbo-party-co.-disney-100-anniversary-juego-de-mesa-juego-familiar-para-todas-las-edades-version-holandesa.html",
+      "url": "https://www.globerada.com/precios/diset-party-co-disney-juego-de-mesa.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/jumbo-party-co.-disney-100-anniversary-juego-de-mesa-juego-familiar-para-todas-las-edades-version-holandesa.html",
+      "pagina": "https://www.globerada.com/precios/diset-party-co-disney-juego-de-mesa.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 29.28
+          "tienda": "Juguettos",
+          "precio": 29.99
         }
       ]
     },
@@ -623,10 +595,9 @@
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/party-co-disney-juego-de-mesa-familiar-de-pruebas-disney-con-mimica-dibujo-y-memoria-3-a-15-ju",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 29.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "party-co-disney-juego-de-mesa",
@@ -640,10 +611,9 @@
       "producto": "marvin-s-magic-30-boligrafos-magicos",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0B916K918",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 22.99,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "marvin-s-magic-30-boligrafos-magicos",
@@ -654,7 +624,7 @@
       "ofertas": [
         {
           "tienda": "Amazon Marketplace (Marvin's Magic)",
-          "precio": 19.51
+          "precio": 22.99
         }
       ]
     },
@@ -687,9 +657,22 @@
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B01MSZQ1WI",
       "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "metodo": "amazon-ofertas",
+      "error": null,
+      "pistas": {
+        "bytes": 2279791,
+        "titulo": "LEGO Classic Amigos Nutritivos Creativos 11039 | Juguetes para niños de 4+ años, ladrillos de colores para crear comida,",
+        "captcha": false,
+        "json_ld": 0,
+        "cerca_de_a_price": "position:relative}._Y2VyY_afProductImageOverlay_3GIWS{background-color:#0f1111;background-color:var(--aok-sfs-color-page-inverse-normal-bg,#0f1111);height:100%;left:0;opacity:.03;position:absolute;top:0;width:100%;z-index:1} ._Y2VyY_afPricingPricePerUnit_3RKnk,._Y2VyY_afPricingPricePerUnit_3RKnk[dat",
+        "marcas": [
+          "corePrice",
+          "apex_",
+          "availability",
+          "buybox",
+          "Ver todas las opciones de compra"
+        ]
+      }
     },
     {
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
@@ -703,8 +686,8 @@
           "precio": 11.99
         },
         {
-          "tienda": "Miravia (Juguetilandia)",
-          "precio": 13.93
+          "tienda": "Temu",
+          "precio": 12.95
         },
         {
           "tienda": "Sport is good",
@@ -715,12 +698,12 @@
           "precio": 17.4
         },
         {
-          "tienda": "Miravia (Playmycenter)",
-          "precio": 20.8
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 17.41
         },
         {
-          "tienda": "PcComponentes (ASD ES)",
-          "precio": 22.75
+          "tienda": "Miravia (Playmycenter)",
+          "precio": 20.8
         },
         {
           "tienda": "Miravia (Marana Tribu)",
@@ -756,10 +739,9 @@
       "producto": "bolso-nina-con-accesorios",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0H4KJ85YY",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 26.99,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "bolso-nina-con-accesorios",
@@ -770,7 +752,7 @@
       "ofertas": [
         {
           "tienda": "Amazon Marketplace (Amazon)",
-          "precio": 28.12
+          "precio": 33.03
         }
       ]
     },
@@ -804,7 +786,7 @@
       "url": "amazon:Botella aluminio (alcampo, primark) como el de las niñas",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -851,7 +833,7 @@
       "url": "amazon:Paraguas (da igual de donde) Xl de Señor Mayor",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -888,10 +870,9 @@
       "producto": "zapatillas-slip-ins",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0BSQRFCPF",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 39.49,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "zapatillas-slip-ins",
@@ -906,7 +887,7 @@
         },
         {
           "tienda": "Deporvillage",
-          "precio": 50.95
+          "precio": 55.95
         }
       ]
     },
@@ -963,14 +944,6 @@
           "precio": 13.8
         },
         {
-          "tienda": "Under Armour",
-          "precio": 13.8
-        },
-        {
-          "tienda": "Direct Running",
-          "precio": 20.14
-        },
-        {
           "tienda": "Miravia (Esport As)",
           "precio": 22.0
         }
@@ -1002,10 +975,10 @@
     {
       "producto": "llavero-asterix",
       "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B08HDJ5DMZ",
+      "url": "amazon:Llavero Asterix",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -1049,10 +1022,9 @@
       "producto": "teclado-rockjam-compacto-de-61-teclas",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B07FDL3NGT",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 54.9,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "teclado-rockjam-compacto-de-61-teclas",
@@ -1088,7 +1060,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 22.17,
+      "precio": 25.87,
       "metodo": "generico",
       "error": null
     },
@@ -1098,7 +1070,7 @@
       "url": "amazon:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
