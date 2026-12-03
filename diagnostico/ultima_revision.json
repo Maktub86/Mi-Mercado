@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-02T04:03:08+00:00",
-  "leidos": 53,
+  "fecha": "2026-12-03T08:46:30+00:00",
+  "leidos": 48,
   "fallos": 11,
   "enlaces": [
     {
@@ -26,10 +26,6 @@
       "metodo": "comparador",
       "pagina": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
       "ofertas": [
-        {
-          "tienda": "Juguettos",
-          "precio": 29.99
-        },
         {
           "tienda": "Ferretería Ibermadrid",
           "precio": 34.15
@@ -65,7 +61,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 19.2
+          "precio": 14.76
         },
         {
           "tienda": "OnBuy (AMI VENTURES INC.)",
@@ -96,10 +92,6 @@
       "pagina": "https://www.globerada.com/precios/zuru-pets-alive-mama-elefante-y-bebes-sorpresa.html",
       "ofertas": [
         {
-          "tienda": "Juguettos",
-          "precio": 49.99
-        },
-        {
           "tienda": "Carrefour",
           "precio": 53.98
         }
@@ -124,21 +116,17 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/minimi-mirrormi-muneca-de-moda-shai-meadows-sheepish.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/minimi-mirrormi-muneca-de-moda-shai-meadows-sheepish.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 33.95
+          "precio": 33.99
         },
         {
-          "tienda": "Temu",
-          "precio": 38.98
-        },
-        {
-          "tienda": "Electropolis",
-          "precio": 39.1
+          "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
+          "precio": 34.99
         }
       ]
     },
@@ -210,12 +198,8 @@
           "precio": 29.5
         },
         {
-          "tienda": "Juguettos",
-          "precio": 29.99
-        },
-        {
           "tienda": "Pixmania",
-          "precio": 32.44
+          "precio": 33.11
         },
         {
           "tienda": "Ferretería Ibermadrid",
@@ -250,7 +234,7 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 23.81,
+      "precio": 28.28,
       "metodo": "generico",
       "error": null
     },
@@ -278,13 +262,13 @@
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/jumbo-party-co.-disney-100-anniversary-juego-de-mesa-juego-familiar-para-todas-las-edades-version-holandesa.html",
+      "url": "https://www.globerada.com/precios/diset-party-co-disney-juego-de-mesa.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/jumbo-party-co.-disney-100-anniversary-juego-de-mesa-juego-familiar-para-todas-las-edades-version-holandesa.html",
+      "pagina": "https://www.globerada.com/precios/diset-party-co-disney-juego-de-mesa.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 29.28
+          "tienda": "Juguettos",
+          "precio": 29.99
         }
       ]
     },
@@ -305,7 +289,7 @@
       "ofertas": [
         {
           "tienda": "Amazon Marketplace (Marvin's Magic)",
-          "precio": 19.51
+          "precio": 22.99
         }
       ]
     },
@@ -330,8 +314,8 @@
           "precio": 11.99
         },
         {
-          "tienda": "Miravia (Juguetilandia)",
-          "precio": 13.93
+          "tienda": "Temu",
+          "precio": 12.95
         },
         {
           "tienda": "Sport is good",
@@ -343,7 +327,7 @@
         },
         {
           "tienda": "PcComponentes (ASD ES)",
-          "precio": 20.56
+          "precio": 17.41
         },
         {
           "tienda": "Miravia (Playmycenter)",
@@ -457,12 +441,8 @@
       "pagina": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
       "ofertas": [
         {
-          "tienda": "Under Armour",
+          "tienda": "Amazon",
           "precio": 13.8
-        },
-        {
-          "tienda": "Amazon Marketplace (44BoardShop)",
-          "precio": 21.75
         },
         {
           "tienda": "Miravia (Esport As)",
