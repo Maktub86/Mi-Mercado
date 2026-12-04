@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-03T08:46:30+00:00",
-  "leidos": 48,
+  "fecha": "2026-12-04T09:55:29+00:00",
+  "leidos": 52,
   "fallos": 11,
   "enlaces": [
     {
@@ -26,6 +26,10 @@
       "metodo": "comparador",
       "pagina": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
       "ofertas": [
+        {
+          "tienda": "Juguettos",
+          "precio": 29.99
+        },
         {
           "tienda": "Ferretería Ibermadrid",
           "precio": 34.15
@@ -61,11 +65,11 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 14.76
+          "precio": 14.89
         },
         {
           "tienda": "OnBuy (AMI VENTURES INC.)",
-          "precio": 71.2
+          "precio": 71.81
         }
       ]
     },
@@ -92,8 +96,16 @@
       "pagina": "https://www.globerada.com/precios/zuru-pets-alive-mama-elefante-y-bebes-sorpresa.html",
       "ofertas": [
         {
+          "tienda": "Juguettos",
+          "precio": 49.99
+        },
+        {
           "tienda": "Carrefour",
           "precio": 53.98
+        },
+        {
+          "tienda": "Miravia (SUPER JUGUETE)",
+          "precio": 62.99
         }
       ]
     },
@@ -116,17 +128,13 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
       "ofertas": [
         {
           "tienda": "Amazon",
           "precio": 33.99
-        },
-        {
-          "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
-          "precio": 34.99
         }
       ]
     },
@@ -147,7 +155,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 34.99
+          "precio": 31.01
         },
         {
           "tienda": "Imosver",
@@ -191,19 +199,23 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 23.16
+          "precio": 24.0
         },
         {
           "tienda": "Raijuguetes",
           "precio": 29.5
         },
         {
-          "tienda": "Pixmania",
-          "precio": 33.11
+          "tienda": "Juguettos",
+          "precio": 29.99
         },
         {
           "tienda": "Ferretería Ibermadrid",
           "precio": 34.15
+        },
+        {
+          "tienda": "Pixmania",
+          "precio": 37.86
         }
       ]
     },
@@ -234,7 +246,7 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 28.28,
+      "precio": 28.15,
       "metodo": "generico",
       "error": null
     },
@@ -262,13 +274,13 @@
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/diset-party-co-disney-juego-de-mesa.html",
+      "url": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/diset-party-co-disney-juego-de-mesa.html",
+      "pagina": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
       "ofertas": [
         {
-          "tienda": "Juguettos",
-          "precio": 29.99
+          "tienda": "Amazon Marketplace (Pertina Toys)",
+          "precio": 64.49
         }
       ]
     },
@@ -309,6 +321,10 @@
       "metodo": "comparador",
       "pagina": "https://www.globerada.com/precios/lego-classic-amigos-nutritivos-creativos-11039.html",
       "ofertas": [
+        {
+          "tienda": "Lego",
+          "precio": 9.99
+        },
         {
           "tienda": "Juguettos",
           "precio": 11.99
@@ -441,12 +457,12 @@
       "pagina": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 13.8
-        },
-        {
           "tienda": "Miravia (Esport As)",
           "precio": 22.0
+        },
+        {
+          "tienda": "Amazon",
+          "precio": 23.0
         }
       ]
     },
@@ -507,7 +523,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 22.17,
+      "precio": 25.87,
       "metodo": "generico",
       "error": null
     },
