@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-04T09:55:29+00:00",
-  "leidos": 52,
-  "fallos": 11,
+  "fecha": "2026-12-05T01:38:09+00:00",
+  "leidos": 54,
+  "fallos": 13,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -65,11 +65,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 14.89
-        },
-        {
-          "tienda": "OnBuy (AMI VENTURES INC.)",
-          "precio": 71.81
+          "precio": 14.56
         }
       ]
     },
@@ -101,7 +97,7 @@
         },
         {
           "tienda": "Carrefour",
-          "precio": 53.98
+          "precio": 57.44
         },
         {
           "tienda": "Miravia (SUPER JUGUETE)",
@@ -128,13 +124,21 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
       "ofertas": [
         {
+          "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
+          "precio": 32.62
+        },
+        {
           "tienda": "Amazon",
-          "precio": 33.99
+          "precio": 33.62
+        },
+        {
+          "tienda": "Aliexpress ES (Shop1104124762 Store)",
+          "precio": 48.99
         }
       ]
     },
@@ -155,7 +159,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 31.01
+          "precio": 34.99
         },
         {
           "tienda": "Imosver",
@@ -199,7 +203,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 24.0
+          "precio": 28.49
         },
         {
           "tienda": "Raijuguetes",
@@ -215,7 +219,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 37.86
+          "precio": 37.82
         }
       ]
     },
@@ -246,9 +250,10 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 28.15,
-      "metodo": "generico",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 403",
+      "pistas": {}
     },
     {
       "producto": "peluche-pikachu",
@@ -322,6 +327,10 @@
       "pagina": "https://www.globerada.com/precios/lego-classic-amigos-nutritivos-creativos-11039.html",
       "ofertas": [
         {
+          "tienda": "Amazon",
+          "precio": 8.99
+        },
+        {
           "tienda": "Lego",
           "precio": 9.99
         },
@@ -338,12 +347,12 @@
           "precio": 15.0
         },
         {
-          "tienda": "Miravia (JUGUETES FANCY)",
-          "precio": 17.4
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 17.21
         },
         {
-          "tienda": "PcComponentes (ASD ES)",
-          "precio": 17.41
+          "tienda": "Miravia (JUGUETES FANCY)",
+          "precio": 17.4
         },
         {
           "tienda": "Miravia (Playmycenter)",
@@ -404,9 +413,10 @@
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
       "tienda": "Carrefour",
       "url": "https://www.carrefour.es/paraguas-xl-130-cm-apertura-automatica-y-antiviento-8-paneles-gris/8445045067908/p",
-      "precio": 6.9,
-      "metodo": "generico",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 403",
+      "pistas": {}
     },
     {
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
@@ -436,7 +446,7 @@
         },
         {
           "tienda": "Deporvillage",
-          "precio": 55.95
+          "precio": 54.95
         }
       ]
     },
@@ -463,6 +473,14 @@
         {
           "tienda": "Amazon",
           "precio": 23.0
+        },
+        {
+          "tienda": "Sport is good",
+          "precio": 24.0
+        },
+        {
+          "tienda": "Direct Running",
+          "precio": 24.0
         }
       ]
     },
@@ -485,13 +503,13 @@
     {
       "producto": "llavero-asterix",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-obelix-plastico-12-cm.html",
+      "url": "https://www.globerada.com/precios/asterix-pafff-llavero-reversible-goma-sd-toys-sdtasx27804.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-obelix-plastico-12-cm.html",
+      "pagina": "https://www.globerada.com/precios/asterix-pafff-llavero-reversible-goma-sd-toys-sdtasx27804.html",
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 11.82
+          "precio": 7.95
         }
       ]
     },
@@ -523,7 +541,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 25.87,
+      "precio": 22.17,
       "metodo": "generico",
       "error": null
     },
