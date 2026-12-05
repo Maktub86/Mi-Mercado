@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-05T01:38:09+00:00",
-  "leidos": 54,
-  "fallos": 13,
+  "fecha": "2026-12-05T10:23:15+00:00",
+  "leidos": 55,
+  "fallos": 12,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -97,7 +97,7 @@
         },
         {
           "tienda": "Carrefour",
-          "precio": 57.44
+          "precio": 51.54
         },
         {
           "tienda": "Miravia (SUPER JUGUETE)",
@@ -413,10 +413,9 @@
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
       "tienda": "Carrefour",
       "url": "https://www.carrefour.es/paraguas-xl-130-cm-apertura-automatica-y-antiviento-8-paneles-gris/8445045067908/p",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 403",
-      "pistas": {}
+      "precio": 6.9,
+      "metodo": "generico",
+      "error": null
     },
     {
       "producto": "paraguas-da-igual-de-donde-xl-de-senor-mayor",
@@ -541,7 +540,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 22.17,
+      "precio": 25.87,
       "metodo": "generico",
       "error": null
     },

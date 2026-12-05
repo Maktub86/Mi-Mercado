@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-05T01:38:09+00:00",
+  "actualizado": "2026-12-05T10:23:15+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -5939,7 +5939,7 @@
           },
           {
             "fecha": "2026-12-05",
-            "precio": 57.44,
+            "precio": 51.54,
             "disponible": true
           }
         ],
@@ -8499,12 +8499,16 @@
             "fecha": "2026-12-04",
             "precio": 6.9,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-05",
+            "precio": 6.9,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-12-05",
         "titulo": "Paraguas Xl 130 Cm, Apertura Automática Y Antiviento, 8 Paneles - Gris",
-        "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8445045067908_1.jpg",
-        "ultimo_error": "bloqueado: la tienda respondió 403"
+        "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8445045067908_1.jpg"
       },
       "buscar:www.toyplanet.com:Paraguas (da igual de donde) Xl de Señor Mayor": {
         "tienda": "Toy Planet",
@@ -9090,7 +9094,7 @@
           },
           {
             "fecha": "2026-12-05",
-            "precio": 22.17,
+            "precio": 25.87,
             "disponible": true
           }
         ],
