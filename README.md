@@ -65,4 +65,4 @@ python -m unittest discover -s tests
 
 ## Revisar precios desde un ordenador con Windows
 
-Desde los servidores de GitHub, Amazon pide captcha y El Corte Inglés o Toys R Us bloquean. La carpeta `windows/` instala una tarea programada que, cada día a las 22:00, descarga la lista y el robot desde GitHub, revisa las tiendas desde el ordenador de casa y sube `precios.json`. Instrucciones en `windows/LEEME.txt`. El robot de GitHub sigue revisando el resto de tiendas a las 08:00 y a las 20:00 (sin Amazon).
+Desde los servidores de GitHub, Amazon pide captcha y El Corte Inglés o Toys R Us bloquean. La carpeta `windows/` instala una tarea programada que, cada día a las 22:00, descarga la lista y el robot desde GitHub, revisa las tiendas desde el ordenador de casa y sube `precios.json`. Instrucciones en `windows/LEEME.txt`. El robot de GitHub ya no revisa a ninguna hora fija: se lanza a mano desde la pestaña Actions («Run workflow») y revisa el resto de tiendas (sin Amazon).
