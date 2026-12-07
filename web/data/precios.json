@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T07:49:32+00:00",
+  "actualizado": "2026-12-07T21:29:54+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -1043,7 +1043,7 @@
           },
           {
             "fecha": "2026-12-07",
-            "precio": 14.61,
+            "precio": 14.78,
             "disponible": true
           }
         ],
@@ -1935,13 +1935,17 @@
             "fecha": "2026-12-05",
             "precio": 42.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-07",
+            "precio": 42.99,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-12-07",
         "titulo": "Educa Juguete de Aprendizaje  Educa Magnetics 61 Piezas",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPEDU020024_1_ee7bb6ae-f1bd-4812-9993-57574a13ab72.png?v=1749129940",
-        "url": "https://www.toyplanet.com/products/educa-juguete-de-aprendizaje-educa-magnetics-61-piezas-1",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/educa-juguete-de-aprendizaje-educa-magnetics-61-piezas-1"
       },
       "comparador:Educa Magnetics 61#Amazon": {
         "tienda": "Amazon",
@@ -2025,6 +2029,11 @@
             "fecha": "2026-12-05",
             "precio": 34.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-07",
+            "precio": 34.99,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-12-07",
@@ -2033,8 +2042,7 @@
         "producto_tienda": "Educa - Magnetics | Juego Educativo de construcción 3D magnético con 61 Piezas para niños, construye Figuras geométricas",
         "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
         "url_tienda": "https://www.amazon.es/dp/B0CSPQ6MSQ/ref=asc_df_B0CSPQ6MSQ1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b08b33ab4fff",
-        "url_tienda_fecha": "2026-11-26",
-        "ultimo_error": "ya no aparece en el comparador"
+        "url_tienda_fecha": "2026-11-26"
       },
       "comparador:Educa Magnetics 61#Imosver": {
         "tienda": "Imosver",
@@ -2118,6 +2126,11 @@
             "fecha": "2026-12-05",
             "precio": 39.89,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-07",
+            "precio": 39.89,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-12-07",
@@ -2126,8 +2139,7 @@
         "producto_tienda": "Juego 61 Piezas Educa Magnetics",
         "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
         "url_tienda": "https://www.imosver.com/es/juego/juego-61-piezas-educa-magnetics_0010435728",
-        "url_tienda_fecha": "2026-11-26",
-        "ultimo_error": "ya no aparece en el comparador"
+        "url_tienda_fecha": "2026-11-26"
       },
       "eci:Educa Magnetics 61": {
         "tienda": "El Corte Inglés",
@@ -2277,6 +2289,11 @@
             "fecha": "2026-11-30",
             "precio": 29.69,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-07",
+            "precio": 29.69,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-12-07",
@@ -2285,8 +2302,7 @@
         "url_tienda_fecha": "2026-11-30",
         "via": "Globerada",
         "producto_tienda": "Juego de mesa Educa Magnetics 61 piezas",
-        "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
-        "ultimo_error": "ya no aparece en el comparador"
+        "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg"
       },
       "comparador:Educa Magnetics 61#Miravia (Juguetería TrisTras)": {
         "tienda": "Miravia (Juguetería TrisTras)",
@@ -2303,7 +2319,8 @@
         "url_tienda_fecha": "2026-12-07",
         "via": "Globerada",
         "producto_tienda": "Juego de Construcción Educativo 3D Educa Magnetics 61 piezas +3-6A",
-        "imagen": "https://img3.slatic.net/g/fb/kf/E0730a9b2a4fa41c69b15b8da41cbf347r.webp"
+        "imagen": "https://img3.slatic.net/g/fb/kf/E0730a9b2a4fa41c69b15b8da41cbf347r.webp",
+        "ultimo_error": "ya no aparece en el comparador"
       }
     },
     "barbie-deluxe-style-15": {
@@ -3541,7 +3558,7 @@
           },
           {
             "fecha": "2026-12-07",
-            "precio": 40.15,
+            "precio": 40.85,
             "disponible": true
           }
         ],
@@ -6085,7 +6102,8 @@
         "producto_tienda": "Mamá Elefante Y Sus Bebés Pets Alive, ¡a Pasear!, Descubre Cuándos Bebes Tiene, Con Sonidos Reales 22x34x27cm",
         "imagen": "https://juguettos.com/3699605/0000-00-00.jpg",
         "url_tienda": "https://www.carrefour.es/mama-elefante-y-sus-bebes-pets-alive-a-pasear-descubre-cuandos-bebes-tiene-con-sonidos-reales-22x34x27cm/4894680055889/p",
-        "url_tienda_fecha": "2026-11-26"
+        "url_tienda_fecha": "2026-11-26",
+        "ultimo_error": "ya no aparece en el comparador"
       },
       "buscar:www.toyplanet.com:Pets Alive elefante": {
         "tienda": "Toy Planet",
@@ -6181,7 +6199,7 @@
         "tienda": "Amazon",
         "historial": [],
         "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "bloqueado: la tienda respondió 503"
+        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "eci:Pets Alive elefante": {
         "tienda": "El Corte Inglés",
@@ -6811,7 +6829,7 @@
           },
           {
             "fecha": "2026-12-07",
-            "precio": 26.07,
+            "precio": 25.95,
             "disponible": true
           }
         ],
@@ -7004,7 +7022,8 @@
           "maximo": 5
         },
         "opiniones_url": "https://www.amazon.es/product-reviews/B0C8QF3CFM",
-        "url": "https://www.amazon.es/dp/B0C8QF3CFM"
+        "url": "https://www.amazon.es/dp/B0C8QF3CFM",
+        "ultimo_error": "bloqueado: Amazon pidió un captcha"
       },
       "eci:Peluche pikachu": {
         "tienda": "El Corte Inglés",
@@ -7958,7 +7977,7 @@
           },
           {
             "fecha": "2026-12-07",
-            "precio": 17.21,
+            "precio": 22.75,
             "disponible": true
           }
         ],
@@ -8706,7 +8725,7 @@
         "tienda": "Amazon",
         "historial": [],
         "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "bloqueado: la tienda respondió 503"
+        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "eci:Botella aluminio (alcampo, primark) como el de las niñas": {
         "tienda": "El Corte Inglés",
@@ -9027,7 +9046,7 @@
           },
           {
             "fecha": "2026-12-07",
-            "precio": 24.0,
+            "precio": 23.0,
             "disponible": true
           }
         ],
@@ -9193,7 +9212,7 @@
           },
           {
             "fecha": "2026-12-07",
-            "precio": 24.0,
+            "precio": 23.0,
             "disponible": true
           }
         ],
@@ -9322,7 +9341,7 @@
         "tienda": "Amazon",
         "historial": [],
         "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "bloqueado: Amazon pidió un captcha"
+        "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Llavero Asterix": {
         "tienda": "El Corte Inglés",
@@ -9419,7 +9438,7 @@
         "tienda": "Amazon",
         "historial": [],
         "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
+        "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+": {
         "tienda": "El Corte Inglés",
