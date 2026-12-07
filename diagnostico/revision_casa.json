@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-07T07:49:32+00:00",
-  "leidos": 51,
+  "fecha": "2026-12-07T21:29:54+00:00",
+  "leidos": 52,
   "fallos": 56,
   "enlaces": [
     {
@@ -108,7 +108,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 14.61
+          "precio": 14.78
         }
       ]
     },
@@ -171,7 +171,7 @@
       "url": "amazon:Pets Alive elefante",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -184,10 +184,6 @@
         {
           "tienda": "Juguettos",
           "precio": 49.99
-        },
-        {
-          "tienda": "Carrefour",
-          "precio": 53.98
         },
         {
           "tienda": "Miravia (SUPER JUGUETE)",
@@ -290,21 +286,28 @@
       "producto": "educa-magnetics-61",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/educa-juguete-de-aprendizaje-educa-magnetics-61-piezas-1",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 42.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "educa-magnetics-61",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/educa-magnetics-juego-educativo-de-construccion-3d-magnetico-con-61-piezas-para-ninos-construye-figuras-geometricas-desarrollando-la-creatividad-e-imaginacion.-a-partir-de-3-anos-20024.html",
+      "url": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/educa-magnetics-juego-educativo-de-construccion-3d-magnetico-con-61-piezas-para-ninos-construye-figuras-geometricas-desarrollando-la-creatividad-e-imaginacion.-a-partir-de-3-anos-20024.html",
+      "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "ofertas": [
         {
-          "tienda": "Miravia (Juguetería TrisTras)",
-          "precio": 32.95
+          "tienda": "Fnac (Weip)",
+          "precio": 29.69
+        },
+        {
+          "tienda": "Amazon",
+          "precio": 34.99
+        },
+        {
+          "tienda": "Imosver",
+          "precio": 39.89
         }
       ]
     },
@@ -401,7 +404,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 40.15
+          "precio": 40.85
         }
       ]
     },
@@ -479,7 +482,7 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 26.07,
+      "precio": 25.95,
       "metodo": "generico",
       "error": null
     },
@@ -487,9 +490,10 @@
       "producto": "peluche-pikachu",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0C8QF3CFM",
-      "precio": 18.5,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "peluche-pikachu",
@@ -651,16 +655,16 @@
           "precio": 15.0
         },
         {
-          "tienda": "PcComponentes (ASD ES)",
-          "precio": 17.21
-        },
-        {
           "tienda": "Miravia (JUGUETES FANCY)",
           "precio": 17.4
         },
         {
           "tienda": "Miravia (Playmycenter)",
           "precio": 19.76
+        },
+        {
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 22.75
         },
         {
           "tienda": "Miravia (Marana Tribu)",
@@ -744,7 +748,7 @@
       "url": "amazon:Botella aluminio (alcampo, primark) como el de las niñas",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: la tienda respondió 503",
+      "error": "LookupError: no está en el catálogo de la tienda",
       "pistas": {}
     },
     {
@@ -908,11 +912,11 @@
         },
         {
           "tienda": "Direct Running",
-          "precio": 24.0
+          "precio": 23.0
         },
         {
           "tienda": "Sport is good",
-          "precio": 24.0
+          "precio": 23.0
         }
       ]
     },
@@ -942,10 +946,10 @@
     {
       "producto": "llavero-asterix",
       "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B009XBAQM4",
+      "url": "amazon:Llavero Asterix",
       "precio": null,
       "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
@@ -1038,7 +1042,7 @@
       "url": "amazon:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
