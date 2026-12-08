@@ -1,15 +1,16 @@
 {
-  "fecha": "2026-12-07T21:29:54+00:00",
-  "leidos": 52,
-  "fallos": 56,
+  "fecha": "2026-12-08T21:17:28+00:00",
+  "leidos": 64,
+  "fallos": 50,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
       "tienda": "El Corte Inglés (Willow)",
       "url": "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/",
-      "precio": 23.16,
-      "metodo": "navegador",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: el navegador tardó demasiado",
+      "pistas": {}
     },
     {
       "producto": "monster-high-moonspell",
@@ -23,19 +24,17 @@
       "producto": "monster-high-moonspell",
       "tienda": "Toy Planet (Claire)",
       "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-claire-de-luna",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 28.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "monster-high-moonspell",
       "tienda": "Toy Planet (Rae)",
       "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-rae-lumina",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 28.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "monster-high-moonspell",
@@ -86,10 +85,9 @@
       "producto": "playmobil-71613-abuelos",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/playmobil-abuelos-y-bebe",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 9.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "playmobil-71613-abuelos",
@@ -108,7 +106,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 14.78
+          "precio": 16.68
         }
       ]
     },
@@ -124,7 +122,7 @@
       "url": "eci:abuelos bebe Playmobil",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: el navegador tardó demasiado",
       "pistas": {}
     },
     {
@@ -171,7 +169,7 @@
       "url": "amazon:Pets Alive elefante",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
@@ -201,18 +199,18 @@
       "producto": "mami-elefante-pets-alive",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/pets-alive-mommy-elephant-con-bebes-elefante-sorpresa",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 49.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "mami-elefante-pets-alive",
       "tienda": "El Corte Inglés",
       "url": "https://www.elcorteingles.es/juguetes/A201380731-peluche-electronico-mami-elefante-y-sus-bebes-de-pets-alive/",
-      "precio": 49.99,
-      "metodo": "navegador",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: el navegador tardó demasiado",
+      "pistas": {}
     },
     {
       "producto": "mirrormi-fashion",
@@ -236,25 +234,24 @@
       "producto": "mirrormi-fashion",
       "tienda": "Toy Planet (Suki)",
       "url": "https://www.toyplanet.com/products/mirrormi-academy-muneca-fashion-suki-goldpetal-fragile-de-26-5-cm",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 34.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-luna-skye-dreamy-253495-euc.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 33.99
+          "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
+          "precio": 34.95
         },
         {
-          "tienda": "Electropolis",
-          "precio": 39.1
+          "tienda": "Aliexpress ES (Shop1104124762 Store)",
+          "precio": 44.99
         }
       ]
     },
@@ -298,16 +295,16 @@
       "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "ofertas": [
         {
-          "tienda": "Fnac (Weip)",
-          "precio": 29.69
-        },
-        {
           "tienda": "Amazon",
-          "precio": 34.99
+          "precio": 31.01
         },
         {
           "tienda": "Imosver",
           "precio": 39.89
+        },
+        {
+          "tienda": "Fnac",
+          "precio": 42.99
         }
       ]
     },
@@ -374,10 +371,9 @@
       "producto": "barbie-cascanueces-bailarina",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/barbie-el-cascanueces-clara-muneca-bailarina-con-tutu-transformable-3-anos",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 28.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "barbie-cascanueces-bailarina",
@@ -399,12 +395,8 @@
           "precio": 29.99
         },
         {
-          "tienda": "Ferretería Ibermadrid",
-          "precio": 34.15
-        },
-        {
           "tienda": "Pixmania",
-          "precio": 40.85
+          "precio": 40.73
         }
       ]
     },
@@ -482,7 +474,7 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 25.95,
+      "precio": 25.82,
       "metodo": "generico",
       "error": null
     },
@@ -490,10 +482,9 @@
       "producto": "peluche-pikachu",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0C8QF3CFM",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: Amazon pidió un captcha",
-      "pistas": {}
+      "precio": 18.5,
+      "metodo": "amazon-pagina",
+      "error": null
     },
     {
       "producto": "peluche-pikachu",
@@ -518,10 +509,9 @@
       "producto": "peluche-pikachu",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/cuaderno-premium-pokemon-pikachu-forrado-peluche-a5",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 17.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "peluche-pikachu",
@@ -543,13 +533,13 @@
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/jumbo-party-en-co.-disney-juego-de-mesa.html",
+      "url": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/jumbo-party-en-co.-disney-juego-de-mesa.html",
+      "pagina": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
       "ofertas": [
         {
-          "tienda": "Miravia (SUPER JUGUETE)",
-          "precio": 37.99
+          "tienda": "Amazon Marketplace (Pertina Toys)",
+          "precio": 64.49
         }
       ]
     },
@@ -563,10 +553,9 @@
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/party-co-disney-juego-de-mesa-familiar-de-pruebas-disney-con-mimica-dibujo-y-memoria-3-a-15-ju",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 29.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "party-co-disney-juego-de-mesa",
@@ -664,7 +653,7 @@
         },
         {
           "tienda": "PcComponentes (ASD ES)",
-          "precio": 22.75
+          "precio": 20.16
         },
         {
           "tienda": "Miravia (Marana Tribu)",
@@ -682,10 +671,9 @@
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/lego-classic-amigos-nutritivos-creativos-juguete-11039",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 11.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
@@ -748,7 +736,7 @@
       "url": "amazon:Botella aluminio (alcampo, primark) como el de las niñas",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
@@ -778,7 +766,7 @@
       "url": "eci:Botella aluminio (alcampo, primark) como el de las niñas",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: el navegador tardó demasiado",
       "pistas": {}
     },
     {
@@ -909,14 +897,6 @@
         {
           "tienda": "Miravia (Esport As)",
           "precio": 22.0
-        },
-        {
-          "tienda": "Direct Running",
-          "precio": 23.0
-        },
-        {
-          "tienda": "Sport is good",
-          "precio": 23.0
         }
       ]
     },
@@ -930,10 +910,9 @@
       "producto": "mochila-saco",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/mochila-saco-champions-ultimate-35x46",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 14.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "llavero-asterix",
@@ -1032,7 +1011,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 22.17,
+      "precio": 18.48,
       "metodo": "generico",
       "error": null
     },
@@ -1070,6 +1049,76 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "El Corte Inglés",
       "url": "eci:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
+      "precio": null,
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
+    },
+    {
+      "producto": "time-s-up-kids",
+      "tienda": "Rprod",
+      "url": "https://www.rprod.com/es/games/times-up-kids",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 403",
+      "pistas": {}
+    },
+    {
+      "producto": "time-s-up-kids",
+      "tienda": "Amazon",
+      "url": "amazon:Time's Up! Kids",
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 503",
+      "pistas": {}
+    },
+    {
+      "producto": "time-s-up-kids",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/times-up-kids.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/times-up-kids.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 16.49
+        },
+        {
+          "tienda": "Ferretería Ibermadrid",
+          "precio": 17.84
+        },
+        {
+          "tienda": "Juegos de la Mesa Redonda",
+          "precio": 18.86
+        },
+        {
+          "tienda": "Miravia (Juguetes Abracadabra)",
+          "precio": 24.84
+        },
+        {
+          "tienda": "Miravia (Tudetic)",
+          "precio": 38.47
+        }
+      ]
+    },
+    {
+      "producto": "time-s-up-kids",
+      "tienda": "Idealo",
+      "url": "idealo:Time's Up! Kids",
+      "error": "no encontrado en el comparador"
+    },
+    {
+      "producto": "time-s-up-kids",
+      "tienda": "Toy Planet",
+      "url": "https://www.toyplanet.com/products/juego-de-mesa-time-s-up-kids-1",
+      "precio": 21.99,
+      "metodo": "shopify",
+      "error": null
+    },
+    {
+      "producto": "time-s-up-kids",
+      "tienda": "El Corte Inglés",
+      "url": "eci:Time's Up! Kids",
       "precio": null,
       "metodo": null,
       "error": "LookupError: no está en el catálogo de la tienda",
