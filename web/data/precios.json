@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-08T20:29:49+00:00",
+  "actualizado": "2026-12-08T21:17:28+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -46,9 +46,10 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Muñeca Moonspell Magic Willow Nature Monster High Mattel",
-        "imagen": "https://dam.elcorteingles.es/producto/www-001008339159371-00.jpg"
+        "imagen": "https://dam.elcorteingles.es/producto/www-001008339159371-00.jpg",
+        "ultimo_error": "bloqueado: el navegador tardó demasiado"
       },
       "https://www.elcorteingles.es/juguetes/A200825479-muneca-moonspell-magic-layla-crystal-monster-high-mattel/": {
         "tienda": "El Corte Inglés (Layla)",
@@ -87,9 +88,14 @@
             "fecha": "2026-12-07",
             "precio": 23.16,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 23.16,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Muñeca Moonspell Magic Layla Crystal Monster High Mattel",
         "imagen": "https://dam.elcorteingles.es/producto/www-001008339159389-00.jpg"
       },
@@ -627,7 +633,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Monster High Moonspell Magic, Claire de Luna Muñeca Colección",
         "imagen": "https://m.media-amazon.com/images/I/810bti5zX0L._AC_SL1500_.jpg",
         "valoracion": {
@@ -678,7 +684,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "PLAYMOBIL My Life Abuelos y Bebé",
         "imagen": "https://m.media-amazon.com/images/I/7117z-u2GSL._AC_SL1500_.jpg",
         "valoracion": {
@@ -1183,8 +1189,8 @@
       "eci:abuelos bebe Playmobil": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
+        "ultima_comprobacion": "2026-12-08",
+        "ultimo_error": "bloqueado: el navegador tardó demasiado"
       },
       "comparador:Playmobil 71613#Amazon Marketplace (dinydon)": {
         "tienda": "Amazon Marketplace (dinydon)",
@@ -1264,7 +1270,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Barbie Conjunto de Boda con muñecos Novios, Stacie, Chelsea y Accesorios (Mattel DRJ88)",
         "imagen": "https://m.media-amazon.com/images/I/716f62ZXY2L._AC_SL1001_.jpg",
         "valoracion": {
@@ -1324,9 +1330,14 @@
             "fecha": "2026-12-07",
             "precio": 47.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 47.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Barbie Conjunto de Boda con muñecos novios",
         "imagen": "https://dam.elcorteingles.es/producto/www-001008339220256-00.jpg",
         "url": "https://www.elcorteingles.es/juguetes/A43676866-barbie-conjunto-de-boda-con-munecos-novios/"
@@ -1883,7 +1894,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Educa - Magnetics | Juego Educativo de construcción 3D magnético con 61 Piezas para niños, construye Figuras geométricas desarrollando la Creatividad e imaginación. A Partir de 3 años (20024)",
         "imagen": "https://m.media-amazon.com/images/I/8116GFpyQML._AC_SL1500_.jpg",
         "valoracion": {
@@ -2201,7 +2212,7 @@
       "eci:Educa Magnetics 61": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "comparador:Educa Magnetics 61#Amazon Marketplace (dinydon)": {
@@ -2447,7 +2458,7 @@
       "https://www.amazon.es/dp/B0BJLD278H": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: Amazon pidió un captcha",
         "titulo": "MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucsia - 63698",
         "imagen": "https://m.media-amazon.com/images/I/61rPONQqxcL._AC_SL1500_.jpg",
@@ -2473,7 +2484,7 @@
       "amazon:Mondo Barbie City Car 63698": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: Amazon pidió un captcha",
         "titulo": "MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucsia - 63698",
         "imagen": "https://m.media-amazon.com/images/I/61rPONQqxcL._AC_SL1500_.jpg",
@@ -2641,7 +2652,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Mirror Mi Shai Meadows Fashion Doll - Muñeca de Moda Soft n Sweet, con más de 15 Puntos articulados",
         "imagen": "https://m.media-amazon.com/images/I/81EPa981fhL._AC_SL1500_.jpg",
         "valoracion": {
@@ -2682,7 +2693,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Mirror Mi Suki Goldpetal Fashion Doll - Muñeca de Moda Headphones On, con más de 15 Puntos articulados",
         "imagen": "https://m.media-amazon.com/images/I/81GE1tx-egL._AC_SL1500_.jpg",
         "valoracion": {
@@ -2932,7 +2943,7 @@
       "eci:Mirrormi": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "comparador:Mirrormi#Temu": {
@@ -3071,11 +3082,15 @@
             "fecha": "2026-12-07",
             "precio": 34.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 34.99,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-12-08",
-        "url": "https://www.toysrus.es/Barbie-en-el-Cascanueces-Clara-con-tut%C3%BA/p/K1105770",
-        "ultimo_error": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
+        "url": "https://www.toysrus.es/Barbie-en-el-Cascanueces-Clara-con-tut%C3%BA/p/K1105770"
       },
       "buscar:www.toyplanet.com:Cascanueces Clara tutú transformable": {
         "tienda": "Toy Planet",
@@ -3675,7 +3690,7 @@
       "amazon:Barbie Cascanueces Clara tutú": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Cascanueces Clara": {
@@ -3720,9 +3735,14 @@
             "fecha": "2026-12-07",
             "precio": 23.16,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 23.16,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Barbie Cascanueces Clara, muñeca con tutú transformable degradado, collar con corazón y regalo incluido",
         "imagen": "https://dam.elcorteingles.es/producto/www-001008339159488-00.jpg",
         "url": "https://www.elcorteingles.es/juguetes/A201417926-barbie-cascanueces-clara-muneca-con-tutu-transformable-degradado-collar-con-corazon-y-regalo-incluido/"
@@ -4500,13 +4520,13 @@
       "amazon:Djeco restaurante Agustín": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:restaurante Agustin": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -6314,8 +6334,8 @@
       "amazon:Pets Alive elefante": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
+        "ultima_comprobacion": "2026-12-08",
+        "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Pets Alive elefante": {
         "tienda": "El Corte Inglés",
@@ -6351,10 +6371,11 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Peluche electrónico Mami Elefante y sus bebés de Pets Alive",
         "imagen": "https://dam.elcorteingles.es/producto/www-001008340601999-00.jpg",
-        "url": "https://www.elcorteingles.es/juguetes/A201380731-peluche-electronico-mami-elefante-y-sus-bebes-de-pets-alive/"
+        "url": "https://www.elcorteingles.es/juguetes/A201380731-peluche-electronico-mami-elefante-y-sus-bebes-de-pets-alive/",
+        "ultimo_error": "bloqueado: el navegador tardó demasiado"
       },
       "comparador:Pets Alive elefante#Amazon Marketplace (Juguetilandia)": {
         "tienda": "Amazon Marketplace (Juguetilandia)",
@@ -6952,6 +6973,11 @@
             "fecha": "2026-12-07",
             "precio": 25.95,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 25.82,
+            "disponible": true
           }
         ],
         "ultima_comprobacion": "2026-12-08",
@@ -6961,8 +6987,7 @@
           "media": 3.7,
           "total": 3,
           "maximo": 5
-        },
-        "ultimo_error": "bloqueado: la tienda respondió 403"
+        }
       },
       "comparador:Peluche pikachu#Amazon": {
         "tienda": "Amazon",
@@ -7142,19 +7167,23 @@
             "fecha": "2026-12-07",
             "precio": 18.5,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 18.5,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Pokémon Peluche de Pikachu - Peluche Suave de 20 cm con Detalles auténticos",
         "imagen": "https://m.media-amazon.com/images/I/71SqKiAbL6L._AC_SL1500_.jpg",
         "valoracion": {
           "media": 4.8,
-          "total": 1062,
+          "total": 1070,
           "maximo": 5
         },
         "opiniones_url": "https://www.amazon.es/product-reviews/B0C8QF3CFM",
-        "url": "https://www.amazon.es/dp/B0C8QF3CFM",
-        "ultimo_error": "bloqueado: Amazon pidió un captcha"
+        "url": "https://www.amazon.es/dp/B0C8QF3CFM"
       },
       "eci:Peluche pikachu": {
         "tienda": "El Corte Inglés",
@@ -7163,9 +7192,14 @@
             "fecha": "2026-12-07",
             "precio": 34.95,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 34.95,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Mochila funcional peluche Pokémon Pikachu CyP Brands amarillo",
         "imagen": "https://dam.elcorteingles.es/producto/www-001006625469579-00.jpg",
         "url": "https://www.elcorteingles.es/papeleria/A200911023-mochila-funcional-peluche-pokemon-pikachu-cyp-brands-amarillo/"
@@ -7367,7 +7401,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Party & Co. Disney, Juego de Mesa multiprueba para niños a Partir de 4 años",
         "imagen": "https://m.media-amazon.com/images/I/713ucEPQ9BL._AC_SL1500_.jpg",
         "valoracion": {
@@ -7415,9 +7449,14 @@
             "fecha": "2026-12-07",
             "precio": 23.96,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 23.96,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Juego de mesa Party & Co. Disney",
         "imagen": "https://dam.elcorteingles.es/producto/www-001097632206872-00.jpg",
         "url": "https://www.elcorteingles.es/juguetes/A52632793-juego-de-mesa-party-and-co-disney/"
@@ -7620,7 +7659,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Marvin's Magic 30 Bolígrafos Mágicos - Cambio de Color - Niños +5",
         "imagen": "https://m.media-amazon.com/images/I/81IGwCJwUoL._AC_SL1500_.jpg",
         "valoracion": {
@@ -7634,7 +7673,7 @@
       "eci:Marvin's Magic 30 Bolígrafos Mágicos": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -8426,7 +8465,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "LEGO Classic Amigos Nutritivos Creativos 11039",
         "imagen": "https://m.media-amazon.com/images/I/71WCWgbtetL._AC_SL1500_.jpg",
         "valoracion": {
@@ -8440,7 +8479,7 @@
       "eci:LEGO Classic Amigos Nutritivos Creativos 11039": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "comparador:LEGO Classic Amigos Nutritivos Creativos 11039#Temu": {
@@ -8792,7 +8831,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Bolso Niña con Accesorios, Pretend Maquillaje Juguetes Niña 3-12",
         "imagen": "https://m.media-amazon.com/images/I/81Yf9xTCMPL._AC_SL1500_.jpg",
         "valoracion": {
@@ -8806,7 +8845,7 @@
       "eci:Bolso Niña con Accesorios": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -8918,14 +8957,14 @@
       "amazon:Botella aluminio (alcampo, primark) como el de las niñas": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
+        "ultima_comprobacion": "2026-12-08",
+        "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Botella aluminio (alcampo, primark) como el de las niñas": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
-        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
+        "ultima_comprobacion": "2026-12-08",
+        "ultimo_error": "bloqueado: el navegador tardó demasiado"
       }
     },
     "paraguas-da-igual-de-donde-xl-de-senor-mayor": {
@@ -8991,13 +9030,13 @@
       "amazon:Paraguas (da igual de donde) Xl de Señor Mayor": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Paraguas (da igual de donde) Xl de Señor Mayor": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -9131,7 +9170,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Skechers Hombre Summits High Range Slip-In Entrenador",
         "imagen": "https://m.media-amazon.com/images/I/81GTa5yzfyL._AC_SL1500_.jpg",
         "valoracion": {
@@ -9145,7 +9184,7 @@
       "eci:Zapatillas Slip-ins": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -9396,16 +9435,21 @@
             "fecha": "2026-12-07",
             "precio": 9.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 9.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Mochila saco Linear Unisex Adidas - Negro",
         "imagen": "https://dam.elcorteingles.es/producto/www-001025225983219-00.jpg"
       },
       "amazon:Mochila saco": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "comparador:Mochila saco#Amazon Marketplace (44BoardShop)": {
@@ -9496,7 +9540,7 @@
           },
           {
             "fecha": "2026-12-08",
-            "precio": 6.49,
+            "precio": 5.99,
             "disponible": true
           }
         ],
@@ -9575,13 +9619,13 @@
       "amazon:Llavero Asterix": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Llavero Asterix": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -9601,7 +9645,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Teclado RockJam compacto de 61 teclas con soporte para partituras, fuente de alimentación, pegatinas para notas de piano y lecciones de piano simples",
         "imagen": "https://m.media-amazon.com/images/I/81ndufgfV7L._AC_SL1500_.jpg",
         "valoracion": {
@@ -9615,7 +9659,7 @@
       "eci:Teclado RockJam compacto de 61 teclas": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -9677,13 +9721,13 @@
       "amazon:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+": {
         "tienda": "Amazon",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "bloqueado: la tienda respondió 503"
       },
       "eci:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+": {
         "tienda": "El Corte Inglés",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     },
@@ -9792,6 +9836,18 @@
         "titulo": "Juego de Mesa Time´s Up Kids 1",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPASM1K01ES_1_b7245713-1dd2-405c-8008-d46143c44fb0.png?v=1749058073",
         "url": "https://www.toyplanet.com/products/juego-de-mesa-time-s-up-kids-1"
+      },
+      "amazon:Time's Up! Kids": {
+        "tienda": "Amazon",
+        "historial": [],
+        "ultima_comprobacion": "2026-12-08",
+        "ultimo_error": "bloqueado: la tienda respondió 503"
+      },
+      "eci:Time's Up! Kids": {
+        "tienda": "El Corte Inglés",
+        "historial": [],
+        "ultima_comprobacion": "2026-12-08",
+        "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       }
     }
   }
