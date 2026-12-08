@@ -818,7 +818,9 @@
           "tienda": "Big Hero 6 · El Corte Inglés",
           "eci_buscar": "Big Hero 6 Gran libro de la película"
         }
-      ]
+      ],
+      "precio_propio": 8.02,
+      "usar_precio": "tienda"
     },
     {
       "id": "monster-high-cleo",
