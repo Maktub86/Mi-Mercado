@@ -1,5 +1,5 @@
 {
-  "actualizado": "2026-12-07T21:29:54+00:00",
+  "actualizado": "2026-12-08T20:23:16+00:00",
   "productos": {
     "monster-high-moonspell": {
       "https://www.elcorteingles.es/juguetes/A200825480-muneca-moonspell-magic-willow-nature-monster-high-mattel/": {
@@ -175,13 +175,17 @@
             "fecha": "2026-12-05",
             "precio": 28.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 28.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Monster High Moonspell Magic Claire De Luna",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPMAT0JMB89_1.png?v=1782436555",
-        "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-claire-de-luna",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-claire-de-luna"
       },
       "https://www.toyplanet.com/products/monster-high-moonspell-magic-rae-lumina": {
         "tienda": "Toy Planet (Rae)",
@@ -265,13 +269,17 @@
             "fecha": "2026-12-05",
             "precio": 28.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 28.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Monster High Moonspell Magic Rae Lumina",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPMAT0JMB91_1.png?v=1782436548",
-        "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-rae-lumina",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-rae-lumina"
       },
       "comparador:Monster High Moonspell#Abacus": {
         "tienda": "Abacus",
@@ -360,9 +368,14 @@
             "fecha": "2026-12-07",
             "precio": 34.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 34.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.abacus.coop/es/muneca-monster-high-moonspell-magic-claire/1611190.94.html",
         "via": "Globerada",
         "producto_tienda": "Muñeca Monster High Moonspell Magic Claire",
@@ -389,7 +402,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.globerada.com/out/a41b906fd8bd3782e0705805f5141fe2?exp=1795298712&sig=69b4ef5bdd759faa0b53c372db6596dcfa338ad00ee3c43c8e50a2df88faf1e5",
         "via": "Globerada",
         "producto_tienda": "Monster High Moonspell Magic, Claire de Luna Muñeca Colección | Bruja clarividente con ropa azul, caldero sorpresa y acc",
@@ -478,9 +491,14 @@
             "fecha": "2026-12-07",
             "precio": 29.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 29.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://track.adtraction.com/t/t?t=2&tk=1&a=1999775910&as=1453117856&epi=globerada-o-6b08b2f660301&epi2=&url=https%3A%2F%2Fjuguettos.com%2Fmonster-high-personajes%2F98084-0000-00-00-194735373116.html",
         "via": "Globerada",
         "producto_tienda": "Monster High Moonspell Magic Muñeca Claire de Luna - ",
@@ -575,9 +593,14 @@
             "fecha": "2026-12-07",
             "precio": 34.15,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 34.15,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://track.adtraction.com/t/t?t=2&tk=1&a=2066156171&as=1453117856&epi=globerada-o-6b08b2f754c4e&epi2=&url=https%3A%2F%2Fferreteriaibermadrid.es%2Fjuguetes%2F166568-muneca-claire-clairvoyant-moonspell-magic-monster-high-194735373116.html",
         "via": "Globerada",
         "producto_tienda": "Muñeca Claire Clairvoyant Moonspell Magic Monster High",
@@ -625,7 +648,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0G43TFK86/ref=asc_df_B0G43TFK861795795200000?tag=glober-21&linkCode=df0&smid=A1JTB2R3QULPAM&ascsubtag=globerada-o-6b0b6e83545cc",
         "url_tienda": "https://www.amazon.es/dp/B0G43TFK86/ref=asc_df_B0G43TFK861795795200000?tag=glober-21&linkCode=df0&smid=A1JTB2R3QULPAM&ascsubtag=globerada-o-6b0b6e83545cc",
         "url_tienda_fecha": "2026-11-29",
@@ -749,13 +772,17 @@
             "fecha": "2026-12-05",
             "precio": 9.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 9.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Playmobil Abuelos y bebé",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPPLY071613_1.png?v=1757435599",
-        "url": "https://www.toyplanet.com/products/playmobil-abuelos-y-bebe",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/playmobil-abuelos-y-bebe"
       },
       "comparador:Playmobil 71613#Amazon Marketplace (Imosver)": {
         "tienda": "Amazon Marketplace (Imosver)",
@@ -801,7 +828,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.globerada.com/out/141dc29e761a8e766a5cad5c9fbe6129?exp=1795730889&sig=f304e870b1ef4059f39272435f2467623de5afa1edcada8860bfd43146e10d8c",
         "via": "Globerada",
         "producto_tienda": "PLAYMOBIL My Life Abuelos y Bebé",
@@ -852,7 +879,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.imosver.com/es/juego/abuelos-con-bebe-playmobil_0010456888",
         "via": "Globerada",
         "producto_tienda": "Abuelos Con Bebe Playmobil",
@@ -948,9 +975,14 @@
             "fecha": "2026-12-07",
             "precio": 14.08,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 14.08,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1360062572800098-s2076302223956066.html?siteRegion=es",
         "via": "Globerada",
         "producto_tienda": "Playmobil - Abuelos y bebé Playmobil Life. (71613)",
@@ -1045,9 +1077,14 @@
             "fecha": "2026-12-07",
             "precio": 14.78,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 16.68,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.pixmania.com/es/es/playmobil-71613-abuelos-con-bebe-349895.html?oid=363169139",
         "via": "Globerada",
         "producto_tienda": "Playmobil 71613 - Abuelos con bebé - Nuevo",
@@ -1134,7 +1171,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.onbuy.com/es/p/playmobil-abuelos-con-beb~p118415573/?exta=cjuncteu",
         "via": "Globerada",
         "producto_tienda": "PLAYMOBIL Abuelos con beb",
@@ -1201,9 +1238,14 @@
             "fecha": "2026-12-07",
             "precio": 10.95,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 10.95,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0D353J66T/ref=asc_df_B0D353J66T1795622400000?tag=glober-21&linkCode=df0&smid=A2RBD3Z3LRP8NR&ascsubtag=globerada-o-6b08b305b1905",
         "via": "Globerada",
         "producto_tienda": "PLAYMOBIL My Life Abuelos y Bebé",
@@ -1237,7 +1279,7 @@
       "buscar:www.toyplanet.com:Barbie boda": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "eci:Barbie boda": {
@@ -1940,9 +1982,14 @@
             "fecha": "2026-12-07",
             "precio": 42.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 42.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Educa Juguete de Aprendizaje  Educa Magnetics 61 Piezas",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPEDU020024_1_ee7bb6ae-f1bd-4812-9993-57574a13ab72.png?v=1749129940",
         "url": "https://www.toyplanet.com/products/educa-juguete-de-aprendizaje-educa-magnetics-61-piezas-1"
@@ -2034,9 +2081,14 @@
             "fecha": "2026-12-07",
             "precio": 34.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 31.01,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0CSPQ6MSQ/ref=asc_df_B0CSPQ6MSQ1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b08b33ab4fff",
         "via": "Globerada",
         "producto_tienda": "Educa - Magnetics | Juego Educativo de construcción 3D magnético con 61 Piezas para niños, construye Figuras geométricas",
@@ -2131,9 +2183,14 @@
             "fecha": "2026-12-07",
             "precio": 39.89,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 39.89,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.imosver.com/es/juego/juego-61-piezas-educa-magnetics_0010435728",
         "via": "Globerada",
         "producto_tienda": "Juego 61 Piezas Educa Magnetics",
@@ -2171,7 +2228,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.globerada.com/out/54f69de7751b2c896978fc4bad86a6ea?exp=1795644793&sig=3a10744f3d6c64706c169d8de5efdb3734deaa08ab4f8a7c78326671fe3bba50",
         "via": "Globerada",
         "producto_tienda": "Educa - Magnetics | Juego Educativo de construcción 3D magnético con 61 Piezas para niños, construye Figuras geométricas",
@@ -2230,16 +2287,20 @@
             "fecha": "2026-12-05",
             "precio": 42.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 42.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594",
         "via": "Globerada",
         "producto_tienda": "Juego de mesa Educa Magnetics 61 piezas",
         "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
         "url_tienda": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594",
-        "url_tienda_fecha": "2026-11-26",
-        "ultimo_error": "ya no aparece en el comparador"
+        "url_tienda_fecha": "2026-11-26"
       },
       "comparador:Educa Magnetics 61#Fnac (Perfumes Sevilla)": {
         "tienda": "Fnac (Perfumes Sevilla)",
@@ -2250,7 +2311,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594?oref=859d67ca-2401-f7f6-7207-f86abcceebb6",
         "url_tienda": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594?oref=859d67ca-2401-f7f6-7207-f86abcceebb6",
         "url_tienda_fecha": "2026-11-28",
@@ -2273,7 +2334,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0CSPQ6MSQ/ref=asc_df_B0CSPQ6MSQ1795881600000?tag=glober-21&linkCode=df0&smid=A1JJI37K279DYY&ascsubtag=globerada-o-6b0b6eb43a7e4",
         "url_tienda": "https://www.amazon.es/dp/B0CSPQ6MSQ/ref=asc_df_B0CSPQ6MSQ1795881600000?tag=glober-21&linkCode=df0&smid=A1JJI37K279DYY&ascsubtag=globerada-o-6b0b6eb43a7e4",
         "url_tienda_fecha": "2026-11-29",
@@ -2296,13 +2357,14 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594?oref=2a09d377-6102-e0d1-c4c4-98800352c65f",
         "url_tienda": "https://www.fnac.es/Juego-de-mesa-Educa-Magnetics-61-piezas-Juegos-de-construccion-Juguete-Construccion/a11390594?oref=2a09d377-6102-e0d1-c4c4-98800352c65f",
         "url_tienda_fecha": "2026-11-30",
         "via": "Globerada",
         "producto_tienda": "Juego de mesa Educa Magnetics 61 piezas",
-        "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg"
+        "imagen": "https://m.media-amazon.com/images/I/51NjYiaHQiL._SL500_.jpg",
+        "ultimo_error": "ya no aparece en el comparador"
       },
       "comparador:Educa Magnetics 61#Miravia (Juguetería TrisTras)": {
         "tienda": "Miravia (Juguetería TrisTras)",
@@ -2313,7 +2375,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1373768723582044-s2090295987448924.html?siteRegion=es",
         "url_tienda": "https://www.miravia.es/p/i1373768723582044-s2090295987448924.html?siteRegion=es",
         "url_tienda_fecha": "2026-12-07",
@@ -2714,13 +2776,17 @@
             "fecha": "2026-12-05",
             "precio": 34.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 34.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "MirrorMi Academy Muñeca Fashion Suki Goldpetal Fragile de 26,5 cm",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPMGV055253_9_Copy.webp?v=1788339955",
-        "url": "https://www.toyplanet.com/products/mirrormi-academy-muneca-fashion-suki-goldpetal-fragile-de-26-5-cm",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/mirrormi-academy-muneca-fashion-suki-goldpetal-fragile-de-26-5-cm"
       },
       "comparador:Mirrormi#Amazon": {
         "tienda": "Amazon",
@@ -2811,13 +2877,14 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0GCZ52D6K/ref=asc_df_B0GCZ52D6K1796572800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b1660d47f010",
         "via": "Globerada",
         "producto_tienda": "Mirror Mi Luna Skye Fashion Doll - Muñeca de Moda Dreamy Emotion, con más de 15 Puntos articulados",
         "imagen": "https://m.media-amazon.com/images/I/81qVDQ2sMML.jpg",
         "url_tienda": "https://www.amazon.es/dp/B0GCZ52D6K/ref=asc_df_B0GCZ52D6K1796572800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b1660d47f010",
-        "url_tienda_fecha": "2026-12-07"
+        "url_tienda_fecha": "2026-12-07",
+        "ultimo_error": "ya no aparece en el comparador"
       },
       "comparador:Mirrormi#Electropolis": {
         "tienda": "Electropolis",
@@ -2853,13 +2920,14 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://electropolis.pxf.io/c/1375827/3888235/48050?u=https%3A%2F%2Fwww.electropolis.es%2Fmu-eca-luna-skye-dreamy-mirrormi.html&subId1=globerada-o&subId2=&subId3=6b1660d558b10",
         "via": "Globerada",
         "producto_tienda": "MGA Entertainment Mirror Mi Luna Skye",
         "imagen": "https://m.media-amazon.com/images/I/81qVDQ2sMML.jpg",
         "url_tienda": "https://electropolis.pxf.io/c/1375827/3888235/48050?u=https%3A%2F%2Fwww.electropolis.es%2Fmu-eca-luna-skye-dreamy-mirrormi.html&subId1=globerada-o&subId2=&subId3=6b1660d558b10",
-        "url_tienda_fecha": "2026-12-07"
+        "url_tienda_fecha": "2026-12-07",
+        "ultimo_error": "ya no aparece en el comparador"
       },
       "eci:Mirrormi": {
         "tienda": "El Corte Inglés",
@@ -2896,7 +2964,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://temuaffiliateprogram.pxf.io/c/1375827/4041116/18350?prodsku=153957397754439&subId1=globerada-o&subId2=&subId3=6b0f97f2288a7&u=https%3A%2F%2Fwww.temu.com%2Fes%2Fgoods.html%3F_bg_fs%3D1%26_p_jump_id%3D651%26_x_vst_scene%3Dadg%26goods_id%3D608847229997729%26sku_id%3D153957397754439%26_oak_adg_ctx%3Da-2fd406f1%26_x_ns_catalog_id%3D36874%26_x_ns_gid%3D608847229997729%26_x_ns_product_id%3D153957397754439%26_x_ns_site_id%3D109%26_x_ns_ts%3D%7Btimestamp%7D&intsrc=CATF_36874",
         "via": "Globerada",
         "producto_tienda": "Mirror Mi Muñeca Shai ()",
@@ -2917,16 +2985,20 @@
             "fecha": "2026-12-05",
             "precio": 32.62,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 34.95,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
-        "url": "https://www.amazon.es/dp/B0GCZCDKH6/ref=asc_df_B0GCZCDKH61796400000000?tag=glober-21&linkCode=df0&smid=AXJZDO42NTJON&ascsubtag=globerada-o-6b136a6e3f49f",
-        "url_tienda": "https://www.amazon.es/dp/B0GCZCDKH6/ref=asc_df_B0GCZCDKH61796400000000?tag=glober-21&linkCode=df0&smid=AXJZDO42NTJON&ascsubtag=globerada-o-6b136a6e3f49f",
-        "url_tienda_fecha": "2026-12-05",
+        "ultima_comprobacion": "2026-12-08",
+        "url": "https://www.amazon.es/dp/B0GCYZR7XG/ref=asc_df_B0GCYZR7XG1796659200000?tag=glober-21&linkCode=df0&smid=AXJZDO42NTJON&ascsubtag=globerada-o-6b1866a4c2ab9",
+        "url_tienda": "https://www.amazon.es/dp/B0GCYZR7XG/ref=asc_df_B0GCYZR7XG1796659200000?tag=glober-21&linkCode=df0&smid=AXJZDO42NTJON&ascsubtag=globerada-o-6b1866a4c2ab9",
+        "url_tienda_fecha": "2026-12-08",
         "via": "Globerada",
-        "producto_tienda": "Mirror Mi Blaze Maxx Fashion Doll - Muñeca de Moda Electric Emotion, con más de 15 Puntos articulados",
-        "imagen": "https://m.media-amazon.com/images/I/91GHrwvFwbL.jpg",
-        "ultimo_error": "ya no aparece en el comparador"
+        "producto_tienda": "Mirror Mi Akiko Kittyama Fashion Doll - Muñeca de Moda Cosy Emotion, con más de 15 Puntos articulados",
+        "imagen": "https://m.media-amazon.com/images/I/81eJ9ikZ66L.jpg"
       },
       "comparador:Mirrormi#Aliexpress ES (Shop1104124762 Store)": {
         "tienda": "Aliexpress ES (Shop1104124762 Store)",
@@ -2935,16 +3007,20 @@
             "fecha": "2026-12-05",
             "precio": 48.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 44.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
-        "url": "https://es.aliexpress.com/item/1005013745140223.html?isdl=y&aff_fsk=_DdG0l5v&src=Globerada&aff_platform=aff_feeds&aff_short_key=_DdG0l5v&_randl_currency=EUR&_randl_shipto=ES&gatewayAdapt=glo2esp&pdp_npi=4%40dis%21EUR%2148.99%2148.99%21%21%21%21%21%40%2112000062017093625%21afff%21%21%21&dp=globerada-o-6b136a70d63a5",
-        "url_tienda": "https://es.aliexpress.com/item/1005013745140223.html?isdl=y&aff_fsk=_DdG0l5v&src=Globerada&aff_platform=aff_feeds&aff_short_key=_DdG0l5v&_randl_currency=EUR&_randl_shipto=ES&gatewayAdapt=glo2esp&pdp_npi=4%40dis%21EUR%2148.99%2148.99%21%21%21%21%21%40%2112000062017093625%21afff%21%21%21&dp=globerada-o-6b136a70d63a5",
-        "url_tienda_fecha": "2026-12-05",
+        "ultima_comprobacion": "2026-12-08",
+        "url": "https://es.aliexpress.com/item/1005013731981606.html?isdl=y&aff_fsk=_DdG0l5v&src=Globerada&aff_platform=aff_feeds&aff_short_key=_DdG0l5v&_randl_currency=EUR&_randl_shipto=ES&gatewayAdapt=glo2esp&pdp_npi=4%40dis%21EUR%2148.99%2148.99%21%21%21%21%21%40%2112000062082026894%21afff%21%21%21&dp=globerada-o-6b1866a59c4cd",
+        "url_tienda": "https://es.aliexpress.com/item/1005013731981606.html?isdl=y&aff_fsk=_DdG0l5v&src=Globerada&aff_platform=aff_feeds&aff_short_key=_DdG0l5v&_randl_currency=EUR&_randl_shipto=ES&gatewayAdapt=glo2esp&pdp_npi=4%40dis%21EUR%2148.99%2148.99%21%21%21%21%21%40%2112000062082026894%21afff%21%21%21&dp=globerada-o-6b1866a59c4cd",
+        "url_tienda_fecha": "2026-12-08",
         "via": "Globerada",
-        "producto_tienda": "MirrorMi Blaze Maxx – Muñeca de Moda Electric (253471)",
-        "imagen": "https://m.media-amazon.com/images/I/91GHrwvFwbL.jpg",
-        "ultimo_error": "ya no aparece en el comparador"
+        "producto_tienda": "MirrorMi Akiko Kittyama – Muñeca de Moda Cozy (253488)",
+        "imagen": "https://m.media-amazon.com/images/I/81eJ9ikZ66L.jpg"
       }
     },
     "barbie-cascanueces-bailarina": {
@@ -2997,8 +3073,9 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
-        "url": "https://www.toysrus.es/Barbie-en-el-Cascanueces-Clara-con-tut%C3%BA/p/K1105770"
+        "ultima_comprobacion": "2026-12-08",
+        "url": "https://www.toysrus.es/Barbie-en-el-Cascanueces-Clara-con-tut%C3%BA/p/K1105770",
+        "ultimo_error": "HTTPError: HTTP Error 451: Unavailable For Legal Reasons"
       },
       "buscar:www.toyplanet.com:Cascanueces Clara tutú transformable": {
         "tienda": "Toy Planet",
@@ -3082,13 +3159,17 @@
             "fecha": "2026-12-05",
             "precio": 28.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 28.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Barbie El Cascanueces Clara muñeca bailarina con tutú transformable 3 años",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPMAT0JLW53_1.png?v=1784077812",
-        "url": "https://www.toyplanet.com/products/barbie-el-cascanueces-clara-muneca-bailarina-con-tutu-transformable-3-anos",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/barbie-el-cascanueces-clara-muneca-bailarina-con-tutu-transformable-3-anos"
       },
       "comparador:Barbie Cascanueces Clara#Amazon": {
         "tienda": "Amazon",
@@ -3177,15 +3258,20 @@
             "fecha": "2026-12-07",
             "precio": 23.16,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 23.16,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
-        "url": "https://www.amazon.es/dp/B0G441JJWG/ref=asc_df_B0G441JJWG1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b08b362d3b20",
+        "ultima_comprobacion": "2026-12-08",
+        "url": "https://www.amazon.es/dp/B0G441JJWG/ref=asc_df_B0G441JJWG1796659200000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b1866b8be491",
         "via": "Globerada",
-        "producto_tienda": "Barbien El Cascanueces Muñeca Clara | Función sorpresa de tutú, tutú ombré, collar relicario de corazón y caja de regalo",
+        "producto_tienda": "Barbie en El Cascanueces Muñeca Clara | Función sorpresa de tutú, tutú ombré, collar relicario de corazón y caja de rega",
         "imagen": "https://m.media-amazon.com/images/I/61k2qACnhZL.jpg",
-        "url_tienda": "https://www.amazon.es/dp/B0G441JJWG/ref=asc_df_B0G441JJWG1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b08b362d3b20",
-        "url_tienda_fecha": "2026-11-26"
+        "url_tienda": "https://www.amazon.es/dp/B0G441JJWG/ref=asc_df_B0G441JJWG1796659200000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b1866b8be491",
+        "url_tienda_fecha": "2026-12-08"
       },
       "comparador:Barbie Cascanueces Clara#Raijuguetes": {
         "tienda": "Raijuguetes",
@@ -3274,9 +3360,14 @@
             "fecha": "2026-12-07",
             "precio": 29.5,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 29.5,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.raijuguetes.es/mattel-barbie-cascanueces-bailarina-clara-con-falda-tutu-cambiante-p542095",
         "via": "Globerada",
         "producto_tienda": "Mattel Barbie Cascanueces bailarina Clara con falda tutu cambiante",
@@ -3366,9 +3457,14 @@
             "fecha": "2026-12-07",
             "precio": 29.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 29.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://track.adtraction.com/t/t?t=2&tk=1&a=1999775910&as=1453117856&epi=globerada-o-6b08b36518967&epi2=&url=https%3A%2F%2Fjuguettos.com%2Fbarbie-fantasia%2F98066-0000-00-00-194735370474.html",
         "via": "Globerada",
         "producto_tienda": "Barbie en el Cascanueces Muñeca con Tutú - ",
@@ -3465,13 +3561,14 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://track.adtraction.com/t/t?t=2&tk=1&a=2066156171&as=1453117856&epi=globerada-o-6b08b365ab5db&epi2=&url=https%3A%2F%2Fferreteriaibermadrid.es%2Fjuguetes%2F172767-muneca-clara-barbie-in-the-nutcracker-194735370474.html",
         "via": "Globerada",
         "producto_tienda": "Muñeca Clara Barbie In The Nutcracker",
         "imagen": "https://m.media-amazon.com/images/I/61k2qACnhZL.jpg",
         "url_tienda": "https://track.adtraction.com/t/t?t=2&tk=1&a=2066156171&as=1453117856&epi=globerada-o-6b08b365ab5db&epi2=&url=https%3A%2F%2Fferreteriaibermadrid.es%2Fjuguetes%2F172767-muneca-clara-barbie-in-the-nutcracker-194735370474.html",
-        "url_tienda_fecha": "2026-11-26"
+        "url_tienda_fecha": "2026-11-26",
+        "ultimo_error": "ya no aparece en el comparador"
       },
       "comparador:Barbie Cascanueces Clara#Pixmania": {
         "tienda": "Pixmania",
@@ -3560,9 +3657,14 @@
             "fecha": "2026-12-07",
             "precio": 40.85,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 40.73,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.pixmania.com/es/es/barbie-muneca-clara-barbie-en-el-cascanueces-con-tutu-transformable-609755.html?oid=379880948",
         "via": "Globerada",
         "producto_tienda": "Barbie Muñeca Clara Barbie en El Cascanueces - con tutú transformable - Nuevo",
@@ -4378,16 +4480,21 @@
             "fecha": "2026-12-07",
             "precio": 24.9,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 24.9,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Juego de rol El pequeño restaurante de Agustín",
         "imagen": "https://multimedia.dideco.es/img/juego/EAN_3070900055247-5.jpg"
       },
       "buscar:www.toyplanet.com:Djeco restaurante Agustín": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "amazon:Djeco restaurante Agustín": {
@@ -5997,9 +6104,14 @@
             "fecha": "2026-12-07",
             "precio": 49.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 49.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://track.adtraction.com/t/t?t=2&tk=1&a=1999775910&as=1453117856&epi=globerada-o-6b08b3134bd8f&epi2=&url=https%3A%2F%2Fjuguettos.com%2Fpeluches%2F99711-0000-00-00-4894680055889.html",
         "via": "Globerada",
         "producto_tienda": "Pets Alive Mommy Elephant con Bebés Elefante Sorpresa - ",
@@ -6096,7 +6208,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.carrefour.es/mama-elefante-y-sus-bebes-pets-alive-a-pasear-descubre-cuandos-bebes-tiene-con-sonidos-reales-22x34x27cm/4894680055889/p",
         "via": "Globerada",
         "producto_tienda": "Mamá Elefante Y Sus Bebés Pets Alive, ¡a Pasear!, Descubre Cuándos Bebes Tiene, Con Sonidos Reales 22x34x27cm",
@@ -6187,13 +6299,17 @@
             "fecha": "2026-12-05",
             "precio": 49.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 49.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Pets Alive Mommy Elephant con Bebés Elefante Sorpresa",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPZRU009570_1.png?v=1784769222",
-        "url": "https://www.toyplanet.com/products/pets-alive-mommy-elephant-con-bebes-elefante-sorpresa",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/pets-alive-mommy-elephant-con-bebes-elefante-sorpresa"
       },
       "amazon:Pets Alive elefante": {
         "tienda": "Amazon",
@@ -6249,7 +6365,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.globerada.com/out/7d331ea8da9a97d4d1d716b1b3a1adb2?exp=1795383672&sig=bf618c3d7e0f6264fa8f32ae0d51dbd7f4430bf82c6f5fc756e6327e2a47bb3b",
         "via": "Globerada",
         "producto_tienda": "Pets Alive Mamá Elefante",
@@ -6285,7 +6401,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.globerada.com/out/7d331ea8da9a97d4d1d716b1b3a1adb2?exp=1795730987&sig=7a74a52f791aa63422f1ab96baa3dad7e5975483bc4fe159f9d03ba3027166bd",
         "via": "Globerada",
         "producto_tienda": "Pets Alive Mamá Elefante",
@@ -6309,9 +6425,14 @@
             "fecha": "2026-12-07",
             "precio": 62.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 62.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1374803981377313-s6188060165017377.html?siteRegion=es",
         "url_tienda": "https://www.miravia.es/p/i1374803981377313-s6188060165017377.html?siteRegion=es",
         "url_tienda_fecha": "2026-12-04",
@@ -6833,14 +6954,15 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Peluche - POKÉMON Pikachu, Amarillo",
         "imagen": "https://assets.mmsrg.com/isr/166325/c1/-/ASSET_MP_180424264/fee_786_587_png",
         "valoracion": {
           "media": 3.7,
           "total": 3,
           "maximo": 5
-        }
+        },
+        "ultimo_error": "bloqueado: la tienda respondió 403"
       },
       "comparador:Peluche pikachu#Amazon": {
         "tienda": "Amazon",
@@ -6914,9 +7036,14 @@
             "fecha": "2026-12-07",
             "precio": 19.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 19.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0C8QF3CFM/ref=asc_df_B0C8QF3CFM1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b08b3ec8adc3",
         "via": "Globerada",
         "producto_tienda": "Pokémon Peluche de Pikachu - Peluche Suave de 20 cm con Detalles auténticos",
@@ -6991,13 +7118,17 @@
             "fecha": "2026-12-05",
             "precio": 17.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 17.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Cuaderno Premium Pokémon Pikachu Forrado Peluche A5",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPABY0OT158_2.png?v=1771590298",
-        "url": "https://www.toyplanet.com/products/cuaderno-premium-pokemon-pikachu-forrado-peluche-a5",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/cuaderno-premium-pokemon-pikachu-forrado-peluche-a5"
       },
       "amazon:Peluche pikachu": {
         "tienda": "Amazon",
@@ -7134,7 +7265,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0CDQL7N3D/ref=asc_df_B0CDQL7N3D1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b08b3ffe313e",
         "via": "Globerada",
         "producto_tienda": "Jumbo - Party & Co. - Disney 100 Anniversary - Juego de mesa - Juego familiar - para todas las edades, versión holandesa",
@@ -7210,13 +7341,17 @@
             "fecha": "2026-12-05",
             "precio": 29.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 29.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Party & Co Disney – Juego de mesa familiar de pruebas Disney con mímica, dibujo y memoria (3 a 15 ju",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPDIS000285_1.png?v=1773713454",
-        "url": "https://www.toyplanet.com/products/party-co-disney-juego-de-mesa-familiar-de-pruebas-disney-con-mimica-dibujo-y-memoria-3-a-15-ju",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/party-co-disney-juego-de-mesa-familiar-de-pruebas-disney-con-mimica-dibujo-y-memoria-3-a-15-ju"
       },
       "https://www.amazon.es/dp/B0D5RMQW64": {
         "tienda": "Amazon",
@@ -7296,7 +7431,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://track.adtraction.com/t/t?t=2&tk=1&a=1999775910&as=1453117856&epi=globerada-o-6b112c03d2554&epi2=&url=https%3A%2F%2Fjuguettos.com%2Fotras-marcas%2F92558-diset-party-co-disney-juego-de-mesa-8410446002858.html",
         "url_tienda": "https://track.adtraction.com/t/t?t=2&tk=1&a=1999775910&as=1453117856&epi=globerada-o-6b112c03d2554&epi2=&url=https%3A%2F%2Fjuguettos.com%2Fotras-marcas%2F92558-diset-party-co-disney-juego-de-mesa-8410446002858.html",
         "url_tienda_fecha": "2026-12-03",
@@ -7317,16 +7452,20 @@
             "fecha": "2026-12-05",
             "precio": 64.49,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 64.49,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0DFCZZJ72/ref=asc_df_B0DFCZZJ721796313600000?tag=glober-21&linkCode=df0&smid=A19MXWJDMKEYI5&ascsubtag=globerada-o-6b128da261d12",
         "url_tienda": "https://www.amazon.es/dp/B0DFCZZJ72/ref=asc_df_B0DFCZZJ721796313600000?tag=glober-21&linkCode=df0&smid=A19MXWJDMKEYI5&ascsubtag=globerada-o-6b128da261d12",
         "url_tienda_fecha": "2026-12-04",
         "via": "Globerada",
         "producto_tienda": "Jumbo Party en Co. Disney",
-        "imagen": "https://m.media-amazon.com/images/I/7104qyjbtHL.jpg",
-        "ultimo_error": "ya no aparece en el comparador"
+        "imagen": "https://m.media-amazon.com/images/I/7104qyjbtHL.jpg"
       },
       "comparador:Party & Co. Disney, Juego de Mesa#Miravia (SUPER JUGUETE)": {
         "tienda": "Miravia (SUPER JUGUETE)",
@@ -7337,13 +7476,14 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1374869704000796-s6188209144108316.html?siteRegion=es",
         "url_tienda": "https://www.miravia.es/p/i1374869704000796-s6188209144108316.html?siteRegion=es",
         "url_tienda_fecha": "2026-12-07",
         "via": "Globerada",
         "producto_tienda": "Jumbo Party en Co. Disney juego de mesa",
-        "imagen": "https://img3.slatic.net/g/fb/kf/Ea8340d9f586c4b209cb4a5e5a8683345W.jpg"
+        "imagen": "https://img3.slatic.net/g/fb/kf/Ea8340d9f586c4b209cb4a5e5a8683345W.jpg",
+        "ultimo_error": "ya no aparece en el comparador"
       }
     },
     "puzzle-pepco": {
@@ -7445,9 +7585,14 @@
             "fecha": "2026-12-07",
             "precio": 22.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 22.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0B916K918/ref=asc_df_B0B916K9181795622400000?tag=glober-21&linkCode=df0&smid=A1QSX3RS77M0RR&ascsubtag=globerada-o-6b08b40959327",
         "via": "Globerada",
         "producto_tienda": "Marvin",
@@ -7458,7 +7603,7 @@
       "buscar:www.toyplanet.com:Marvin's Magic 30 Bolígrafos Mágicos": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "https://www.amazon.es/dp/B0B916K918": {
@@ -7541,9 +7686,14 @@
             "fecha": "2026-12-07",
             "precio": 8.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 8.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B01MSZQ1WI/ref=asc_df_B01MSZQ1WI1795622400000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b08b4112338d",
         "via": "Globerada",
         "producto_tienda": "LEGO Classic Amigos Nutritivos Creativos 11039 | Juguetes para niños de 4+ años, ladrillos de colores para crear comida,",
@@ -7588,9 +7738,14 @@
             "fecha": "2026-12-07",
             "precio": 9.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 9.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.lego.com/es-es/product/creative-food-friends-11039",
         "via": "Globerada",
         "producto_tienda": "LEGO Amigos Nutritivos Creativos",
@@ -7670,9 +7825,14 @@
             "fecha": "2026-12-07",
             "precio": 11.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 11.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://track.adtraction.com/t/t?t=2&tk=1&a=1999775910&as=1453117856&epi=globerada-o-6b08b41229115&epi2=&url=https%3A%2F%2Fjuguettos.com%2F5-a-6-anos%2F93857-lego-classic-amigos-nutritivos-creativos-11039-5702017822204.html",
         "via": "Globerada",
         "producto_tienda": "LEGO Classic Amigos Nutritivos Creativos - 11039 - ",
@@ -7734,7 +7894,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1368369007753743-s2085927560256015.html?siteRegion=es",
         "via": "Globerada",
         "producto_tienda": "Lego Classic Amigos Nutritivos Creativos Lego classic LEGO",
@@ -7815,9 +7975,14 @@
             "fecha": "2026-12-07",
             "precio": 15.0,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 15.0,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://sportisgood.es/a2501855-juguete-de-construccion-de-alimentos-clasico-lego-verde-amarillo-rosa-15-7x14-1x6-1-cm?variant=10583460",
         "via": "Globerada",
         "producto_tienda": "Juguete de construcción de alimentos clásico Lego Verde 15,7x14,1x6,1 cm",
@@ -7897,9 +8062,14 @@
             "fecha": "2026-12-07",
             "precio": 17.4,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 17.4,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1367981976542293-s2085624760061013.html?siteRegion=es",
         "via": "Globerada",
         "producto_tienda": "Lego 11039 Amigos Nutritivos Creativos Lego Classic",
@@ -7979,9 +8149,14 @@
             "fecha": "2026-12-07",
             "precio": 22.75,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 20.16,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.pccomponentes.com/lego-classic-amigos-creativos-de-la-comida-11039-150-piezas",
         "via": "Globerada",
         "producto_tienda": "LEGO Classic Amigos Creativos de la Comida 11039 150 piezas",
@@ -8061,9 +8236,14 @@
             "fecha": "2026-12-07",
             "precio": 19.76,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 19.76,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1373764922655620-s2090295051236228.html?siteRegion=es",
         "via": "Globerada",
         "producto_tienda": "LEGO CLASSIC - AMIGOS NUTRITIVOS CREATIVOS, 11039, TIENDA CON LICENCIA OFICIAL, PRODUCTO CON LICENCIA OFICIAL, ENVIO 24-",
@@ -8143,9 +8323,14 @@
             "fecha": "2026-12-07",
             "precio": 28.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 28.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1372808768634875-s2089612520873979.html?siteRegion=es",
         "via": "Globerada",
         "producto_tienda": "LEGO - Classic amigos nutritivos creativos comida de Juguete para niños y niñas - Ladrillos de Colores para Construir un",
@@ -8220,13 +8405,17 @@
             "fecha": "2026-12-05",
             "precio": 11.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 11.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "LEGO Classic Amigos Nutritivos Creativos Juguete 11039",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPLEG011039_1_40785f9e-5ab7-4e57-9196-cdc55538aae2.png?v=1749134894",
-        "url": "https://www.toyplanet.com/products/lego-classic-amigos-nutritivos-creativos-juguete-11039",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/lego-classic-amigos-nutritivos-creativos-juguete-11039"
       },
       "https://www.amazon.es/dp/B01MSZQ1WI": {
         "tienda": "Amazon",
@@ -8278,7 +8467,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://temuaffiliateprogram.pxf.io/c/1375827/4041116/18350?prodsku=69172595798826&subId1=globerada-o&subId2=&subId3=6b0b6eee34e2b&u=https%3A%2F%2Fwww.temu.com%2Fes%2Fgoods.html%3F_bg_fs%3D1%26_p_jump_id%3D651%26_x_vst_scene%3Dadg%26goods_id%3D603382689430831%26sku_id%3D69172595798826%26_oak_adg_ctx%3Da-5304a3c5%26_x_ns_catalog_id%3D36874%26_x_ns_gid%3D603382689430831%26_x_ns_product_id%3D69172595798826%26_x_ns_site_id%3D109%26_x_ns_ts%3D%7Btimestamp%7D&intsrc=CATF_36874",
         "url_tienda": "https://temuaffiliateprogram.pxf.io/c/1375827/4041116/18350?prodsku=69172595798826&subId1=globerada-o&subId2=&subId3=6b0b6eee34e2b&u=https%3A%2F%2Fwww.temu.com%2Fes%2Fgoods.html%3F_bg_fs%3D1%26_p_jump_id%3D651%26_x_vst_scene%3Dadg%26goods_id%3D603382689430831%26sku_id%3D69172595798826%26_oak_adg_ctx%3Da-5304a3c5%26_x_ns_catalog_id%3D36874%26_x_ns_gid%3D603382689430831%26_x_ns_product_id%3D69172595798826%26_x_ns_site_id%3D109%26_x_ns_ts%3D%7Btimestamp%7D&intsrc=CATF_36874",
         "url_tienda_fecha": "2026-11-29",
@@ -8573,9 +8762,14 @@
             "fecha": "2026-12-07",
             "precio": 33.03,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 33.03,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0FG85SPNB/ref=asc_df_B0FG85SPNB1795622400000?tag=glober-21&linkCode=df0&smid=A13P6277X44WWB&ascsubtag=globerada-o-6b08b6e7a5146",
         "url_tienda": "https://www.amazon.es/dp/B0FG85SPNB/ref=asc_df_B0FG85SPNB1795622400000?tag=glober-21&linkCode=df0&smid=A13P6277X44WWB&ascsubtag=globerada-o-6b08b6e7a5146",
         "url_tienda_fecha": "2026-11-26",
@@ -8586,7 +8780,7 @@
       "buscar:www.toyplanet.com:Bolso Niña con Accesorios": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "https://www.amazon.es/dp/B0H4KJ85YY": {
@@ -8718,7 +8912,7 @@
       "buscar:www.toyplanet.com:Botella aluminio (alcampo, primark) como el de las niñas": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "amazon:Botella aluminio (alcampo, primark) como el de las niñas": {
@@ -8777,16 +8971,21 @@
             "fecha": "2026-12-07",
             "precio": 6.9,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 6.9,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Paraguas Xl 130 Cm, Apertura Automática Y Antiviento, 8 Paneles - Gris",
         "imagen": "https://storage.googleapis.com/catalog-pictures-carrefour-es/catalog/pictures/hd_510x_/8445045067908_1.jpg"
       },
       "buscar:www.toyplanet.com:Paraguas (da igual de donde) Xl de Señor Mayor": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "amazon:Paraguas (da igual de donde) Xl de Señor Mayor": {
@@ -8845,9 +9044,14 @@
             "fecha": "2026-12-07",
             "precio": 48.0,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 48.0,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0DQBHBNKD/ref=asc_df_B0DQBHBNKD1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3c1928113",
         "url_tienda": "https://www.amazon.es/dp/B0DQBHBNKD/ref=asc_df_B0DQBHBNKD1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3c1928113",
         "url_tienda_fecha": "2026-11-28",
@@ -8897,9 +9101,14 @@
             "fecha": "2026-12-07",
             "precio": 54.95,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 54.95,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.deporvillage.com/zapatillas-skechers-slip-ins-go-walk-flex-gris-mujer",
         "url_tienda": "https://www.deporvillage.com/zapatillas-skechers-slip-ins-go-walk-flex-gris-mujer",
         "url_tienda_fecha": "2026-11-28",
@@ -8910,7 +9119,7 @@
       "buscar:www.toyplanet.com:Zapatillas Slip-ins": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "https://www.amazon.es/dp/B0BSQRFCPF": {
@@ -8978,9 +9187,14 @@
             "fecha": "2026-12-07",
             "precio": 16.09,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 16.09,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0DH653KSG/ref=asc_df_B0DH653KSG1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3fd0e6592",
         "url_tienda": "https://www.amazon.es/dp/B0DH653KSG/ref=asc_df_B0DH653KSG1795708800000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b0b3fd0e6592",
         "url_tienda_fecha": "2026-11-28",
@@ -9012,7 +9226,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.underarmour.es/es-es/p/ua-hustle/6000519.html?dwvar_6000519_color=410&dwvar_6000519_size=OSFM",
         "url_tienda": "https://www.underarmour.es/es-es/p/ua-hustle/6000519.html?dwvar_6000519_color=410&dwvar_6000519_size=OSFM",
         "url_tienda_fecha": "2026-11-28",
@@ -9050,13 +9264,14 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://direct-running.es/6000519-410-mochila-under-armour-hustle-midnight-navy-midnight-navy-metallic-silver-tu?variant=10867351",
         "url_tienda": "https://direct-running.es/6000519-410-mochila-under-armour-hustle-midnight-navy-midnight-navy-metallic-silver-tu?variant=10867351",
         "url_tienda_fecha": "2026-11-28",
         "via": "Globerada",
         "producto_tienda": "Mochila Under Armour Hustle Azul",
-        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg"
+        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg",
+        "ultimo_error": "ya no aparece en el comparador"
       },
       "comparador:Mochila saco#Miravia (Esport As)": {
         "tienda": "Miravia (Esport As)",
@@ -9100,9 +9315,14 @@
             "fecha": "2026-12-07",
             "precio": 22.0,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 22.0,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.miravia.es/p/i1374582159545689-s6187339470034265.html?siteRegion=es",
         "url_tienda": "https://www.miravia.es/p/i1374582159545689-s6187339470034265.html?siteRegion=es",
         "url_tienda_fecha": "2026-11-28",
@@ -9147,13 +9367,17 @@
             "fecha": "2026-12-05",
             "precio": 14.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 14.99,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "titulo": "Mochila Saco Champions Ultimate  35x46",
         "imagen": "https://cdn.shopify.com/s/files/1/0900/8241/0819/files/TPSTP017112_1.png?v=1751981047",
-        "url": "https://www.toyplanet.com/products/mochila-saco-champions-ultimate-35x46",
-        "ultimo_error": "bloqueado: la tienda respondió 429"
+        "url": "https://www.toyplanet.com/products/mochila-saco-champions-ultimate-35x46"
       },
       "https://www.elcorteingles.es/deportes/A52148135-negro-pr-mochila-saco-linear-unisex-adidas/": {
         "tienda": "El Corte Inglés",
@@ -9193,7 +9417,7 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B0DH653KSG/ref=asc_df_B0DH653KSG1796054400000?tag=glober-21&linkCode=df0&smid=AJETVY6US027U&ascsubtag=globerada-o-6b0f985ad731a",
         "url_tienda": "https://www.amazon.es/dp/B0DH653KSG/ref=asc_df_B0DH653KSG1796054400000?tag=glober-21&linkCode=df0&smid=AJETVY6US027U&ascsubtag=globerada-o-6b0f985ad731a",
         "url_tienda_fecha": "2026-12-02",
@@ -9216,13 +9440,14 @@
             "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://sportisgood.es/6000519-410-mochila-under-armour-hustle-midnight-navy-midnight-navy-metallic-silver-tu?variant=10867351",
         "url_tienda": "https://sportisgood.es/6000519-410-mochila-under-armour-hustle-midnight-navy-midnight-navy-metallic-silver-tu?variant=10867351",
         "url_tienda_fecha": "2026-12-05",
         "via": "Globerada",
         "producto_tienda": "Mochila Under Armour Hustle Azul",
-        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg"
+        "imagen": "https://m.media-amazon.com/images/I/51uy27ws6HL.jpg",
+        "ultimo_error": "ya no aparece en el comparador"
       }
     },
     "llavero-asterix": {
@@ -9268,9 +9493,14 @@
             "fecha": "2026-12-07",
             "precio": 5.99,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 6.49,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "valoracion": {
           "media": 4.6,
           "total": 4838,
@@ -9321,9 +9551,14 @@
             "fecha": "2026-12-07",
             "precio": 7.95,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 7.95,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "url": "https://www.amazon.es/dp/B009XBAQM4/ref=asc_df_B009XBAQM41796400000000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b136aea8065f",
         "url_tienda": "https://www.amazon.es/dp/B009XBAQM4/ref=asc_df_B009XBAQM41796400000000?tag=glober-21&linkCode=df0&smid=A1AT7YVPFBWXBL&ascsubtag=globerada-o-6b136aea8065f",
         "url_tienda_fecha": "2026-12-05",
@@ -9334,7 +9569,7 @@
       "buscar:www.toyplanet.com:Llavero Asterix": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "amazon:Llavero Asterix": {
@@ -9354,7 +9589,7 @@
       "buscar:www.toyplanet.com:Teclado RockJam compacto de 61 teclas": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "https://www.amazon.es/dp/B07FDL3NGT": {
@@ -9422,16 +9657,21 @@
             "fecha": "2026-12-07",
             "precio": 22.17,
             "disponible": true
+          },
+          {
+            "fecha": "2026-12-08",
+            "precio": 18.48,
+            "disponible": true
           }
         ],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "imagen": "https://cdn.freshlycosmetics.com/media/290/acc81fd740d15534a7dd4023aa20a53d_large_default.jpeg?df4ca1e53e758fb39e13f770455b4ab1",
         "titulo": "Crema arrugas Well-Ageing | Freshly Cosmetics"
       },
       "buscar:www.toyplanet.com:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+": {
         "tienda": "Toy Planet",
         "historial": [],
-        "ultima_comprobacion": "2026-12-07",
+        "ultima_comprobacion": "2026-12-08",
         "ultimo_error": "LookupError: no está en el catálogo de la tienda"
       },
       "amazon:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+": {

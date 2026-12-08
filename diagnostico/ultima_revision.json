@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-05T10:23:15+00:00",
-  "leidos": 55,
+  "fecha": "2026-12-08T20:23:16+00:00",
+  "leidos": 49,
   "fallos": 12,
   "enlaces": [
     {
@@ -65,7 +65,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 14.56
+          "precio": 16.68
         }
       ]
     },
@@ -96,10 +96,6 @@
           "precio": 49.99
         },
         {
-          "tienda": "Carrefour",
-          "precio": 51.54
-        },
-        {
           "tienda": "Miravia (SUPER JUGUETE)",
           "precio": 62.99
         }
@@ -124,21 +120,17 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "ofertas": [
         {
           "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
-          "precio": 32.62
-        },
-        {
-          "tienda": "Amazon",
-          "precio": 33.62
+          "precio": 34.95
         },
         {
           "tienda": "Aliexpress ES (Shop1104124762 Store)",
-          "precio": 48.99
+          "precio": 44.99
         }
       ]
     },
@@ -159,7 +151,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 34.99
+          "precio": 31.01
         },
         {
           "tienda": "Imosver",
@@ -203,7 +195,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 28.49
+          "precio": 23.16
         },
         {
           "tienda": "Raijuguetes",
@@ -214,12 +206,8 @@
           "precio": 29.99
         },
         {
-          "tienda": "Ferretería Ibermadrid",
-          "precio": 34.15
-        },
-        {
           "tienda": "Pixmania",
-          "precio": 37.82
+          "precio": 40.73
         }
       ]
     },
@@ -339,16 +327,8 @@
           "precio": 11.99
         },
         {
-          "tienda": "Temu",
-          "precio": 12.95
-        },
-        {
           "tienda": "Sport is good",
           "precio": 15.0
-        },
-        {
-          "tienda": "PcComponentes (ASD ES)",
-          "precio": 17.21
         },
         {
           "tienda": "Miravia (JUGUETES FANCY)",
@@ -356,7 +336,11 @@
         },
         {
           "tienda": "Miravia (Playmycenter)",
-          "precio": 20.8
+          "precio": 19.76
+        },
+        {
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 20.16
         },
         {
           "tienda": "Miravia (Marana Tribu)",
@@ -441,7 +425,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 42.0
+          "precio": 48.0
         },
         {
           "tienda": "Deporvillage",
@@ -466,20 +450,12 @@
       "pagina": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
       "ofertas": [
         {
+          "tienda": "Amazon",
+          "precio": 16.09
+        },
+        {
           "tienda": "Miravia (Esport As)",
           "precio": 22.0
-        },
-        {
-          "tienda": "Amazon",
-          "precio": 23.0
-        },
-        {
-          "tienda": "Sport is good",
-          "precio": 24.0
-        },
-        {
-          "tienda": "Direct Running",
-          "precio": 24.0
         }
       ]
     },
@@ -540,7 +516,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 25.87,
+      "precio": 18.48,
       "metodo": "generico",
       "error": null
     },
