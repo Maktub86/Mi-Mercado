@@ -819,8 +819,7 @@
           "eci_buscar": "Big Hero 6 Gran libro de la película"
         }
       ],
-      "precio_propio": 8.02,
-      "usar_precio": "tienda"
+      "precio_propio": 8.02
     },
     {
       "id": "monster-high-cleo",
