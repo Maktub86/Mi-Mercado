@@ -1834,6 +1834,43 @@
           "eci_buscar": "Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+"
         }
       ]
+    },
+    {
+      "id": "time-s-up-kids",
+      "nombre": "Time's Up! Kids",
+      "para": "Las dos",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": null,
+      "busqueda": "Time's Up! Kids",
+      "enlaces": [
+        {
+          "tienda": "Rprod",
+          "url": "https://www.rprod.com/es/games/times-up-kids"
+        },
+        {
+          "tienda": "Amazon",
+          "amazon_buscar": "Time's Up! Kids"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "Time's Up! Kids"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "Time's Up! Kids"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "Time's Up! Kids"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "eci_buscar": "Time's Up! Kids"
+        }
+      ]
     }
   ],
   "categorias": [
