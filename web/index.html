@@ -26,6 +26,7 @@
       <div class="controles">
         <button type="button" class="boton-accion" id="boton-anadir">＋ Añadir</button>
         <button type="button" class="boton-accion boton-editar" id="boton-editar" aria-pressed="false">✎ Editar</button>
+        <button type="button" class="boton-accion suave" id="boton-revisar" title="Busca ahora los precios en las tiendas">↻ Actualizar precios</button>
         <input type="search" id="buscar" placeholder="Buscar…" aria-label="Buscar">
         <select id="orden" aria-label="Ordenar">
           <option value="lista">Orden de la lista</option>
@@ -50,7 +51,7 @@
 
     <footer class="pie">
       <p id="actualizado">Cargando precios…</p>
-      <p>Los precios se revisan solos dos veces al día en Amazon, Toy Planet, Carrefour y todas las tiendas del comparador Globerada (Abacus, Juguettos, Fnac, Miravia, Raijuguetes…). Se muestran las tiendas con precio leído y los enlaces que hayas puesto tú. En ✉️ Carta puedes montar la carta de cada uno arrastrando los regalos.</p>
+      <p>Los precios solo se revisan cuando pulsas <strong>↻ Actualizar precios</strong>: se buscan en Toy Planet, Carrefour y todas las tiendas del comparador Globerada (Abacus, Juguettos, Fnac, Miravia, Raijuguetes…). Se muestran las tiendas con precio leído y los enlaces que hayas puesto tú. En ✉️ Carta puedes montar la carta de cada uno arrastrando los regalos. En ✎ Editar puedes crear, cambiar o quitar apartados (como Reyes).</p>
     </footer>
   </main>
 
@@ -79,7 +80,7 @@
           <input id="nuevo-busqueda" maxlength="120" placeholder="Por defecto, el nombre">
         </label>
       </div>
-      <p class="ayuda">Además del enlace, el robot lo buscará solo en Amazon, El Corte Inglés, Globerada, Idealo y Toy Planet. Los precios aparecen en unos minutos.</p>
+      <p class="ayuda">Además del enlace, el robot lo buscará en Amazon, El Corte Inglés, Globerada, Idealo y Toy Planet la próxima vez que pulses ↻ Actualizar precios.</p>
       <p class="error-form" id="error-anadir" role="alert"></p>
       <div class="botones-dialogo">
         <button type="button" class="boton-accion suave" id="cancelar-anadir">Cancelar</button>
@@ -129,6 +130,26 @@
       <div class="botones-dialogo">
         <button type="button" class="boton-accion suave" id="cancelar-mover">Cancelar</button>
         <button type="submit" class="boton-accion" id="guardar-mover">Guardar</button>
+      </div>
+    </form>
+  </dialog>
+
+  <dialog id="dialogo-apartado" class="dialogo pequeno" aria-labelledby="titulo-apartado">
+    <form id="form-apartado" method="dialog">
+      <h2 id="titulo-apartado">Nuevo apartado</h2>
+      <label><span class="etiqueta">Nombre <span class="obligatorio">*</span></span>
+        <input id="apartado-nombre" required maxlength="40" placeholder="Ej.: Cumpleaños Lucía, Papá Noel, Casa…" autocomplete="off">
+      </label>
+      <label><span class="etiqueta">Para quién <span class="obligatorio">*</span> <span class="opcional">(una persona por línea)</span></span>
+        <textarea id="apartado-personas" rows="4" required placeholder="Alba&#10;Lucía&#10;Las dos"></textarea>
+      </label>
+      <p class="ayuda" id="apartado-ayuda"></p>
+      <p class="error-form" id="error-apartado" role="alert"></p>
+      <div class="botones-dialogo">
+        <button type="button" class="boton-accion peligro" id="eliminar-apartado" hidden>Quitar apartado</button>
+        <span class="hueco"></span>
+        <button type="button" class="boton-accion suave" id="cancelar-apartado">Cancelar</button>
+        <button type="submit" class="boton-accion" id="guardar-apartado">Guardar</button>
       </div>
     </form>
   </dialog>

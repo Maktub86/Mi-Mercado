@@ -249,7 +249,9 @@ function deCategoria() {
 function pintarCategorias() {
   $("#categorias").innerHTML = categorias.map((c) =>
     `<button type="button" class="categoria" data-categoria="${c.id}" aria-pressed="${estado.vista === "lista" && c.id === estado.categoria}">${escapar(c.nombre)}</button>`).join("")
-    + `<button type="button" class="categoria pestana-carta" data-vista="carta" aria-pressed="${estado.vista === "carta"}">✉️ Carta</button>`;
+    + `<button type="button" class="categoria pestana-carta" data-vista="carta" aria-pressed="${estado.vista === "carta"}">✉️ Carta</button>`
+    + (estado.vista === "lista" ? `<button type="button" class="categoria apartado-editar solo-edicion" data-apartado="editar" title="Cambiar el nombre, las personas o quitar este apartado">✎ Este apartado</button>` : "")
+    + `<button type="button" class="categoria apartado-editar solo-edicion" data-apartado="nuevo" title="Crear un apartado nuevo">＋ Apartado</button>`;
 }
 
 function pintarChips() {
@@ -1164,7 +1166,7 @@ async function guardarNuevo(e) {
     const { producto } = await llamar("POST", "/productos", cuerpo);
     $("#dialogo-anadir").close();
     aplicarCambio(producto);
-    aviso(`“${producto.nombre}” añadido. El robot empieza a buscar precios; aparecerán en unos minutos.`, "ok");
+    aviso(`“${producto.nombre}” añadido. Pulsa ↻ Actualizar precios cuando quieras buscar sus precios.`, "ok");
   } catch (err) {
     $("#error-anadir").textContent = err.message;
     $("#aviso").className = "aviso";
@@ -1173,7 +1175,138 @@ async function guardarNuevo(e) {
   }
 }
 
+// ---- apartados (como «Reyes 2027»): crear, cambiar el nombre y las personas, y quitarlos
+let editandoApartado = null;
+
+function abrirApartado(id) {
+  const c = id ? categorias.find((x) => x.id === id) : null;
+  editandoApartado = c;
+  $("#titulo-apartado").textContent = c ? "Cambiar apartado" : "Nuevo apartado";
+  $("#apartado-nombre").value = c ? c.nombre : "";
+  $("#apartado-personas").value = c ? c.personas.join("\n") : "";
+  const cuantos = c ? productos.filter((p) => (p.categoria || "reyes") === c.id).length : 0;
+  $("#apartado-ayuda").textContent = c
+    ? `Tiene ${cuantos} ${cuantos === 1 ? "regalo" : "regalos"}. Para quitar a una persona, antes cambia o elimina sus regalos.`
+    : "Por ejemplo: «Cumpleaños Lucía» con Lucía, o «Casa» con tu nombre.";
+  $("#eliminar-apartado").hidden = !c;
+  $("#error-apartado").textContent = "";
+  $("#dialogo-apartado").showModal();
+  $("#apartado-nombre").focus();
+}
+
+async function guardarApartado(e) {
+  e.preventDefault();
+  const c = editandoApartado;
+  const cuerpo = {
+    nombre: $("#apartado-nombre").value.trim(),
+    personas: $("#apartado-personas").value.split(/[\n,]/).map((x) => x.trim()).filter(Boolean),
+  };
+  if (!cuerpo.nombre) { $("#error-apartado").textContent = "Escribe un nombre."; return; }
+  if (!cuerpo.personas.length) { $("#error-apartado").textContent = "Escribe al menos una persona."; return; }
+  const boton = $("#guardar-apartado");
+  boton.disabled = true;
+  $("#error-apartado").textContent = "";
+  try {
+    aviso("Guardando…", "esperando");
+    const { categoria } = await llamar("POST", c ? `/categorias/${c.id}` : "/categorias", cuerpo);
+    const i = categorias.findIndex((x) => x.id === categoria.id);
+    if (i === -1) categorias.push(categoria); else categorias[i] = categoria;
+    datosLista.categorias = categorias;
+    $("#dialogo-apartado").close();
+    estado.categoria = categoria.id;
+    estado.persona = "todas";
+    estado.vista = "lista";
+    mostrarVista();
+    aviso(c ? `Apartado “${categoria.nombre}” guardado.` : `Apartado “${categoria.nombre}” creado. Ya puedes añadir regalos con ＋ Añadir.`, "ok");
+  } catch (err) {
+    $("#error-apartado").textContent = err.message;
+    $("#aviso").className = "aviso";
+  } finally {
+    boton.disabled = false;
+  }
+}
+
+async function quitarApartado() {
+  const c = editandoApartado;
+  if (!c) return;
+  if (categorias.length < 2) {
+    $("#error-apartado").textContent = "Tiene que quedar al menos un apartado: crea otro antes de quitar este.";
+    return;
+  }
+  const cuantos = productos.filter((p) => (p.categoria || "reyes") === c.id).length;
+  const texto = cuantos
+    ? `¿Quitar el apartado “${c.nombre}” y sus ${cuantos} ${cuantos === 1 ? "regalo" : "regalos"}? No se puede deshacer.`
+    : `¿Quitar el apartado “${c.nombre}”?`;
+  if (!window.confirm(texto)) return;
+  const boton = $("#eliminar-apartado");
+  boton.disabled = true;
+  try {
+    aviso("Quitando…", "esperando");
+    await llamar("DELETE", `/categorias/${c.id}`);
+    categorias = categorias.filter((x) => x.id !== c.id);
+    datosLista.categorias = categorias;
+    datosLista.productos = datosLista.productos.filter((p) => (p.categoria || "reyes") !== c.id);
+    productos = preparar(datosLista, datosPrecios);
+    $("#dialogo-apartado").close();
+    estado.categoria = categorias[0].id;
+    estado.persona = "todas";
+    mostrarVista();
+    aviso(`Apartado “${c.nombre}” quitado.`, "ok");
+  } catch (err) {
+    $("#error-apartado").textContent = err.message;
+    $("#aviso").className = "aviso";
+  } finally {
+    boton.disabled = false;
+  }
+}
+
+// ---- actualizar precios solo a mano: lanza el robot de GitHub y espera a que la web tenga los nuevos
+let esperaPrecios = null;
+
+async function actualizarPrecios() {
+  const boton = $("#boton-revisar");
+  boton.disabled = true;
+  try {
+    aviso("Pidiendo la revisión de precios…", "esperando");
+    const r = await llamar("POST", "/actualizar");
+    aviso(r.lanzada
+      ? "Revisando precios en las tiendas. Tarda unos minutos; la página se actualizará sola."
+      : "Ya hay una revisión de precios en marcha. La página se actualizará sola al terminar.", "ok");
+    esperarPreciosNuevos();
+  } catch (err) {
+    aviso(err.message, "error");
+    boton.disabled = false;
+  }
+}
+
+function esperarPreciosNuevos() {
+  const boton = $("#boton-revisar");
+  const antes = (datosPrecios && datosPrecios.actualizado) || "";
+  const limite = Date.now() + 40 * 60 * 1000;
+  boton.disabled = true;
+  boton.textContent = "↻ Revisando…";
+  clearInterval(esperaPrecios);
+  const terminar = () => { clearInterval(esperaPrecios); boton.disabled = false; boton.textContent = "↻ Actualizar precios"; };
+  esperaPrecios = setInterval(async () => {
+    if (Date.now() > limite) { terminar(); return; }
+    try {
+      const nuevos = await cargar("data/precios.json");
+      if ((nuevos.actualizado || "") !== antes) {
+        terminar();
+        datosPrecios = nuevos;
+        pintarActualizado(nuevos.actualizado);
+        repintar();
+        aviso("Precios actualizados.", "ok");
+      }
+    } catch (e) { /* se vuelve a mirar en un rato */ }
+  }, 45000);
+}
+
 function enlazarEdicion() {
+  $("#boton-revisar").addEventListener("click", actualizarPrecios);
+  $("#form-apartado").addEventListener("submit", guardarApartado);
+  $("#cancelar-apartado").addEventListener("click", () => $("#dialogo-apartado").close());
+  $("#eliminar-apartado").addEventListener("click", quitarApartado);
   $("#boton-anadir").addEventListener("click", abrirAnadir);
   $("#form-anadir").addEventListener("submit", guardarNuevo);
   $("#cancelar-anadir").addEventListener("click", () => $("#dialogo-anadir").close());
@@ -1188,7 +1321,7 @@ function enlazarEdicion() {
     const activo = document.body.classList.toggle("editando");
     $("#boton-editar").setAttribute("aria-pressed", String(activo));
     $("#boton-editar").textContent = activo ? "Terminar de editar" : "✎ Editar";
-    if (activo) aviso("Modo edición: marca comprados, cambia de categoría, cambia precio y cantidad en los ya comprados, elimina regalos o quita tiendas que no son el producto (✕).");
+    if (activo) aviso("Modo edición: crea o cambia apartados (arriba), marca comprados, cambia de categoría, cambia precio y cantidad en los ya comprados, elimina regalos o quita tiendas que no son el producto (✕).");
   });
   document.addEventListener("click", (e) => {
     const comprado = e.target.closest("[data-comprado]");
@@ -1244,6 +1377,11 @@ function enlazarEventos() {
       mostrarVista();
       return;
     }
+    const apartado = e.target.closest("[data-apartado]");
+    if (apartado) {
+      abrirApartado(apartado.dataset.apartado === "nuevo" ? null : estado.categoria);
+      return;
+    }
     const boton = e.target.closest("[data-categoria]");
     if (!boton) return;
     estado.categoria = boton.dataset.categoria;
@@ -1269,6 +1407,7 @@ async function iniciar() {
     API = (config.api || "").replace(/\/$/, "");
     enlazarEdicion();
     categorias = lista.categorias || [{ id: "reyes", nombre: lista.lista || "Reyes", personas: ["Alba", "Lucía", "Las dos"] }];
+    lista.categorias = categorias;
     estado.categoria = categorias[0].id;
     productos = preparar(lista, precios);
     const ids = new Set(productos.map((p) => p.id));

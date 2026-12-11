@@ -1,17 +1,27 @@
 MI MERCADO - REVISAR PRECIOS DESDE TU ORDENADOR
 ================================================
 
-Con esto, tu ordenador revisa los precios cada día a las 22:00 (Amazon,
-El Corte Inglés, Toys R Us y el resto de tiendas) y los sube a la web.
-Si a esa hora está apagado, lo hace en cuanto lo enciendas.
-La revisión se hace en segundo plano, sin abrir ninguna ventana.
+Los precios ya NO se revisan solos a ninguna hora. Se actualizan solo
+cuando tu quieras:
+
+ - Desde la web: boton "Actualizar precios" (lo hace GitHub, sin usar
+   tu ordenador).
+ - Desde este ordenador (opcional): el acceso directo del Escritorio
+   "Mi Mercado - revisar precios ahora.bat". Desde casa, Amazon y
+   El Corte Inglés dejan leer mejor los precios.
 
 
-PASO 1. CREAR LA CLAVE DE GITHUB (solo una vez, 2 minutos)
------------------------------------------------------------
-La clave deja que tu ordenador guarde los precios en el repositorio
-Mi-Mercado, y en ningún otro.
+QUITAR LA REVISION DE LAS 22:00 (si la tenias instalada)
+---------------------------------------------------------
+Haz doble clic en  quitar_revision_automatica.bat
+Ya no volvera a salir ninguna ventana ni comando a las 22:00.
 
+
+INSTALAR EL ACCESO DIRECTO (opcional)
+-------------------------------------
+Solo hace falta si quieres revisar los precios desde este ordenador.
+
+PASO 1. Crear la clave de GitHub (solo una vez, 2 minutos)
  1. Entra en: https://github.com/settings/personal-access-tokens/new
  2. "Token name": escribe  Mi Mercado casa
  3. "Expiration": elige la fecha más lejana que te deje (o "No expiration"
@@ -23,9 +33,7 @@ Mi-Mercado, y en ningún otro.
  6. Abajo del todo, pulsa "Generate token" y luego copia la clave que
     aparece (empieza por github_pat_...). Solo se ve una vez.
 
-
-PASO 2. INSTALAR
-----------------
+PASO 2. Instalar
  1. Descomprime esta carpeta donde quieras (por ejemplo, en el Escritorio).
  2. Haz doble clic en  instalar.bat
     - Si Windows avisa de "Windows protegió su PC", pulsa
@@ -34,11 +42,9 @@ PASO 2. INSTALAR
     pulsa Enter.
  4. Hará una primera revisión (unos 5 minutos) y te enseñará el resultado.
 
-Después puedes borrar la carpeta descomprimida: todo queda guardado en
-%LOCALAPPDATA%\MiMercado.
-
-En el Escritorio aparecerá "Mi Mercado - revisar precios ahora.bat" por si
-quieres revisar los precios en otro momento.
+No crea ninguna tarea programada (y si había una antigua, la quita).
+En el Escritorio aparecerá "Mi Mercado - revisar precios ahora.bat":
+ábrelo cuando quieras revisar los precios desde este ordenador.
 
 
 SI ALGO FALLA
@@ -47,5 +53,3 @@ SI ALGO FALLA
   (pega esa ruta en la barra del Explorador de archivos).
 - Si dice que GitHub no acepta la clave, crea otra (paso 1) y vuelve a abrir
   instalar.bat; te preguntará si quieres cambiarla (escribe S).
-- Para quitarlo: abre "Programador de tareas", busca
-  "Mi Mercado - revisar precios" y elimínalo.

@@ -1,16 +1,9 @@
 name: Actualizar precios de Mi Mercado
 
 on:
-  # Sin horario automático: solo se actualiza a mano desde la pestaña Actions
-  # («Run workflow») o al cambiar la lista de productos desde la web.
+  # Solo a mano: botón «Actualizar precios» de la web (o «Run workflow» en la
+  # pestaña Actions). Ni horario automático ni al cambiar la lista.
   workflow_dispatch:
-  push:
-    branches: [main]
-    paths:
-      - "web/data/productos.json"
-      - "scripts/**"
-      - "tests/**"
-      - ".github/workflows/**"
 
 permissions:
   contents: write
