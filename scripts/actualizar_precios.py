@@ -1007,12 +1007,33 @@ def revisar_comparador(historial: dict, producto: dict, enlace: dict, hoy: str) 
     return fila
 
 
+TAREA_ANTIGUA = "Mi Mercado - revisar precios"
+
+
+def quitar_tarea_antigua() -> None:
+    """Quita la revisión automática de las 22:00 que instalaba antes el ordenador de casa.
+    Ahora los precios solo se revisan a mano (botón de la web o acceso directo)."""
+    if os.name != "nt":
+        return
+    sin_ventana = getattr(subprocess, "CREATE_NO_WINDOW", 0)
+    try:
+        existe = subprocess.run(["schtasks", "/Query", "/TN", TAREA_ANTIGUA], capture_output=True,
+                                creationflags=sin_ventana, check=False).returncode == 0
+        if existe:
+            subprocess.run(["schtasks", "/Delete", "/TN", TAREA_ANTIGUA, "/F"], capture_output=True,
+                           creationflags=sin_ventana, check=False)
+            print("Quitada la revisión automática de las 22:00: a partir de ahora, solo a mano.")
+    except OSError:
+        pass
+
+
 def main() -> int:
     for flujo in (sys.stdout, sys.stderr):
         try:
             flujo.reconfigure(encoding="utf-8", errors="replace", line_buffering=True)
         except (AttributeError, ValueError):
             pass
+    quitar_tarea_antigua()
     productos = cargar_json(PRODUCTOS, {"productos": []})["productos"]
     estado = cargar_json(PRECIOS, {"actualizado": None, "productos": {}})
     historial = estado.setdefault("productos", {})

@@ -855,3 +855,15 @@ body.arrastrando-carta { cursor: grabbing; user-select: none; -webkit-user-selec
 .boton-accion.boton-editar:hover { background: #9a3826; border-color: #9a3826; }
 .boton-accion.boton-editar[aria-pressed="true"] { background: var(--baja); border-color: var(--baja); color: #fff; }
 .boton-accion.boton-editar[aria-pressed="true"]:hover { background: #266947; }
+
+/* ---------- apartados (crear, cambiar y quitar) */
+.dialogo textarea {
+  font: inherit; font-weight: 400; font-size: 15px; color: var(--tinta); width: 100%; box-sizing: border-box;
+  border: 1px solid var(--linea); border-radius: 10px; padding: 9px 11px; background: #fff; resize: vertical;
+}
+.dialogo textarea:focus { outline: 2px solid var(--oro); outline-offset: 0; border-color: var(--oro); }
+.botones-dialogo .hueco { flex: 1; }
+.boton-accion.peligro { background: var(--papel); color: var(--sube); border-color: var(--sube); }
+.boton-accion.peligro:hover { background: var(--sube); color: #fff; }
+.boton-accion[hidden] { display: none; }
+.categoria.apartado-editar { color: var(--oro); background: rgba(217, 164, 65, .14); }

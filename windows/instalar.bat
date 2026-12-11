@@ -9,7 +9,6 @@ set "DEST=%LOCALAPPDATA%\MiMercado"
 if not exist "%DEST%" mkdir "%DEST%"
 copy /y "%~dp0sincronizar.py" "%DEST%\" >nul
 copy /y "%~dp0actualizar.bat" "%DEST%\" >nul
-copy /y "%~dp0ejecutar_oculto.vbs" "%DEST%\" >nul
 
 rem --- 1. Buscar Python
 set "PY="
@@ -41,15 +40,11 @@ if /i "%CAMBIAR%"=="S" (
 )
 echo.
 
-rem --- 3. Tarea programada: cada dia a las 22:00, y al encender si se paso la hora
-copy /y "%~dp0tarea.ps1" "%DEST%\" >nul
-powershell -NoProfile -ExecutionPolicy Bypass -File "%DEST%\tarea.ps1"
-if errorlevel 1 (
-  echo  No se pudo crear la tarea programada.
-) else (
-  echo  Tarea programada creada: todos los dias a las 22:00.
-  echo  Si a esa hora el ordenador esta apagado, se hara al encenderlo.
-)
+rem --- 3. Sin revision automatica: se quita la tarea de las 22:00 si existia
+schtasks /Query /TN "Mi Mercado - revisar precios" >nul 2>nul && schtasks /Delete /TN "Mi Mercado - revisar precios" /F >nul
+echo  No se programa ninguna revision automatica: los precios solo se revisan
+echo  cuando tu quieras (boton de la web o acceso directo del Escritorio).
+echo.
 
 rem --- 4. Acceso directo en el escritorio para revisar cuando quieras
 >"%USERPROFILE%\Desktop\Mi Mercado - revisar precios ahora.bat" (

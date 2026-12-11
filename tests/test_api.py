@@ -92,6 +92,33 @@ class ReglasTest(unittest.TestCase):
             sv.eliminar(datos, "tren")
 
 
+    def test_apartados(self):
+        datos = self.datos()
+        nuevo, _ = sv.crear_categoria(datos, {"nombre": "  Cumpleaños   Lucía ", "personas": "Lucía, Abuela\nLucía"})
+        self.assertEqual(nuevo, {"id": "cumpleanos-lucia", "nombre": "Cumpleaños Lucía", "personas": ["Lucía", "Abuela"]})
+        otro, _ = sv.crear_categoria(datos, {"nombre": "Reyes", "personas": ["Yo"]})
+        self.assertEqual(otro["id"], "reyes-2")  # «reyes» ya lo usan los productos sin apartado
+        with self.assertRaises(ValueError):
+            sv.crear_categoria(datos, {"nombre": "cumpleaños lucía", "personas": ["X"]})
+        with self.assertRaises(ValueError):
+            sv.crear_categoria(datos, {"nombre": "Vacío", "personas": [" ", ""]})
+        producto, _ = sv.anadir(datos, {"nombre": "Bici", "para": "Abuela", "categoria": "cumpleanos-lucia"})
+        self.assertEqual(producto["categoria"], "cumpleanos-lucia")
+        with self.assertRaises(ValueError):  # Abuela aún tiene un regalo
+            sv.editar_categoria(datos, "cumpleanos-lucia", {"personas": ["Lucía"]})
+        editada, _ = sv.editar_categoria(datos, "cumpleanos-lucia", {"nombre": "Cumple Lucía", "personas": ["Abuela", "Papá"]})
+        self.assertEqual((editada["nombre"], editada["personas"]), ("Cumple Lucía", ["Abuela", "Papá"]))
+        quitada, _ = sv.eliminar_categoria(datos, "cumpleanos-lucia")
+        self.assertEqual(quitada["regalos_quitados"], 1)
+        self.assertNotIn("bici", [p["id"] for p in datos["productos"]])
+        sv.eliminar_categoria(datos, "reyes")
+        self.assertEqual([p["id"] for p in datos["productos"]], [])
+        with self.assertRaises(ValueError):  # tiene que quedar al menos uno
+            sv.eliminar_categoria(datos, "reyes-2")
+        with self.assertRaises(LookupError):
+            sv.editar_categoria(datos, "no-existe", {"nombre": "X"})
+
+
 class ServidorTest(unittest.TestCase):
     """Servidor de verdad en un puerto local, con GitHub simulado."""
 
@@ -120,6 +147,17 @@ class ServidorTest(unittest.TestCase):
             return {}
 
         sv.github = falso
+        cls.acciones = []
+        cls.en_marcha = False
+
+        def acciones_falso(metodo, ruta, cuerpo=None):
+            cls.acciones.append((metodo, ruta, cuerpo))
+            if metodo == "GET":
+                hay = cls.en_marcha and "in_progress" in ruta
+                return {"workflow_runs": [{"run_started_at": "2026-12-12T10:00:00Z"}] if hay else []}
+            return {}
+
+        sv.github_actions = acciones_falso
         sv.time.sleep = lambda s: None
         cls.servidor = ThreadingHTTPServer(("127.0.0.1", 0), sv.Manejador)
         cls.base = f"http://127.0.0.1:{cls.servidor.server_address[1]}"
@@ -189,6 +227,30 @@ class ServidorTest(unittest.TestCase):
         guardado = json.loads(self.repo["contenido"])
         self.assertEqual([p["id"] for p in guardado["productos"]], ["tren"])
         self.assertEqual(self.repo["puts"], 4)
+
+    def test_zz_apartados_y_actualizar(self):
+        codigo, cuerpo, _ = self.pedir("POST", "/categorias", {"nombre": "Papá Noel", "personas": ["Alba", "Lucía"]})
+        self.assertEqual(codigo, 200, cuerpo)
+        self.assertEqual(cuerpo["categoria"]["id"], "papa-noel")
+        codigo, cuerpo, _ = self.pedir("POST", "/categorias/papa-noel", {"nombre": "Papá Noel 2026"})
+        self.assertEqual(cuerpo["categoria"]["nombre"], "Papá Noel 2026")
+        codigo, cuerpo, _ = self.pedir("POST", "/categorias", {"nombre": "Sin gente", "personas": []})
+        self.assertEqual(codigo, 400)
+        codigo, cuerpo, _ = self.pedir("DELETE", "/categorias/no-existe")
+        self.assertEqual(codigo, 404)
+        codigo, cuerpo, _ = self.pedir("DELETE", "/categorias/papa-noel")
+        self.assertEqual(codigo, 200, cuerpo)
+        guardado = json.loads(self.repo["contenido"])
+        self.assertEqual([c["id"] for c in guardado["categorias"]], ["reyes"])
+
+        codigo, cuerpo, _ = self.pedir("POST", "/actualizar", clave="mala")
+        self.assertEqual(codigo, 401)
+        codigo, cuerpo, _ = self.pedir("POST", "/actualizar")
+        self.assertEqual((codigo, cuerpo["lanzada"]), (200, True))
+        self.assertIn(("POST", "workflows/actualizar-precios.yml/dispatches", {"ref": "main"}), self.acciones)
+        type(self).en_marcha = True
+        codigo, cuerpo, _ = self.pedir("POST", "/actualizar")
+        self.assertEqual((cuerpo["lanzada"], cuerpo["en_marcha"]["estado"]), (False, "in_progress"))
 
 
 if __name__ == "__main__":

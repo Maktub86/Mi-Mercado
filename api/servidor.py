@@ -1,12 +1,16 @@
 """Mi Mercado - servidor de edición.
 
 Recibe los cambios que se hacen desde la web (añadir un producto, marcarlo
-como comprado, eliminarlo o descartar una tienda equivocada) y los guarda en
-web/data/productos.json del repositorio de GitHub. Al guardarse, el robot
-revisa los precios y Render vuelve a publicar la web.
+como comprado, eliminarlo, descartar una tienda equivocada, y crear, cambiar
+o quitar apartados como «Reyes 2027») y los guarda en web/data/productos.json
+del repositorio de GitHub; Render vuelve a publicar la web. Los precios solo
+se revisan a mano: el botón «Actualizar precios» llama a /actualizar, que
+lanza el robot de GitHub Actions.
 
 Solo usa la biblioteca estándar de Python. Variables de entorno:
-  GITHUB_TOKEN   clave de GitHub con permiso de escritura en el repositorio
+  GITHUB_TOKEN   clave de GitHub del repositorio con permisos «Contents» y
+                 «Actions» de lectura y escritura (Actions, para el botón de
+                 actualizar precios)
   CLAVE_EDICION  contraseña que hay que escribir en la web para editar
   ORIGEN_WEB     dirección de la web (para permitir sus peticiones)
   REPO           (opcional) usuario/repositorio, por defecto Maktub86/Mi-Mercado
@@ -99,6 +103,88 @@ def enlaces_para(nombre: str, busqueda: str, urls: list[str]) -> list[dict]:
     if not any(t.startswith("El Corte Inglés") for t in tiendas):
         enlaces.append({"tienda": "El Corte Inglés", "eci_buscar": consulta})
     return enlaces
+
+
+def _personas_limpias(valor) -> list[str]:
+    if isinstance(valor, str):
+        valor = re.split(r"[,\n]", valor)
+    if not isinstance(valor, list):
+        raise ValueError("Personas no válidas")
+    personas = []
+    for n in valor[:30]:
+        n = re.sub(r"\s+", " ", str(n)).strip()[:40]
+        if n and n not in personas:
+            personas.append(n)
+    if not personas:
+        raise ValueError("Escribe al menos una persona (por ejemplo, tu nombre)")
+    return personas
+
+
+def _nombre_apartado(valor) -> str:
+    nombre = re.sub(r"\s+", " ", str(valor or "")).strip()
+    if not 1 <= len(nombre) <= 40:
+        raise ValueError("Escribe un nombre para el apartado (hasta 40 letras)")
+    return nombre
+
+
+def de_la_categoria(datos: dict, categoria: str) -> list[dict]:
+    return [p for p in datos["productos"] if (p.get("categoria") or "reyes") == categoria]
+
+
+def buscar_categoria(datos: dict, categoria: str) -> dict:
+    for c in datos.get("categorias", []):
+        if c["id"] == categoria:
+            return c
+    raise LookupError("Ese apartado no existe")
+
+
+def crear_categoria(datos: dict, peticion: dict) -> tuple[dict, str]:
+    """Nuevo apartado (como «Reyes 2027»): un nombre y las personas para las que hay regalos."""
+    nombre = _nombre_apartado(peticion.get("nombre"))
+    personas = _personas_limpias(peticion.get("personas"))
+    categorias = datos.setdefault("categorias", [])
+    if len(categorias) >= 30:
+        raise ValueError("Ya hay demasiados apartados")
+    if any(c["nombre"].lower() == nombre.lower() for c in categorias):
+        raise ValueError("Ya hay un apartado con ese nombre")
+    base = slug(nombre)
+    ids = {c["id"] for c in categorias} | {"reyes"}  # «reyes» es el de los productos sin apartado
+    nuevo_id, n = base, 2
+    while nuevo_id in ids:
+        nuevo_id, n = f"{base}-{n}", n + 1
+    categoria = {"id": nuevo_id, "nombre": nombre, "personas": personas}
+    categorias.append(categoria)
+    return categoria, f"Crear el apartado {nombre}"
+
+
+def editar_categoria(datos: dict, categoria_id: str, peticion: dict) -> tuple[dict, str]:
+    categoria = buscar_categoria(datos, categoria_id)
+    if "nombre" in peticion:
+        nombre = _nombre_apartado(peticion["nombre"])
+        if any(c is not categoria and c["nombre"].lower() == nombre.lower() for c in datos["categorias"]):
+            raise ValueError("Ya hay un apartado con ese nombre")
+        categoria["nombre"] = nombre
+    if "personas" in peticion:
+        personas = _personas_limpias(peticion["personas"])
+        quitadas = {p["para"] for p in de_la_categoria(datos, categoria_id)} - set(personas)
+        if quitadas:
+            raise ValueError("Aún hay regalos para " + ", ".join(sorted(quitadas))
+                             + ": cámbialos de persona (↔) o elimínalos antes de quitarla")
+        categoria["personas"] = personas
+    return categoria, f"Editar el apartado {categoria['nombre']}"
+
+
+def eliminar_categoria(datos: dict, categoria_id: str) -> tuple[dict, str]:
+    """Quita el apartado y todos sus regalos."""
+    categoria = buscar_categoria(datos, categoria_id)
+    if len(datos["categorias"]) <= 1:
+        raise ValueError("Tiene que quedar al menos un apartado: crea otro antes de quitar este")
+    quitados = de_la_categoria(datos, categoria_id)
+    datos["productos"] = [p for p in datos["productos"] if p not in quitados]
+    datos["categorias"].remove(categoria)
+    if datos.get("lista") == categoria["nombre"]:
+        datos["lista"] = datos["categorias"][0]["nombre"]
+    return {**categoria, "regalos_quitados": len(quitados)}, f"Quitar el apartado {categoria['nombre']}"
 
 
 def personas_de(datos: dict, categoria: str) -> list[str]:
@@ -276,6 +362,41 @@ def guardar_lista(cambio) -> dict:
     raise RuntimeError("No se pudo guardar")
 
 
+FLUJO_PRECIOS = "actualizar-precios.yml"
+
+
+def github_actions(metodo: str, ruta: str, cuerpo: dict | None = None):
+    req = urllib.request.Request(f"https://api.github.com/repos/{REPO}/actions/{ruta}", method=metodo,
+                                 data=json.dumps(cuerpo).encode() if cuerpo is not None else None, headers={
+        "Authorization": f"Bearer {os.environ.get('GITHUB_TOKEN', '').strip()}",
+        "Accept": "application/vnd.github+json",
+        "X-GitHub-Api-Version": "2022-11-28",
+        "User-Agent": "mi-mercado-api",
+    })
+    with urllib.request.urlopen(req, timeout=30) as resp:
+        datos = resp.read()
+    return json.loads(datos or b"{}")
+
+
+def revision_en_marcha() -> dict | None:
+    """La revisión de precios que esté en cola o en marcha, si hay alguna."""
+    for estado in ("in_progress", "queued"):
+        datos = github_actions("GET", f"workflows/{FLUJO_PRECIOS}/runs?status={estado}&per_page=1")
+        if datos.get("workflow_runs"):
+            r = datos["workflow_runs"][0]
+            return {"estado": estado, "desde": r.get("run_started_at") or r.get("created_at")}
+    return None
+
+
+def lanzar_revision() -> dict:
+    """Lanza a mano el robot de precios de GitHub (si no hay ya uno en marcha)."""
+    en_marcha = revision_en_marcha()
+    if en_marcha:
+        return {"lanzada": False, "en_marcha": en_marcha}
+    github_actions("POST", f"workflows/{FLUJO_PRECIOS}/dispatches", {"ref": RAMA})
+    return {"lanzada": True}
+
+
 # ---------------------------------------------------------------- cestas de Calcular (compartidas)
 
 def _texto(valor, largo: int = 120) -> str:
@@ -438,6 +559,23 @@ class Manejador(BaseHTTPRequestHandler):
             if metodo == "POST" and ruta == "/calcular":
                 self._responder(200, {"ok": True, "calcular": guardar_calcular(cuerpo.get("calcular") or {})})
                 return
+            if metodo == "POST" and ruta == "/actualizar":
+                self._responder(200, {"ok": True, **lanzar_revision()})
+                return
+            if ruta == "/categorias" or ruta.startswith("/categorias/"):
+                m = re.fullmatch(r"/categorias(?:/([a-z0-9-]+))?", ruta)
+                cid = m.group(1) if m else None
+                if m and metodo == "POST" and not cid:
+                    categoria = guardar_lista(lambda d: crear_categoria(d, cuerpo))
+                elif m and metodo == "POST":
+                    categoria = guardar_lista(lambda d: editar_categoria(d, cid, cuerpo))
+                elif m and metodo == "DELETE" and cid:
+                    categoria = guardar_lista(lambda d: eliminar_categoria(d, cid))
+                else:
+                    self._responder(404, {"error": "No encontrado"})
+                    return
+                self._responder(200, {"ok": True, "categoria": categoria})
+                return
             if metodo == "POST" and ruta == "/productos":
                 producto = guardar_lista(lambda d: anadir(d, cuerpo))
             else:
@@ -463,8 +601,9 @@ class Manejador(BaseHTTPRequestHandler):
         except LookupError as err:
             self._responder(404, {"error": str(err)})
         except urllib.error.HTTPError as err:
+            permiso = ("'Actions: Read and write'" if ruta == "/actualizar" else "'Contents: Read and write'")
             mensaje = {401: "GitHub no reconoce la clave: GITHUB_TOKEN está mal copiada o ha caducado",
-                       403: "La clave de GitHub no tiene permiso para escribir: dale 'Contents: Read and write' en Mi-Mercado",
+                       403: f"La clave de GitHub no tiene permiso: dale {permiso} en Mi-Mercado",
                        404: "La clave de GitHub no tiene acceso al repositorio Mi-Mercado"}.get(err.code, f"GitHub respondió {err.code}")
             self._responder(502, {"error": mensaje})
         except Exception as err:  # noqa: BLE001
