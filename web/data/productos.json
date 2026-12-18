@@ -1871,6 +1871,43 @@
           "eci_buscar": "Time's Up! Kids"
         }
       ]
+    },
+    {
+      "id": "maletin-crea-tus-pulseras",
+      "nombre": "MALETIN CREA TUS PULSERAS",
+      "para": "Las dos",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": 20.0,
+      "busqueda": "MALETIN CREA TUS PULSERAS",
+      "enlaces": [
+        {
+          "tienda": "Tiendasmgi",
+          "url": "https://www.tiendasmgi.es/maletin-crea-tus-pulseras-8432748757106"
+        },
+        {
+          "tienda": "Amazon",
+          "amazon_buscar": "MALETIN CREA TUS PULSERAS"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "MALETIN CREA TUS PULSERAS"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "MALETIN CREA TUS PULSERAS"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "MALETIN CREA TUS PULSERAS"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "eci_buscar": "MALETIN CREA TUS PULSERAS"
+        }
+      ]
     }
   ],
   "categorias": [
