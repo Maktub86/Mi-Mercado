@@ -1908,6 +1908,39 @@
           "eci_buscar": "MALETIN CREA TUS PULSERAS"
         }
       ]
+    },
+    {
+      "id": "nenuco-jugamos-a-adivinar",
+      "nombre": "Nenuco. Jugamos a adivinar",
+      "para": "Alba",
+      "estado": "pendiente",
+      "categoria": "reyes",
+      "nota": "",
+      "precio_lista": 20.0,
+      "busqueda": "Nenuco. Jugamos a adivinar",
+      "enlaces": [
+        {
+          "tienda": "Amazon",
+          "url": "https://www.amazon.es/dp/B0D7HWFYHD"
+        },
+        {
+          "tienda": "Globerada",
+          "comparador_buscar": "Nenuco. Jugamos a adivinar"
+        },
+        {
+          "tienda": "Idealo",
+          "comparador_buscar": "Nenuco. Jugamos a adivinar"
+        },
+        {
+          "tienda": "Toy Planet",
+          "dominio": "www.toyplanet.com",
+          "buscar": "Nenuco. Jugamos a adivinar"
+        },
+        {
+          "tienda": "El Corte Inglés",
+          "eci_buscar": "Nenuco. Jugamos a adivinar"
+        }
+      ]
     }
   ],
   "categorias": [
