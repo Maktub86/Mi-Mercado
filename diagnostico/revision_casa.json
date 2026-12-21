@@ -1,6 +1,6 @@
 {
-  "fecha": "2026-12-19T19:54:13+00:00",
-  "leidos": 70,
+  "fecha": "2026-12-21T22:31:04+00:00",
+  "leidos": 73,
   "fallos": 48,
   "enlaces": [
     {
@@ -40,10 +40,18 @@
     {
       "producto": "monster-high-moonspell",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
+      "url": "https://www.globerada.com/precios/monster-high-muneca-moonspell-magic-layla-stone-la-bruja-de-cristal-con-accesorios.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
+      "pagina": "https://www.globerada.com/precios/monster-high-muneca-moonspell-magic-layla-stone-la-bruja-de-cristal-con-accesorios.html",
       "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 27.99
+        },
+        {
+          "tienda": "Raijuguetes",
+          "precio": 33.18
+        },
         {
           "tienda": "Ferretería Ibermadrid",
           "precio": 34.15
@@ -80,10 +88,9 @@
       "producto": "playmobil-71613-abuelos",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/playmobil-abuelos-y-bebe",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 9.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "playmobil-71613-abuelos",
@@ -102,7 +109,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 15.18
+          "precio": 15.06
         }
       ]
     },
@@ -125,7 +132,7 @@
       "producto": "barbie-boda-chelsea",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B01FKUVX64",
-      "precio": 65.89,
+      "precio": 74.63,
       "metodo": "amazon-pagina",
       "error": null
     },
@@ -177,10 +184,6 @@
         {
           "tienda": "Carrefour",
           "precio": 53.98
-        },
-        {
-          "tienda": "Miravia (SUPER JUGUETE)",
-          "precio": 65.99
         }
       ]
     },
@@ -240,12 +243,16 @@
       "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "ofertas": [
         {
+          "tienda": "Amazon Marketplace (Fantasia Personajes)",
+          "precio": 32.9
+        },
+        {
           "tienda": "Amazon",
           "precio": 33.99
         },
         {
           "tienda": "Aliexpress ES (Shop1104124762 Store)",
-          "precio": 48.99
+          "precio": 44.99
         }
       ]
     },
@@ -268,7 +275,7 @@
       "producto": "educa-magnetics-61",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0CSPQ6MSQ",
-      "precio": 37.19,
+      "precio": 36.68,
       "metodo": "amazon-pagina",
       "error": null
     },
@@ -284,21 +291,17 @@
     {
       "producto": "educa-magnetics-61",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
+      "url": "https://www.globerada.com/precios/educa-borras-magnetics-100-pieces-juego-de-construccion-multicolor-ninos.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
+      "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-100-pieces-juego-de-construccion-multicolor-ninos.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 34.59
+          "tienda": "Amazon Marketplace (LaWebdeJuguete (entregas 24-48h))",
+          "precio": 58.0
         },
         {
           "tienda": "Imosver",
-          "precio": 39.89
-        },
-        {
-          "tienda": "Fnac",
-          "precio": 42.99
+          "precio": 64.82
         }
       ]
     },
@@ -325,7 +328,7 @@
       "metodo": "amazon-ofertas",
       "error": null,
       "pistas": {
-        "bytes": 1621234,
+        "bytes": 1534838,
         "titulo": "Amazon.es: MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucs",
         "captcha": false,
         "json_ld": 0,
@@ -347,7 +350,7 @@
       "metodo": "amazon-ofertas",
       "error": null,
       "pistas": {
-        "bytes": 1951675,
+        "bytes": 1950546,
         "titulo": "Amazon.es: MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucs",
         "captcha": false,
         "json_ld": 0,
@@ -405,11 +408,11 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 28.49
+          "precio": 27.99
         },
         {
           "tienda": "Pixmania",
-          "precio": 38.19
+          "precio": 41.69
         }
       ]
     },
@@ -487,7 +490,7 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 24.91,
+      "precio": 24.5,
       "metodo": "generico",
       "error": null
     },
@@ -495,7 +498,7 @@
       "producto": "peluche-pikachu",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0C8QF3CFM",
-      "precio": 22.2,
+      "precio": 21.85,
       "metodo": "amazon-pagina",
       "error": null
     },
@@ -508,10 +511,6 @@
       "ofertas": [
         {
           "tienda": "Amazon Marketplace (TheGlobalBuyer)",
-          "precio": 22.03
-        },
-        {
-          "tienda": "Amazon",
           "precio": 22.2
         }
       ]
@@ -555,8 +554,8 @@
       "pagina": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (coseon-de)",
-          "precio": 48.73
+          "tienda": "Amazon Marketplace (MrPackage)",
+          "precio": 48.74
         }
       ]
     },
@@ -570,9 +569,10 @@
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/party-co-disney-juego-de-mesa-familiar-de-pruebas-disney-con-mimica-dibujo-y-memoria-3-a-15-ju",
-      "precio": 29.99,
-      "metodo": "shopify",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 429",
+      "pistas": {}
     },
     {
       "producto": "party-co-disney-juego-de-mesa",
@@ -841,6 +841,14 @@
         {
           "tienda": "Amazon",
           "precio": 48.0
+        },
+        {
+          "tienda": "Sprinter",
+          "precio": 54.0
+        },
+        {
+          "tienda": "Deporvillage",
+          "precio": 55.95
         }
       ]
     },
@@ -879,24 +887,11 @@
     {
       "producto": "mochila-saco",
       "tienda": "Amazon",
-      "url": "https://www.amazon.es/dp/B0H6TV4RYG",
+      "url": "amazon:Mochila saco",
       "precio": null,
-      "metodo": "amazon-pagina",
-      "error": "precio dudoso (32.99 €): posible producto equivocado",
-      "pistas": {
-        "bytes": 2017164,
-        "titulo": "ORATIC Pack 20 Mochilas de Cuerdas de Tela 100% Algodón 140 g/m², 42x34 cm – Mochila Saco y Bolsas de Tela para Pintar y",
-        "captcha": false,
-        "json_ld": 0,
-        "cerca_de_a_price": "\"apex_dp_offer_display\" data-csa-c-content-id=\"apex_with_rio_cx\"> 32,99€ 32 , 99 €",
-        "marcas": [
-          "corePrice",
-          "apex_",
-          "availability",
-          "buybox",
-          "outOfStock"
-        ]
-      }
+      "metodo": null,
+      "error": "LookupError: no está en el catálogo de la tienda",
+      "pistas": {}
     },
     {
       "producto": "mochila-saco",
@@ -910,16 +905,16 @@
           "precio": 22.0
         },
         {
-          "tienda": "Amazon",
-          "precio": 23.0
-        },
-        {
           "tienda": "Direct Running",
           "precio": 23.0
         },
         {
           "tienda": "Under Armour",
           "precio": 23.0
+        },
+        {
+          "tienda": "Amazon Marketplace (TradeINN)",
+          "precio": 26.62
         }
       ]
     },
@@ -963,7 +958,7 @@
       "ofertas": [
         {
           "tienda": "Amazon",
-          "precio": 7.9
+          "precio": 7.95
         }
       ]
     },
@@ -1089,7 +1084,7 @@
       "producto": "time-s-up-kids",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B01LY0PTJ7",
-      "precio": 16.49,
+      "precio": 18.99,
       "metodo": "amazon-pagina",
       "error": null
     },
@@ -1103,6 +1098,10 @@
         {
           "tienda": "Amazon",
           "precio": 16.49
+        },
+        {
+          "tienda": "Ferretería Ibermadrid",
+          "precio": 17.84
         },
         {
           "tienda": "Juegos de la Mesa Redonda",
