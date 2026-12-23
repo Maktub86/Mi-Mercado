@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-21T22:31:04+00:00",
-  "leidos": 73,
-  "fallos": 48,
+  "fecha": "2026-12-23T15:01:15+00:00",
+  "leidos": 56,
+  "fallos": 65,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -32,10 +32,9 @@
       "producto": "monster-high-moonspell",
       "tienda": "Toy Planet (Rae)",
       "url": "https://www.toyplanet.com/products/monster-high-moonspell-magic-rae-lumina",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 34.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "monster-high-moonspell",
@@ -66,9 +65,10 @@
       "producto": "monster-high-moonspell",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0G43TFK86",
-      "precio": 28.93,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "monster-high-moonspell",
@@ -80,17 +80,19 @@
       "producto": "playmobil-71613-abuelos",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0D353J66T",
-      "precio": 10.95,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "playmobil-71613-abuelos",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/playmobil-abuelos-y-bebe",
-      "precio": 9.99,
-      "metodo": "shopify",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: la tienda respondió 429",
+      "pistas": {}
     },
     {
       "producto": "playmobil-71613-abuelos",
@@ -109,7 +111,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 15.06
+          "precio": 15.19
         }
       ]
     },
@@ -132,9 +134,10 @@
       "producto": "barbie-boda-chelsea",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B01FKUVX64",
-      "precio": 74.63,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "barbie-boda-chelsea",
@@ -214,17 +217,19 @@
       "producto": "mirrormi-fashion",
       "tienda": "Amazon (Shai)",
       "url": "https://www.amazon.es/dp/B0GKND16BN",
-      "precio": 34.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "mirrormi-fashion",
       "tienda": "Amazon (Suki)",
       "url": "https://www.amazon.es/dp/B0GKNCH9X9",
-      "precio": 27.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "mirrormi-fashion",
@@ -268,16 +273,17 @@
       "url": "eci:Mirrormi",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: el navegador tardó demasiado",
       "pistas": {}
     },
     {
       "producto": "educa-magnetics-61",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0CSPQ6MSQ",
-      "precio": 36.68,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "educa-magnetics-61",
@@ -317,7 +323,7 @@
       "url": "eci:Educa Magnetics 61",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: el navegador tardó demasiado",
       "pistas": {}
     },
     {
@@ -325,44 +331,18 @@
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0BJLD278H",
       "precio": null,
-      "metodo": "amazon-ofertas",
-      "error": null,
-      "pistas": {
-        "bytes": 1534838,
-        "titulo": "Amazon.es: MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucs",
-        "captcha": false,
-        "json_ld": 0,
-        "cerca_de_a_price": "position:relative}._Y2VyY_afProductImageOverlay_3GIWS{background-color:#0f1111;background-color:var(--aok-sfs-color-page-inverse-normal-bg,#0f1111);height:100%;left:0;opacity:.03;position:absolute;top:0;width:100%;z-index:1} ._Y2VyY_afPricingPricePerUnit_3RKnk,._Y2VyY_afPricingPricePerUnit_3RKnk[dat",
-        "marcas": [
-          "corePrice",
-          "apex_",
-          "availability",
-          "buybox",
-          "Ver todas las opciones de compra"
-        ]
-      }
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "barbie-coche-radiocontrol",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0BJLD278H",
       "precio": null,
-      "metodo": "amazon-ofertas",
-      "error": null,
-      "pistas": {
-        "bytes": 1950546,
-        "titulo": "Amazon.es: MONDO Motors - Mattel Barbie City Car 2.4 GHz - Coche radiocontrol 2 plazas - Detalles realistas - Color Fucs",
-        "captcha": false,
-        "json_ld": 0,
-        "cerca_de_a_price": "position:relative}._Y2VyY_afProductImageOverlay_3GIWS{background-color:#0f1111;background-color:var(--aok-sfs-color-page-inverse-normal-bg,#0f1111);height:100%;left:0;opacity:.03;position:absolute;top:0;width:100%;z-index:1} ._Y2VyY_afPricingPricePerUnit_3RKnk,._Y2VyY_afPricingPricePerUnit_3RKnk[dat",
-        "marcas": [
-          "corePrice",
-          "apex_",
-          "availability",
-          "buybox",
-          "Ver todas las opciones de compra"
-        ]
-      }
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "barbie-coche-radiocontrol",
@@ -412,7 +392,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 41.69
+          "precio": 41.25
         }
       ]
     },
@@ -422,7 +402,7 @@
       "url": "amazon:Barbie Cascanueces Clara tutú",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
@@ -435,9 +415,10 @@
       "producto": "barbie-cascanueces-bailarina",
       "tienda": "El Corte Inglés",
       "url": "https://www.elcorteingles.es/juguetes/A201417926-barbie-cascanueces-clara-muneca-con-tutu-transformable-degradado-collar-con-corazon-y-regalo-incluido/",
-      "precio": 28.95,
-      "metodo": "navegador",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: el navegador tardó demasiado",
+      "pistas": {}
     },
     {
       "producto": "juego-rol-restaurante-agustin",
@@ -468,7 +449,7 @@
       "url": "amazon:Djeco restaurante Agustín",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
@@ -483,14 +464,14 @@
       "url": "eci:restaurante Agustin",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: el navegador tardó demasiado",
       "pistas": {}
     },
     {
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 24.5,
+      "precio": 24.31,
       "metodo": "generico",
       "error": null
     },
@@ -498,20 +479,21 @@
       "producto": "peluche-pikachu",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0C8QF3CFM",
-      "precio": 21.85,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "peluche-pikachu",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/jazwares-pikachu-1-20cm.html",
+      "url": "https://www.globerada.com/precios/peluche-de-pokemon-pikachu-peluche-de-pokemon-de-30-cm-detalles-autenticos-juguetes-para-ninos.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/jazwares-pikachu-1-20cm.html",
+      "pagina": "https://www.globerada.com/precios/peluche-de-pokemon-pikachu-peluche-de-pokemon-de-30-cm-detalles-autenticos-juguetes-para-ninos.html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (TheGlobalBuyer)",
-          "precio": 22.2
+          "tienda": "Amazon",
+          "precio": 25.39
         }
       ]
     },
@@ -534,28 +516,30 @@
       "producto": "peluche-pikachu",
       "tienda": "El Corte Inglés",
       "url": "https://www.elcorteingles.es/papeleria/A200911023-mochila-funcional-peluche-pokemon-pikachu-cyp-brands-amarillo/",
-      "precio": 34.95,
-      "metodo": "navegador",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: el navegador tardó demasiado",
+      "pistas": {}
     },
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0D5RMQW64",
-      "precio": 26.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
+      "url": "https://www.globerada.com/precios/diset-juego-de-mesa-party-co.-disney..html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
+      "pagina": "https://www.globerada.com/precios/diset-juego-de-mesa-party-co.-disney..html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (MrPackage)",
-          "precio": 48.74
+          "tienda": "Elcorteingles",
+          "precio": 29.95
         }
       ]
     },
@@ -586,9 +570,10 @@
       "producto": "marvin-s-magic-30-boligrafos-magicos",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0B916K918",
-      "precio": 22.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "marvin-s-magic-30-boligrafos-magicos",
@@ -631,9 +616,10 @@
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B01MSZQ1WI",
-      "precio": 8.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
@@ -655,12 +641,12 @@
           "precio": 17.4
         },
         {
-          "tienda": "Miravia (Playmycenter)",
-          "precio": 20.8
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 17.45
         },
         {
-          "tienda": "PcComponentes (ASD ES)",
-          "precio": 22.75
+          "tienda": "Miravia (Playmycenter)",
+          "precio": 20.8
         },
         {
           "tienda": "Miravia (Marana Tribu)",
@@ -678,10 +664,9 @@
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
       "tienda": "Toy Planet",
       "url": "https://www.toyplanet.com/products/lego-classic-amigos-nutritivos-creativos-juguete-11039",
-      "precio": null,
-      "metodo": null,
-      "error": "bloqueado: la tienda respondió 429",
-      "pistas": {}
+      "precio": 11.99,
+      "metodo": "shopify",
+      "error": null
     },
     {
       "producto": "lego-classic-amigos-nutritivos-creativos-11039",
@@ -696,9 +681,10 @@
       "producto": "bolso-nina-con-accesorios",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0H4KJ85YY",
-      "precio": 26.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "bolso-nina-con-accesorios",
@@ -890,7 +876,7 @@
       "url": "amazon:Mochila saco",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
@@ -945,9 +931,10 @@
       "producto": "llavero-asterix",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B009XBAQM4",
-      "precio": 5.0,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "llavero-asterix",
@@ -990,9 +977,10 @@
       "producto": "teclado-rockjam-compacto-de-61-teclas",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B07FDL3NGT",
-      "precio": 62.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "teclado-rockjam-compacto-de-61-teclas",
@@ -1028,7 +1016,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 25.87,
+      "precio": 36.95,
       "metodo": "generico",
       "error": null
     },
@@ -1038,7 +1026,7 @@
       "url": "amazon:Crema arrugas Well-Ageing: Glycogen, HA y pro Nad+",
       "precio": null,
       "metodo": null,
-      "error": "LookupError: no está en el catálogo de la tienda",
+      "error": "bloqueado: la tienda respondió 503",
       "pistas": {}
     },
     {
@@ -1084,9 +1072,10 @@
       "producto": "time-s-up-kids",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B01LY0PTJ7",
-      "precio": 18.99,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "time-s-up-kids",
@@ -1149,9 +1138,10 @@
       "producto": "maletin-crea-tus-pulseras",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0HTKPX9VM",
-      "precio": 11.95,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "maletin-crea-tus-pulseras",
@@ -1194,9 +1184,10 @@
       "producto": "nenuco-jugamos-a-adivinar",
       "tienda": "Amazon",
       "url": "https://www.amazon.es/dp/B0D7HWFYHD",
-      "precio": 29.29,
-      "metodo": "amazon-pagina",
-      "error": null
+      "precio": null,
+      "metodo": null,
+      "error": "bloqueado: Amazon pidió un captcha",
+      "pistas": {}
     },
     {
       "producto": "nenuco-jugamos-a-adivinar",
