@@ -1,7 +1,7 @@
 {
-  "fecha": "2026-12-18T11:02:10+00:00",
-  "leidos": 56,
-  "fallos": 12,
+  "fecha": "2026-12-25T22:22:43+00:00",
+  "leidos": 65,
+  "fallos": 13,
   "enlaces": [
     {
       "producto": "monster-high-moonspell",
@@ -22,10 +22,22 @@
     {
       "producto": "monster-high-moonspell",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
+      "url": "https://www.globerada.com/precios/monster-high-muneca-moonspell-magic-layla-stone-la-bruja-de-cristal-con-accesorios.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/monster-high-claire-de-luna-moonspell-magic-muneca-con-sorpresa-en-caldero-y-accesorios-jmb89.html",
+      "pagina": "https://www.globerada.com/precios/monster-high-muneca-moonspell-magic-layla-stone-la-bruja-de-cristal-con-accesorios.html",
       "ofertas": [
+        {
+          "tienda": "Amazon",
+          "precio": 27.99
+        },
+        {
+          "tienda": "Elcorteingles",
+          "precio": 28.95
+        },
+        {
+          "tienda": "Raijuguetes",
+          "precio": 33.18
+        },
         {
           "tienda": "Ferretería Ibermadrid",
           "precio": 34.15
@@ -61,7 +73,7 @@
         },
         {
           "tienda": "Pixmania",
-          "precio": 25.99
+          "precio": 16.45
         }
       ]
     },
@@ -89,7 +101,11 @@
       "ofertas": [
         {
           "tienda": "Carrefour",
-          "precio": 53.98
+          "precio": 52.31
+        },
+        {
+          "tienda": "Miravia (SUPER JUGUETE)",
+          "precio": 65.99
         }
       ]
     },
@@ -112,21 +128,21 @@
     {
       "producto": "mirrormi-fashion",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
+      "url": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-fashion-doll-blaze-maxx-electric-253471-euc.html",
+      "pagina": "https://www.globerada.com/precios/mga-entertainment-mirrormi-muneca-de-moda-akiko-kittyama-cozy.html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (Juguetes Abracadabra)",
-          "precio": 32.68
-        },
-        {
-          "tienda": "Electropolis",
-          "precio": 39.1
-        },
-        {
           "tienda": "Aliexpress ES (Shop1104124762 Store)",
-          "precio": 46.99
+          "precio": 32.89
+        },
+        {
+          "tienda": "Amazon Marketplace (HiperOcio)",
+          "precio": 32.89
+        },
+        {
+          "tienda": "Elcorteingles",
+          "precio": 34.99
         }
       ]
     },
@@ -145,10 +161,6 @@
       "metodo": "comparador",
       "pagina": "https://www.globerada.com/precios/educa-borras-magnetics-3d-61-pcs..html",
       "ofertas": [
-        {
-          "tienda": "Amazon",
-          "precio": 34.59
-        },
         {
           "tienda": "Imosver",
           "precio": 39.89
@@ -190,12 +202,16 @@
       "pagina": "https://www.globerada.com/precios/barbie-clara-en-el-cascanueces-muneca-con-efecto-cambio-de-tutu-y-medallon-corazon-jlw53.html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (Findzy)",
-          "precio": 28.93
+          "tienda": "Amazon",
+          "precio": 28.49
+        },
+        {
+          "tienda": "Elcorteingles",
+          "precio": 28.95
         },
         {
           "tienda": "Pixmania",
-          "precio": 55.43
+          "precio": 41.48
         }
       ]
     },
@@ -226,20 +242,20 @@
       "producto": "peluche-pikachu",
       "tienda": "Mediamarkt",
       "url": "https://www.mediamarkt.es/es/product/_peluche-pokemon-pikachu-amarillo-134742668.html",
-      "precio": 25.1,
+      "precio": 23.96,
       "metodo": "generico",
       "error": null
     },
     {
       "producto": "peluche-pikachu",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/jazwares-pikachu-1-20cm.html",
+      "url": "https://www.globerada.com/precios/peluche-de-pokemon-pikachu-peluche-de-pokemon-de-30-cm-detalles-autenticos-juguetes-para-ninos.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/jazwares-pikachu-1-20cm.html",
+      "pagina": "https://www.globerada.com/precios/peluche-de-pokemon-pikachu-peluche-de-pokemon-de-30-cm-detalles-autenticos-juguetes-para-ninos.html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (TheGlobalBuyer)",
-          "precio": 22.03
+          "tienda": "Amazon",
+          "precio": 29.99
         }
       ]
     },
@@ -254,13 +270,13 @@
     {
       "producto": "party-co-disney-juego-de-mesa",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
+      "url": "https://www.globerada.com/precios/party-co-disney-juego-de-mesa-dujardin-%C2%A1desafios-disney-para-toda-la-familia-nuevo.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/party-co.-disney-juego-de-mesa-familiar-desde-4-anos-3-20-jugadores.html",
+      "pagina": "https://www.globerada.com/precios/party-co-disney-juego-de-mesa-dujardin-%C2%A1desafios-disney-para-toda-la-familia-nuevo.html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (M_+_L)",
-          "precio": 44.94
+          "tienda": "Pixmania",
+          "precio": 60.14
         }
       ]
     },
@@ -310,16 +326,16 @@
           "precio": 9.99
         },
         {
+          "tienda": "PcComponentes (ASD ES)",
+          "precio": 17.17
+        },
+        {
           "tienda": "Miravia (JUGUETES FANCY)",
           "precio": 17.4
         },
         {
           "tienda": "Miravia (Playmycenter)",
-          "precio": 19.76
-        },
-        {
-          "tienda": "PcComponentes (ASD ES)",
-          "precio": 22.75
+          "precio": 20.8
         },
         {
           "tienda": "Miravia (Marana Tribu)",
@@ -338,13 +354,13 @@
     {
       "producto": "bolso-nina-con-accesorios",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/vunanvu-bolso-para-nina-con-maquillaje-juguete-y-accesorios-32-pcs-juego-de-maquillaje-de-simulacion-con-monedero-telefono-diadema-pinza-brochas-bolso-pulsera-y-gafas-de-sol-para-juego-de-roles.html",
+      "url": "https://www.globerada.com/precios/bolso-de-mano-para-nina-con-juego-de-maquillaje-juguete-creativo-para-ninas-de-3-a-6-anos-con-bolsa-accesorios-y-kit-de-maquillaje.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/vunanvu-bolso-para-nina-con-maquillaje-juguete-y-accesorios-32-pcs-juego-de-maquillaje-de-simulacion-con-monedero-telefono-diadema-pinza-brochas-bolso-pulsera-y-gafas-de-sol-para-juego-de-roles.html",
+      "pagina": "https://www.globerada.com/precios/bolso-de-mano-para-nina-con-juego-de-maquillaje-juguete-creativo-para-ninas-de-3-a-6-anos-con-bolsa-accesorios-y-kit-de-maquillaje.html",
       "ofertas": [
         {
-          "tienda": "Amazon Marketplace (ahuashengdun)",
-          "precio": 23.99
+          "tienda": "Amazon Marketplace (Amazon)",
+          "precio": 33.03
         }
       ]
     },
@@ -407,8 +423,8 @@
           "precio": 48.0
         },
         {
-          "tienda": "Sprinter",
-          "precio": 54.0
+          "tienda": "Deporvillage",
+          "precio": 53.95
         }
       ]
     },
@@ -424,25 +440,41 @@
     {
       "producto": "mochila-saco",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
+      "url": "https://www.globerada.com/precios/adidas-mochila-saco-apwr-unisex-black-white-1-talla.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/under-armour-hustle-sackpack-6000519-midnight-navymetallic-silver.html",
+      "pagina": "https://www.globerada.com/precios/adidas-mochila-saco-apwr-unisex-black-white-1-talla.html",
       "ofertas": [
         {
-          "tienda": "Miravia (Esport As)",
-          "precio": 22.0
+          "tienda": "Amazon",
+          "precio": 10.49
         },
         {
-          "tienda": "Direct Running",
-          "precio": 23.0
+          "tienda": "Elcorteingles",
+          "precio": 10.49
         },
         {
-          "tienda": "Under Armour",
-          "precio": 23.0
+          "tienda": "Sports Direct",
+          "precio": 11.0
         },
         {
-          "tienda": "Amazon Marketplace (TradeINN)",
-          "precio": 26.62
+          "tienda": "Decimas",
+          "precio": 14.99
+        },
+        {
+          "tienda": "Sprinter",
+          "precio": 14.99
+        },
+        {
+          "tienda": "Adidas",
+          "precio": 15.0
+        },
+        {
+          "tienda": "Forum Sport",
+          "precio": 15.49
+        },
+        {
+          "tienda": "Sneakin",
+          "precio": 17.0
         }
       ]
     },
@@ -465,13 +497,13 @@
     {
       "producto": "llavero-asterix",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/asterix-pafff-llavero-reversible-goma-sd-toys-sdtasx27804.html",
+      "url": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-asterix-plastico-12-cm.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/asterix-pafff-llavero-reversible-goma-sd-toys-sdtasx27804.html",
+      "pagina": "https://www.globerada.com/precios/plastoy-asterix-llavero-chibi-asterix-plastico-12-cm.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 7.9
+          "tienda": "Electropolis",
+          "precio": 9.96
         }
       ]
     },
@@ -503,7 +535,7 @@
       "producto": "crema-arrugas-well-ageing-glycogen-ha-y-pro-nad",
       "tienda": "Freshlycosmetics",
       "url": "https://www.freshlycosmetics.com/es/productos/crema-hidratante-noche",
-      "precio": 25.87,
+      "precio": 36.95,
       "metodo": "generico",
       "error": null
     },
@@ -539,10 +571,6 @@
       "pagina": "https://www.globerada.com/precios/times-up-kids.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 16.49
-        },
-        {
           "tienda": "Ferretería Ibermadrid",
           "precio": 17.84
         },
@@ -551,8 +579,8 @@
           "precio": 18.86
         },
         {
-          "tienda": "Abacus",
-          "precio": 20.99
+          "tienda": "Amazon",
+          "precio": 18.99
         },
         {
           "tienda": "Miravia (Tudetic)",
@@ -579,13 +607,13 @@
     {
       "producto": "maletin-crea-tus-pulseras",
       "tienda": "Globerada",
-      "url": "https://www.globerada.com/precios/colorbaby-my-glow-maletin-crea-tus-pulseras-5-anos-60357.html",
+      "url": "https://www.globerada.com/precios/bricodedos-maletin-joyero-crea-tus-joyas-y-pulseras.html",
       "metodo": "comparador",
-      "pagina": "https://www.globerada.com/precios/colorbaby-my-glow-maletin-crea-tus-pulseras-5-anos-60357.html",
+      "pagina": "https://www.globerada.com/precios/bricodedos-maletin-joyero-crea-tus-joyas-y-pulseras.html",
       "ofertas": [
         {
-          "tienda": "Amazon",
-          "precio": 11.95
+          "tienda": "Amazon Marketplace (Juguetilandia)",
+          "precio": 34.23
         }
       ]
     },
@@ -596,6 +624,32 @@
       "precio": 16.99,
       "metodo": "shopify",
       "error": null
+    },
+    {
+      "producto": "nenuco-jugamos-a-adivinar",
+      "tienda": "Globerada",
+      "url": "https://www.globerada.com/precios/famosa-nenuco-%C2%BFjugamos-a-adivinar.html",
+      "metodo": "comparador",
+      "pagina": "https://www.globerada.com/precios/famosa-nenuco-%C2%BFjugamos-a-adivinar.html",
+      "ofertas": [
+        {
+          "tienda": "Amazon Marketplace (JUGUETES PANRE SL)",
+          "precio": 29.29
+        },
+        {
+          "tienda": "Elcorteingles",
+          "precio": 35.0
+        }
+      ]
+    },
+    {
+      "producto": "nenuco-jugamos-a-adivinar",
+      "tienda": "Toy Planet",
+      "url": "https://www.toyplanet.com/products/nenuco-jugamos-a-adivinar-el-muneco-bebe-interactivo-que-adivina-todo",
+      "precio": null,
+      "metodo": "shopify",
+      "error": "precio dudoso (54.99 €): posible producto equivocado",
+      "pistas": {}
     }
   ]
 }
