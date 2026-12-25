@@ -2,10 +2,36 @@ import json
 import sys
 import unittest
 from pathlib import Path
+from unittest import mock
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "scripts"))
 
 import actualizar_precios as ap  # noqa: E402
+
+
+class QuitarTareaTest(unittest.TestCase):
+    def quitar(self, codigos, sistema="nt", informe="revision_casa.json"):
+        respuestas = [mock.Mock(returncode=c) for c in codigos]
+        with mock.patch.object(ap.os, "name", sistema), \
+                mock.patch.dict(ap.os.environ, {"MI_MERCADO_INFORME": informe}), \
+                mock.patch.object(ap.subprocess, "run", side_effect=respuestas) as run:
+            return ap.quitar_tarea_windows(), run
+
+    def test_borra_solo_la_tarea_de_mi_mercado(self):
+        resultado, run = self.quitar([0, 0])
+        self.assertTrue(resultado["tarea_quitada"])
+        self.assertEqual(run.call_args.args[0],
+                         ["schtasks", "/Delete", "/TN", "Mi Mercado - revisar precios", "/F"])
+
+    def test_sin_tarea_o_fuera_de_casa_no_hace_nada(self):
+        self.assertIsNone(self.quitar([1])[0])
+        for caso in ({"sistema": "posix"}, {"informe": ""}):
+            resultado, run = self.quitar([], **caso)
+            self.assertIsNone(resultado)
+            run.assert_not_called()
+
+    def test_fallo_al_borrar(self):
+        self.assertFalse(self.quitar([0, 1])[0]["tarea_quitada"])
 
 
 class NumeroTest(unittest.TestCase):

@@ -1007,12 +1007,42 @@ def revisar_comparador(historial: dict, producto: dict, enlace: dict, hoy: str) 
     return fila
 
 
+TAREA_WINDOWS = "Mi Mercado - revisar precios"
+
+
+def quitar_tarea_windows() -> dict | None:
+    """Borra la tarea programada del ordenador de casa (abría una ventana negra cada día).
+    Devuelve None si no hay tarea que quitar; así la revisión a mano sigue funcionando."""
+    if os.name != "nt" or os.environ.get("MI_MERCADO_INFORME") != "revision_casa.json":
+        return None
+    opciones = {"capture_output": True, "stdin": subprocess.DEVNULL, "timeout": 60,
+                "creationflags": getattr(subprocess, "CREATE_NO_WINDOW", 0)}
+    try:
+        if subprocess.run(["schtasks", "/Query", "/TN", TAREA_WINDOWS], **opciones).returncode != 0:
+            return None
+        borrado = subprocess.run(["schtasks", "/Delete", "/TN", TAREA_WINDOWS, "/F"], **opciones)
+    except (OSError, subprocess.TimeoutExpired) as err:
+        return {"tarea_quitada": False, "error": type(err).__name__}
+    if borrado.returncode != 0:
+        return {"tarea_quitada": False, "error": f"schtasks respondió {borrado.returncode}"}
+    return {"tarea_quitada": True, "error": None}
+
+
 def main() -> int:
     for flujo in (sys.stdout, sys.stderr):
         try:
             flujo.reconfigure(encoding="utf-8", errors="replace", line_buffering=True)
         except (AttributeError, ValueError):
             pass
+    tarea = quitar_tarea_windows()
+    if tarea:
+        DIAGNOSTICO.parent.mkdir(exist_ok=True)
+        DIAGNOSTICO.write_text(json.dumps(
+            {"fecha": datetime.now(timezone.utc).isoformat(timespec="seconds"), "leidos": 0, "fallos": 0,
+             "enlaces": [], **tarea}, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
+        print("Tarea programada quitada: ya no se volverá a abrir sola." if tarea["tarea_quitada"]
+              else f"No se pudo quitar la tarea programada: {tarea['error']}")
+        return 0
     productos = cargar_json(PRODUCTOS, {"productos": []})["productos"]
     estado = cargar_json(PRECIOS, {"actualizado": None, "productos": {}})
     historial = estado.setdefault("productos", {})
